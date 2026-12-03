@@ -1,14 +1,14 @@
 {
   "meta": {
-    "date": "2026-12-01",
-    "githubDate": "2026-12-01",
-    "lastUpdated": "2026-12-01T19:04:04.099Z",
+    "date": "2026-12-03",
+    "githubDate": "2026-12-03",
+    "lastUpdated": "2026-12-03T00:17:02.556Z",
     "status": "live",
     "source": "github-trending-html",
     "timezone": "UTC",
     "issues": [
       {
-        "day": "01",
+        "day": "03",
         "title": "GitHub 热门日报 · 16 个项目"
       }
     ]
@@ -25,14 +25,14 @@
         "安全"
       ],
       "language": "Python",
-      "starsToday": 1590,
-      "starsTotal": 31424,
-      "forks": 3183,
+      "starsToday": 1595,
+      "starsTotal": 33137,
+      "forks": 3305,
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "rank": 1,
-      "date": "2026-12-01",
-      "githubDate": "2026-12-01",
-      "lastUpdated": "2026-12-01T19:04:04.099Z"
+      "date": "2026-12-03",
+      "githubDate": "2026-12-03",
+      "lastUpdated": "2026-12-03T00:17:02.556Z"
     },
     {
       "repo": "obra/superpowers",
@@ -45,14 +45,14 @@
         "skills"
       ],
       "language": "Shell",
-      "starsToday": 1020,
-      "starsTotal": 331562,
-      "forks": 29574,
+      "starsToday": 973,
+      "starsTotal": 331422,
+      "forks": 29658,
       "url": "https://github.com/obra/superpowers",
       "rank": 2,
-      "date": "2026-12-01",
-      "githubDate": "2026-12-01",
-      "lastUpdated": "2026-12-01T19:04:04.099Z"
+      "date": "2026-12-03",
+      "githubDate": "2026-12-03",
+      "lastUpdated": "2026-12-03T00:17:02.556Z"
     },
     {
       "repo": "HKUDS/CLI-Anything",
@@ -64,14 +64,14 @@
         "开发者工具"
       ],
       "language": "Python",
-      "starsToday": 617,
-      "starsTotal": 69326,
-      "forks": 6501,
+      "starsToday": 577,
+      "starsTotal": 69954,
+      "forks": 6560,
       "url": "https://github.com/HKUDS/CLI-Anything",
       "rank": 3,
-      "date": "2026-12-01",
-      "githubDate": "2026-12-01",
-      "lastUpdated": "2026-12-01T19:04:04.099Z"
+      "date": "2026-12-03",
+      "githubDate": "2026-12-03",
+      "lastUpdated": "2026-12-03T00:17:02.556Z"
     },
     {
       "repo": "jingyaogong/minimind",
@@ -82,14 +82,14 @@
         "模型/LLM"
       ],
       "language": "Python",
-      "starsToday": 696,
-      "starsTotal": 74217,
-      "forks": 9843,
+      "starsToday": 557,
+      "starsTotal": 74792,
+      "forks": 9910,
       "url": "https://github.com/jingyaogong/minimind",
       "rank": 4,
-      "date": "2026-12-01",
-      "githubDate": "2026-12-01",
-      "lastUpdated": "2026-12-01T19:04:04.099Z"
+      "date": "2026-12-03",
+      "githubDate": "2026-12-03",
+      "lastUpdated": "2026-12-03T00:17:02.556Z"
     },
     {
       "repo": "cursor/plugins",
@@ -100,14 +100,14 @@
         "编辑器插件"
       ],
       "language": "TypeScript",
-      "starsToday": 231,
-      "starsTotal": 20809,
-      "forks": 2465,
+      "starsToday": 232,
+      "starsTotal": 21084,
+      "forks": 2508,
       "url": "https://github.com/cursor/plugins",
       "rank": 5,
-      "date": "2026-12-01",
-      "githubDate": "2026-12-01",
-      "lastUpdated": "2026-12-01T19:04:04.099Z"
+      "date": "2026-12-03",
+      "githubDate": "2026-12-03",
+      "lastUpdated": "2026-12-03T00:17:02.556Z"
     },
     {
       "repo": "firecrawl/firecrawl",
@@ -120,14 +120,14 @@
         "DevOps"
       ],
       "language": "TypeScript",
-      "starsToday": 814,
-      "starsTotal": 214353,
-      "forks": 11408,
+      "starsToday": 839,
+      "starsTotal": 215399,
+      "forks": 11483,
       "url": "https://github.com/firecrawl/firecrawl",
       "rank": 6,
-      "date": "2026-12-01",
-      "githubDate": "2026-12-01",
-      "lastUpdated": "2026-12-01T19:04:04.099Z"
+      "date": "2026-12-03",
+      "githubDate": "2026-12-03",
+      "lastUpdated": "2026-12-03T00:17:02.556Z"
     },
     {
       "repo": "nginx/nginx",
@@ -138,14 +138,14 @@
         "其他"
       ],
       "language": "C",
-      "starsToday": 145,
-      "starsTotal": 34123,
-      "forks": 8676,
+      "starsToday": 132,
+      "starsTotal": 34247,
+      "forks": 8691,
       "url": "https://github.com/nginx/nginx",
       "rank": 7,
-      "date": "2026-12-01",
-      "githubDate": "2026-12-01",
-      "lastUpdated": "2026-12-01T19:04:04.099Z"
+      "date": "2026-12-03",
+      "githubDate": "2026-12-03",
+      "lastUpdated": "2026-12-03T00:17:02.556Z"
     },
     {
       "repo": "openvinotoolkit/openvino",
@@ -158,51 +158,52 @@
         "DevOps"
       ],
       "language": "C++",
-      "starsToday": 165,
-      "starsTotal": 13438,
-      "forks": 4011,
+      "starsToday": 157,
+      "starsTotal": 13607,
+      "forks": 4040,
       "url": "https://github.com/openvinotoolkit/openvino",
       "rank": 8,
-      "date": "2026-12-01",
-      "githubDate": "2026-12-01",
-      "lastUpdated": "2026-12-01T19:04:04.099Z"
+      "date": "2026-12-03",
+      "githubDate": "2026-12-03",
+      "lastUpdated": "2026-12-03T00:17:02.556Z"
     },
     {
       "repo": "cathrynlavery/diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "descriptionZh": "待翻译：Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "descriptionZh": "待翻译：Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "readmeSummary": "",
       "tags": [
         "AI代理"
       ],
       "language": "HTML",
-      "starsToday": 893,
-      "starsTotal": 77035,
-      "forks": 5368,
+      "starsToday": 809,
+      "starsTotal": 77881,
+      "forks": 5426,
       "url": "https://github.com/cathrynlavery/diagram-design",
       "rank": 9,
-      "date": "2026-12-01",
-      "githubDate": "2026-12-01",
-      "lastUpdated": "2026-12-01T19:04:04.099Z"
+      "date": "2026-12-03",
+      "githubDate": "2026-12-03",
+      "lastUpdated": "2026-12-03T00:17:02.556Z"
     },
     {
       "repo": "mvanhorn/last30days-skill",
-      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "descriptionZh": "待翻译：AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
+      "descriptionZh": "待翻译：The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
       "readmeSummary": "",
       "tags": [
+        "开发框架",
         "AI代理",
         "skills"
       ],
       "language": "Python",
-      "starsToday": 754,
-      "starsTotal": 78818,
-      "forks": 7126,
+      "starsToday": 693,
+      "starsTotal": 79568,
+      "forks": 7269,
       "url": "https://github.com/mvanhorn/last30days-skill",
       "rank": 10,
-      "date": "2026-12-01",
-      "githubDate": "2026-12-01",
-      "lastUpdated": "2026-12-01T19:04:04.099Z"
+      "date": "2026-12-03",
+      "githubDate": "2026-12-03",
+      "lastUpdated": "2026-12-03T00:17:02.556Z"
     },
     {
       "repo": "google-labs-code/stitch-skills",
@@ -216,14 +217,14 @@
         "开发者工具"
       ],
       "language": "TypeScript",
-      "starsToday": 468,
-      "starsTotal": 15207,
-      "forks": 1819,
+      "starsToday": 400,
+      "starsTotal": 15696,
+      "forks": 1855,
       "url": "https://github.com/google-labs-code/stitch-skills",
       "rank": 11,
-      "date": "2026-12-01",
-      "githubDate": "2026-12-01",
-      "lastUpdated": "2026-12-01T19:04:04.099Z"
+      "date": "2026-12-03",
+      "githubDate": "2026-12-03",
+      "lastUpdated": "2026-12-03T00:17:02.556Z"
     },
     {
       "repo": "mjmirza/app-store-compliance",
@@ -235,14 +236,14 @@
         "skills"
       ],
       "language": "Shell",
-      "starsToday": 569,
-      "starsTotal": 10124,
-      "forks": 849,
+      "starsToday": 396,
+      "starsTotal": 10593,
+      "forks": 879,
       "url": "https://github.com/mjmirza/app-store-compliance",
       "rank": 12,
-      "date": "2026-12-01",
-      "githubDate": "2026-12-01",
-      "lastUpdated": "2026-12-01T19:04:04.099Z"
+      "date": "2026-12-03",
+      "githubDate": "2026-12-03",
+      "lastUpdated": "2026-12-03T00:17:02.556Z"
     },
     {
       "repo": "Tracer-Cloud/opensre",
@@ -254,14 +255,14 @@
         "DevOps"
       ],
       "language": "Python",
-      "starsToday": 316,
-      "starsTotal": 17259,
-      "forks": 2367,
+      "starsToday": 302,
+      "starsTotal": 17596,
+      "forks": 2394,
       "url": "https://github.com/Tracer-Cloud/opensre",
       "rank": 13,
-      "date": "2026-12-01",
-      "githubDate": "2026-12-01",
-      "lastUpdated": "2026-12-01T19:04:04.099Z"
+      "date": "2026-12-03",
+      "githubDate": "2026-12-03",
+      "lastUpdated": "2026-12-03T00:17:02.556Z"
     },
     {
       "repo": "toeverything/AFFiNE",
@@ -272,14 +273,14 @@
         "RAG"
       ],
       "language": "TypeScript",
-      "starsToday": 489,
-      "starsTotal": 81206,
-      "forks": 6098,
+      "starsToday": 463,
+      "starsTotal": 81746,
+      "forks": 6131,
       "url": "https://github.com/toeverything/AFFiNE",
       "rank": 14,
-      "date": "2026-12-01",
-      "githubDate": "2026-12-01",
-      "lastUpdated": "2026-12-01T19:04:04.099Z"
+      "date": "2026-12-03",
+      "githubDate": "2026-12-03",
+      "lastUpdated": "2026-12-03T00:17:02.556Z"
     },
     {
       "repo": "XiaoYouChR/Ghost-Downloader-3",
@@ -290,14 +291,14 @@
         "其他"
       ],
       "language": "Python",
-      "starsToday": 826,
-      "starsTotal": 22603,
-      "forks": 1583,
+      "starsToday": 771,
+      "starsTotal": 23505,
+      "forks": 1652,
       "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
       "rank": 15,
-      "date": "2026-12-01",
-      "githubDate": "2026-12-01",
-      "lastUpdated": "2026-12-01T19:04:04.099Z"
+      "date": "2026-12-03",
+      "githubDate": "2026-12-03",
+      "lastUpdated": "2026-12-03T00:17:02.556Z"
     },
     {
       "repo": "zhouxiaoka/autoclip",
@@ -309,14 +310,14 @@
         "开发者工具"
       ],
       "language": "Python",
-      "starsToday": 796,
-      "starsTotal": 20089,
-      "forks": 2862,
+      "starsToday": 790,
+      "starsTotal": 20965,
+      "forks": 2932,
       "url": "https://github.com/zhouxiaoka/autoclip",
       "rank": 16,
-      "date": "2026-12-01",
-      "githubDate": "2026-12-01",
-      "lastUpdated": "2026-12-01T19:04:04.099Z"
+      "date": "2026-12-03",
+      "githubDate": "2026-12-03",
+      "lastUpdated": "2026-12-03T00:17:02.556Z"
     }
   ]
 }
