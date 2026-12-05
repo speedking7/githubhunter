@@ -26090,5 +26090,118 @@
     ],
     "date": "2026-12-04",
     "url": "https://github.com/zhouxiaoka/autoclip"
+  },
+  {
+    "repo": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "descriptionZh": "待翻译：Skills for Real Engineers. Straight from my .agents directory.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-05",
+    "url": "https://github.com/mattpocock/skills"
+  },
+  {
+    "repo": "bitcoin/bitcoin",
+    "description": "Bitcoin Core integration/staging tree",
+    "descriptionZh": "待翻译：Bitcoin Core integration/staging tree",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-05",
+    "url": "https://github.com/bitcoin/bitcoin"
+  },
+  {
+    "repo": "thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "descriptionZh": "待翻译：The Open Standard for Generative UI",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-05",
+    "url": "https://github.com/thesysdev/openui"
+  },
+  {
+    "repo": "andrewyng/openworker",
+    "description": "",
+    "descriptionZh": "待翻译：andrewyng/openworker",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-05",
+    "url": "https://github.com/andrewyng/openworker"
+  },
+  {
+    "repo": "Universidade-Livre/ciencia-da-computacao",
+    "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+    "descriptionZh": "待翻译：🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-05",
+    "url": "https://github.com/Universidade-Livre/ciencia-da-computacao"
+  },
+  {
+    "repo": "ravindu644/Droidspaces-OSS",
+    "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+    "descriptionZh": "待翻译：A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+    "tags": [
+      "harness"
+    ],
+    "date": "2026-12-05",
+    "url": "https://github.com/ravindu644/Droidspaces-OSS"
+  },
+  {
+    "repo": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "descriptionZh": "待翻译：Autonomous Hacking Agent for Red Team",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-05",
+    "url": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+    "repo": "Infisical/infisical",
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "descriptionZh": "待翻译：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-05",
+    "url": "https://github.com/Infisical/infisical"
+  },
+  {
+    "repo": "cursor/plugins",
+    "description": "Cursor plugin specification and official plugins",
+    "descriptionZh": "待翻译：Cursor plugin specification and official plugins",
+    "tags": [
+      "编辑器插件"
+    ],
+    "date": "2026-12-05",
+    "url": "https://github.com/cursor/plugins"
+  },
+  {
+    "repo": "ChromeDevTools/chrome-devtools-mcp",
+    "description": "Chrome DevTools for coding agents",
+    "descriptionZh": "待翻译：Chrome DevTools for coding agents",
+    "tags": [
+      "AI代理",
+      "开发者工具"
+    ],
+    "date": "2026-12-05",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+  },
+  {
+    "repo": "TauricResearch/TradingAgents",
+    "description": "TradingAgents: Towards Agentic Finance Research",
+    "descriptionZh": "待翻译：TradingAgents: Towards Agentic Finance Research",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-05",
+    "url": "https://github.com/TauricResearch/TradingAgents"
   }
 ]
