@@ -1,19 +1,73 @@
 {
   "meta": {
-    "date": "2026-12-05",
-    "githubDate": "2026-12-05",
-    "lastUpdated": "2026-12-05T10:30:59.230Z",
+    "date": "2026-12-06",
+    "githubDate": "2026-12-06",
+    "lastUpdated": "2026-12-06T10:12:36.205Z",
     "status": "live",
     "source": "github-trending-html",
     "timezone": "UTC",
     "issues": [
       {
-        "day": "05",
-        "title": "GitHub 热门日报 · 11 个项目"
+        "day": "06",
+        "title": "GitHub 热门日报 · 14 个项目"
       }
     ]
   },
   "products": [
+    {
+      "repo": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "descriptionZh": "待翻译：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理"
+      ],
+      "language": "TypeScript",
+      "starsToday": 499,
+      "starsTotal": 32223,
+      "forks": 2738,
+      "url": "https://github.com/Infisical/infisical",
+      "rank": 1,
+      "date": "2026-12-06",
+      "githubDate": "2026-12-06",
+      "lastUpdated": "2026-12-06T10:12:36.205Z"
+    },
+    {
+      "repo": "jundot/omlx",
+      "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "descriptionZh": "待翻译：LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "readmeSummary": "",
+      "tags": [
+        "模型/LLM"
+      ],
+      "language": "Python",
+      "starsToday": 81,
+      "starsTotal": 24582,
+      "forks": 2366,
+      "url": "https://github.com/jundot/omlx",
+      "rank": 2,
+      "date": "2026-12-06",
+      "githubDate": "2026-12-06",
+      "lastUpdated": "2026-12-06T10:12:36.205Z"
+    },
+    {
+      "repo": "unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "descriptionZh": "待翻译：Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "readmeSummary": "",
+      "tags": [
+        "模型/LLM"
+      ],
+      "language": "Python",
+      "starsToday": 181,
+      "starsTotal": 81391,
+      "forks": 7687,
+      "url": "https://github.com/unslothai/unsloth",
+      "rank": 3,
+      "date": "2026-12-06",
+      "githubDate": "2026-12-06",
+      "lastUpdated": "2026-12-06T10:12:36.205Z"
+    },
     {
       "repo": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
@@ -25,14 +79,14 @@
         "skills"
       ],
       "language": "Shell",
-      "starsToday": 694,
-      "starsTotal": 339942,
-      "forks": 28787,
+      "starsToday": 1125,
+      "starsTotal": 340817,
+      "forks": 28916,
       "url": "https://github.com/mattpocock/skills",
-      "rank": 1,
-      "date": "2026-12-05",
-      "githubDate": "2026-12-05",
-      "lastUpdated": "2026-12-05T10:30:59.230Z"
+      "rank": 4,
+      "date": "2026-12-06",
+      "githubDate": "2026-12-06",
+      "lastUpdated": "2026-12-06T10:12:36.205Z"
     },
     {
       "repo": "bitcoin/bitcoin",
@@ -43,122 +97,52 @@
         "其他"
       ],
       "language": "C++",
-      "starsToday": 49,
-      "starsTotal": 91158,
-      "forks": 39583,
+      "starsToday": 307,
+      "starsTotal": 91393,
+      "forks": 39669,
       "url": "https://github.com/bitcoin/bitcoin",
-      "rank": 2,
-      "date": "2026-12-05",
-      "githubDate": "2026-12-05",
-      "lastUpdated": "2026-12-05T10:30:59.230Z"
-    },
-    {
-      "repo": "thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "descriptionZh": "待翻译：The Open Standard for Generative UI",
-      "readmeSummary": "",
-      "tags": [
-        "其他"
-      ],
-      "language": "TypeScript",
-      "starsToday": 231,
-      "starsTotal": 17614,
-      "forks": 1246,
-      "url": "https://github.com/thesysdev/openui",
-      "rank": 3,
-      "date": "2026-12-05",
-      "githubDate": "2026-12-05",
-      "lastUpdated": "2026-12-05T10:30:59.230Z"
-    },
-    {
-      "repo": "andrewyng/openworker",
-      "description": "",
-      "descriptionZh": "待翻译：andrewyng/openworker",
-      "readmeSummary": "",
-      "tags": [
-        "其他"
-      ],
-      "language": "Python",
-      "starsToday": 297,
-      "starsTotal": 20609,
-      "forks": 3004,
-      "url": "https://github.com/andrewyng/openworker",
-      "rank": 4,
-      "date": "2026-12-05",
-      "githubDate": "2026-12-05",
-      "lastUpdated": "2026-12-05T10:30:59.230Z"
-    },
-    {
-      "repo": "Universidade-Livre/ciencia-da-computacao",
-      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-      "descriptionZh": "待翻译：🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-      "readmeSummary": "",
-      "tags": [
-        "其他"
-      ],
-      "language": "",
-      "starsToday": 59,
-      "starsTotal": 21377,
-      "forks": 1772,
-      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
       "rank": 5,
-      "date": "2026-12-05",
-      "githubDate": "2026-12-05",
-      "lastUpdated": "2026-12-05T10:30:59.230Z"
+      "date": "2026-12-06",
+      "githubDate": "2026-12-06",
+      "lastUpdated": "2026-12-06T10:12:36.205Z"
     },
     {
-      "repo": "ravindu644/Droidspaces-OSS",
-      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-      "descriptionZh": "待翻译：A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "repo": "Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "descriptionZh": "待翻译：Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "readmeSummary": "",
       "tags": [
-        "harness"
+        "开发框架",
+        "模型/LLM",
+        "开发者工具"
       ],
-      "language": "Kotlin",
-      "starsToday": 135,
-      "starsTotal": 3239,
-      "forks": 416,
-      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "language": "C++",
+      "starsToday": 804,
+      "starsTotal": 52475,
+      "forks": 6071,
+      "url": "https://github.com/Niko1221/Strata",
       "rank": 6,
-      "date": "2026-12-05",
-      "githubDate": "2026-12-05",
-      "lastUpdated": "2026-12-05T10:30:59.230Z"
+      "date": "2026-12-06",
+      "githubDate": "2026-12-06",
+      "lastUpdated": "2026-12-06T10:12:36.205Z"
     },
     {
-      "repo": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "descriptionZh": "待翻译：Autonomous Hacking Agent for Red Team",
+      "repo": "ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "descriptionZh": "待翻译：LLM inference in C/C++",
       "readmeSummary": "",
       "tags": [
-        "AI代理"
+        "模型/LLM"
       ],
-      "language": "Python",
-      "starsToday": 28,
-      "starsTotal": 7404,
-      "forks": 1496,
-      "url": "https://github.com/BitterSecurity/Decepticon",
+      "language": "C++",
+      "starsToday": 173,
+      "starsTotal": 137796,
+      "forks": 26701,
+      "url": "https://github.com/ggml-org/llama.cpp",
       "rank": 7,
-      "date": "2026-12-05",
-      "githubDate": "2026-12-05",
-      "lastUpdated": "2026-12-05T10:30:59.230Z"
-    },
-    {
-      "repo": "Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "descriptionZh": "待翻译：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理"
-      ],
-      "language": "TypeScript",
-      "starsToday": 66,
-      "starsTotal": 31560,
-      "forks": 2628,
-      "url": "https://github.com/Infisical/infisical",
-      "rank": 8,
-      "date": "2026-12-05",
-      "githubDate": "2026-12-05",
-      "lastUpdated": "2026-12-05T10:30:59.230Z"
+      "date": "2026-12-06",
+      "githubDate": "2026-12-06",
+      "lastUpdated": "2026-12-06T10:12:36.205Z"
     },
     {
       "repo": "cursor/plugins",
@@ -169,14 +153,70 @@
         "编辑器插件"
       ],
       "language": "TypeScript",
-      "starsToday": 279,
-      "starsTotal": 21762,
-      "forks": 2683,
+      "starsToday": 274,
+      "starsTotal": 22000,
+      "forks": 2769,
       "url": "https://github.com/cursor/plugins",
+      "rank": 8,
+      "date": "2026-12-06",
+      "githubDate": "2026-12-06",
+      "lastUpdated": "2026-12-06T10:12:36.205Z"
+    },
+    {
+      "repo": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "descriptionZh": "待翻译：The Open Standard for Generative UI",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "TypeScript",
+      "starsToday": 964,
+      "starsTotal": 18632,
+      "forks": 1356,
+      "url": "https://github.com/thesysdev/openui",
       "rank": 9,
-      "date": "2026-12-05",
-      "githubDate": "2026-12-05",
-      "lastUpdated": "2026-12-05T10:30:59.230Z"
+      "date": "2026-12-06",
+      "githubDate": "2026-12-06",
+      "lastUpdated": "2026-12-06T10:12:36.205Z"
+    },
+    {
+      "repo": "Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "descriptionZh": "待翻译：Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "readmeSummary": "",
+      "tags": [
+        "harness",
+        "编辑器插件"
+      ],
+      "language": "Python",
+      "starsToday": 397,
+      "starsTotal": 77589,
+      "forks": 12125,
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "rank": 10,
+      "date": "2026-12-06",
+      "githubDate": "2026-12-06",
+      "lastUpdated": "2026-12-06T10:12:36.205Z"
+    },
+    {
+      "repo": "figma/mcp-server-guide",
+      "description": "A guide on how to use the Figma MCP server",
+      "descriptionZh": "待翻译：A guide on how to use the Figma MCP server",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理",
+        "学习资源"
+      ],
+      "language": "Python",
+      "starsToday": 14,
+      "starsTotal": 2467,
+      "forks": 309,
+      "url": "https://github.com/figma/mcp-server-guide",
+      "rank": 11,
+      "date": "2026-12-06",
+      "githubDate": "2026-12-06",
+      "lastUpdated": "2026-12-06T10:12:36.205Z"
     },
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
@@ -188,32 +228,51 @@
         "开发者工具"
       ],
       "language": "TypeScript",
-      "starsToday": 158,
-      "starsTotal": 60761,
-      "forks": 4956,
+      "starsToday": 345,
+      "starsTotal": 61141,
+      "forks": 5055,
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "rank": 10,
-      "date": "2026-12-05",
-      "githubDate": "2026-12-05",
-      "lastUpdated": "2026-12-05T10:30:59.230Z"
+      "rank": 12,
+      "date": "2026-12-06",
+      "githubDate": "2026-12-06",
+      "lastUpdated": "2026-12-06T10:12:36.205Z"
     },
     {
-      "repo": "TauricResearch/TradingAgents",
-      "description": "TradingAgents: Towards Agentic Finance Research",
-      "descriptionZh": "待翻译：TradingAgents: Towards Agentic Finance Research",
+      "repo": "VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "descriptionZh": "待翻译：A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "readmeSummary": "",
       "tags": [
-        "AI代理"
+        "AI代理",
+        "UI组件"
+      ],
+      "language": "",
+      "starsToday": 1600,
+      "starsTotal": 135301,
+      "forks": 14862,
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "rank": 13,
+      "date": "2026-12-06",
+      "githubDate": "2026-12-06",
+      "lastUpdated": "2026-12-06T10:12:36.205Z"
+    },
+    {
+      "repo": "ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "descriptionZh": "待翻译：Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "readmeSummary": "",
+      "tags": [
+        "自动化"
       ],
       "language": "TypeScript",
-      "starsToday": 215,
-      "starsTotal": 125393,
-      "forks": 23981,
-      "url": "https://github.com/TauricResearch/TradingAgents",
-      "rank": 11,
-      "date": "2026-12-05",
-      "githubDate": "2026-12-05",
-      "lastUpdated": "2026-12-05T10:30:59.230Z"
+      "starsToday": 167,
+      "starsTotal": 3379,
+      "forks": 7378,
+      "url": "https://github.com/ArnasDon/wacrm",
+      "rank": 14,
+      "date": "2026-12-06",
+      "githubDate": "2026-12-06",
+      "lastUpdated": "2026-12-06T10:12:36.205Z"
     }
   ]
 }

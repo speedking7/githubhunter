@@ -26203,5 +26203,153 @@
     ],
     "date": "2026-12-05",
     "url": "https://github.com/TauricResearch/TradingAgents"
+  },
+  {
+    "repo": "Infisical/infisical",
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "descriptionZh": "待翻译：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-06",
+    "url": "https://github.com/Infisical/infisical"
+  },
+  {
+    "repo": "jundot/omlx",
+    "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "descriptionZh": "待翻译：LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "tags": [
+      "模型/LLM"
+    ],
+    "date": "2026-12-06",
+    "url": "https://github.com/jundot/omlx"
+  },
+  {
+    "repo": "unslothai/unsloth",
+    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "descriptionZh": "待翻译：Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "tags": [
+      "模型/LLM"
+    ],
+    "date": "2026-12-06",
+    "url": "https://github.com/unslothai/unsloth"
+  },
+  {
+    "repo": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "descriptionZh": "待翻译：Skills for Real Engineers. Straight from my .agents directory.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-06",
+    "url": "https://github.com/mattpocock/skills"
+  },
+  {
+    "repo": "bitcoin/bitcoin",
+    "description": "Bitcoin Core integration/staging tree",
+    "descriptionZh": "待翻译：Bitcoin Core integration/staging tree",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-06",
+    "url": "https://github.com/bitcoin/bitcoin"
+  },
+  {
+    "repo": "Niko1221/Strata",
+    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "descriptionZh": "待翻译：Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "tags": [
+      "开发框架",
+      "模型/LLM",
+      "开发者工具"
+    ],
+    "date": "2026-12-06",
+    "url": "https://github.com/Niko1221/Strata"
+  },
+  {
+    "repo": "ggml-org/llama.cpp",
+    "description": "LLM inference in C/C++",
+    "descriptionZh": "待翻译：LLM inference in C/C++",
+    "tags": [
+      "模型/LLM"
+    ],
+    "date": "2026-12-06",
+    "url": "https://github.com/ggml-org/llama.cpp"
+  },
+  {
+    "repo": "cursor/plugins",
+    "description": "Cursor plugin specification and official plugins",
+    "descriptionZh": "待翻译：Cursor plugin specification and official plugins",
+    "tags": [
+      "编辑器插件"
+    ],
+    "date": "2026-12-06",
+    "url": "https://github.com/cursor/plugins"
+  },
+  {
+    "repo": "thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "descriptionZh": "待翻译：The Open Standard for Generative UI",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-06",
+    "url": "https://github.com/thesysdev/openui"
+  },
+  {
+    "repo": "Alishahryar1/free-claude-code",
+    "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+    "descriptionZh": "待翻译：Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+    "tags": [
+      "harness",
+      "编辑器插件"
+    ],
+    "date": "2026-12-06",
+    "url": "https://github.com/Alishahryar1/free-claude-code"
+  },
+  {
+    "repo": "figma/mcp-server-guide",
+    "description": "A guide on how to use the Figma MCP server",
+    "descriptionZh": "待翻译：A guide on how to use the Figma MCP server",
+    "tags": [
+      "AI代理",
+      "学习资源"
+    ],
+    "date": "2026-12-06",
+    "url": "https://github.com/figma/mcp-server-guide"
+  },
+  {
+    "repo": "ChromeDevTools/chrome-devtools-mcp",
+    "description": "Chrome DevTools for coding agents",
+    "descriptionZh": "待翻译：Chrome DevTools for coding agents",
+    "tags": [
+      "AI代理",
+      "开发者工具"
+    ],
+    "date": "2026-12-06",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+  },
+  {
+    "repo": "VoltAgent/awesome-design-md",
+    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "descriptionZh": "待翻译：A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "tags": [
+      "AI代理",
+      "UI组件"
+    ],
+    "date": "2026-12-06",
+    "url": "https://github.com/VoltAgent/awesome-design-md"
+  },
+  {
+    "repo": "ArnasDon/wacrm",
+    "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "descriptionZh": "待翻译：Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "tags": [
+      "自动化"
+    ],
+    "date": "2026-12-06",
+    "url": "https://github.com/ArnasDon/wacrm"
   }
 ]

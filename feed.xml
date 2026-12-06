@@ -5,12 +5,36 @@
     <link>https://githubhunter.example</link>
     <description>每天一份 GitHub Trending 中文精选</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 13:11:28 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 10:12:39 GMT</lastBuildDate>
+    <item>
+      <title>Infisical/infisical</title>
+      <link>https://github.com/Infisical/infisical</link>
+      <guid>https://github.com/Infisical/infisical</guid>
+      <pubDate>Sun, 06 Dec 2026 10:12:36 GMT</pubDate>
+      <description>待翻译：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</description>
+      <category>AI代理</category>
+    </item>
+    <item>
+      <title>jundot/omlx</title>
+      <link>https://github.com/jundot/omlx</link>
+      <guid>https://github.com/jundot/omlx</guid>
+      <pubDate>Sun, 06 Dec 2026 10:12:36 GMT</pubDate>
+      <description>待翻译：LLM inference server with continuous batching &amp;amp; SSD caching for Apple Silicon — managed from the macOS menu bar</description>
+      <category>模型/LLM</category>
+    </item>
+    <item>
+      <title>unslothai/unsloth</title>
+      <link>https://github.com/unslothai/unsloth</link>
+      <guid>https://github.com/unslothai/unsloth</guid>
+      <pubDate>Sun, 06 Dec 2026 10:12:36 GMT</pubDate>
+      <description>待翻译：Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.</description>
+      <category>模型/LLM</category>
+    </item>
     <item>
       <title>mattpocock/skills</title>
       <link>https://github.com/mattpocock/skills</link>
       <guid>https://github.com/mattpocock/skills</guid>
-      <pubDate>Sat, 05 Dec 2026 10:30:59 GMT</pubDate>
+      <pubDate>Sun, 06 Dec 2026 10:12:36 GMT</pubDate>
       <description>待翻译：Skills for Real Engineers. Straight from my .agents directory.</description>
       <category>开发框架, AI代理, skills</category>
     </item>
@@ -18,81 +42,88 @@
       <title>bitcoin/bitcoin</title>
       <link>https://github.com/bitcoin/bitcoin</link>
       <guid>https://github.com/bitcoin/bitcoin</guid>
-      <pubDate>Sat, 05 Dec 2026 10:30:59 GMT</pubDate>
+      <pubDate>Sun, 06 Dec 2026 10:12:36 GMT</pubDate>
       <description>待翻译：Bitcoin Core integration/staging tree</description>
       <category>其他</category>
     </item>
     <item>
-      <title>thesysdev/openui</title>
-      <link>https://github.com/thesysdev/openui</link>
-      <guid>https://github.com/thesysdev/openui</guid>
-      <pubDate>Sat, 05 Dec 2026 10:30:59 GMT</pubDate>
-      <description>待翻译：The Open Standard for Generative UI</description>
-      <category>其他</category>
+      <title>Niko1221/Strata</title>
+      <link>https://github.com/Niko1221/Strata</link>
+      <guid>https://github.com/Niko1221/Strata</guid>
+      <pubDate>Sun, 06 Dec 2026 10:12:36 GMT</pubDate>
+      <description>待翻译：Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.</description>
+      <category>开发框架, 模型/LLM, 开发者工具</category>
     </item>
     <item>
-      <title>andrewyng/openworker</title>
-      <link>https://github.com/andrewyng/openworker</link>
-      <guid>https://github.com/andrewyng/openworker</guid>
-      <pubDate>Sat, 05 Dec 2026 10:30:59 GMT</pubDate>
-      <description>待翻译：andrewyng/openworker</description>
-      <category>其他</category>
-    </item>
-    <item>
-      <title>Universidade-Livre/ciencia-da-computacao</title>
-      <link>https://github.com/Universidade-Livre/ciencia-da-computacao</link>
-      <guid>https://github.com/Universidade-Livre/ciencia-da-computacao</guid>
-      <pubDate>Sat, 05 Dec 2026 10:30:59 GMT</pubDate>
-      <description>待翻译：🎓 Um caminho para a educação autodidata em Ciência da Computação!</description>
-      <category>其他</category>
-    </item>
-    <item>
-      <title>ravindu644/Droidspaces-OSS</title>
-      <link>https://github.com/ravindu644/Droidspaces-OSS</link>
-      <guid>https://github.com/ravindu644/Droidspaces-OSS</guid>
-      <pubDate>Sat, 05 Dec 2026 10:30:59 GMT</pubDate>
-      <description>待翻译：A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty</description>
-      <category>harness</category>
-    </item>
-    <item>
-      <title>BitterSecurity/Decepticon</title>
-      <link>https://github.com/BitterSecurity/Decepticon</link>
-      <guid>https://github.com/BitterSecurity/Decepticon</guid>
-      <pubDate>Sat, 05 Dec 2026 10:30:59 GMT</pubDate>
-      <description>待翻译：Autonomous Hacking Agent for Red Team</description>
-      <category>AI代理</category>
-    </item>
-    <item>
-      <title>Infisical/infisical</title>
-      <link>https://github.com/Infisical/infisical</link>
-      <guid>https://github.com/Infisical/infisical</guid>
-      <pubDate>Sat, 05 Dec 2026 10:30:59 GMT</pubDate>
-      <description>待翻译：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</description>
-      <category>AI代理</category>
+      <title>ggml-org/llama.cpp</title>
+      <link>https://github.com/ggml-org/llama.cpp</link>
+      <guid>https://github.com/ggml-org/llama.cpp</guid>
+      <pubDate>Sun, 06 Dec 2026 10:12:36 GMT</pubDate>
+      <description>待翻译：LLM inference in C/C++</description>
+      <category>模型/LLM</category>
     </item>
     <item>
       <title>cursor/plugins</title>
       <link>https://github.com/cursor/plugins</link>
       <guid>https://github.com/cursor/plugins</guid>
-      <pubDate>Sat, 05 Dec 2026 10:30:59 GMT</pubDate>
+      <pubDate>Sun, 06 Dec 2026 10:12:36 GMT</pubDate>
       <description>待翻译：Cursor plugin specification and official plugins</description>
       <category>编辑器插件</category>
+    </item>
+    <item>
+      <title>thesysdev/openui</title>
+      <link>https://github.com/thesysdev/openui</link>
+      <guid>https://github.com/thesysdev/openui</guid>
+      <pubDate>Sun, 06 Dec 2026 10:12:36 GMT</pubDate>
+      <description>待翻译：The Open Standard for Generative UI</description>
+      <category>其他</category>
+    </item>
+    <item>
+      <title>Alishahryar1/free-claude-code</title>
+      <link>https://github.com/Alishahryar1/free-claude-code</link>
+      <guid>https://github.com/Alishahryar1/free-claude-code</guid>
+      <pubDate>Sun, 06 Dec 2026 10:12:36 GMT</pubDate>
+      <description>待翻译：Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)</description>
+      <category>harness, 编辑器插件</category>
+    </item>
+    <item>
+      <title>figma/mcp-server-guide</title>
+      <link>https://github.com/figma/mcp-server-guide</link>
+      <guid>https://github.com/figma/mcp-server-guide</guid>
+      <pubDate>Sun, 06 Dec 2026 10:12:36 GMT</pubDate>
+      <description>待翻译：A guide on how to use the Figma MCP server</description>
+      <category>AI代理, 学习资源</category>
     </item>
     <item>
       <title>ChromeDevTools/chrome-devtools-mcp</title>
       <link>https://github.com/ChromeDevTools/chrome-devtools-mcp</link>
       <guid>https://github.com/ChromeDevTools/chrome-devtools-mcp</guid>
-      <pubDate>Sat, 05 Dec 2026 10:30:59 GMT</pubDate>
+      <pubDate>Sun, 06 Dec 2026 10:12:36 GMT</pubDate>
       <description>待翻译：Chrome DevTools for coding agents</description>
       <category>AI代理, 开发者工具</category>
     </item>
     <item>
-      <title>TauricResearch/TradingAgents</title>
-      <link>https://github.com/TauricResearch/TradingAgents</link>
-      <guid>https://github.com/TauricResearch/TradingAgents</guid>
-      <pubDate>Sat, 05 Dec 2026 10:30:59 GMT</pubDate>
-      <description>待翻译：TradingAgents: Towards Agentic Finance Research</description>
-      <category>AI代理</category>
+      <title>VoltAgent/awesome-design-md</title>
+      <link>https://github.com/VoltAgent/awesome-design-md</link>
+      <guid>https://github.com/VoltAgent/awesome-design-md</guid>
+      <pubDate>Sun, 06 Dec 2026 10:12:36 GMT</pubDate>
+      <description>待翻译：A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.</description>
+      <category>AI代理, UI组件</category>
+    </item>
+    <item>
+      <title>ArnasDon/wacrm</title>
+      <link>https://github.com/ArnasDon/wacrm</link>
+      <guid>https://github.com/ArnasDon/wacrm</guid>
+      <pubDate>Sun, 06 Dec 2026 10:12:36 GMT</pubDate>
+      <description>待翻译：Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.</description>
+      <category>自动化</category>
+    </item>
+    <item>
+      <title>GitHub 热门日报 · 14 个项目</title>
+      <link>https://githubhunter.example/data/issues/2026-12-06.json</link>
+      <guid>https://githubhunter.example/data/issues/2026-12-06.json</guid>
+      <pubDate>Sun, 06 Dec 2026 10:12:36 GMT</pubDate>
+      <description>GitHub 热门日报 · 14 个项目</description>
     </item>
     <item>
       <title>GitHub 热门日报 · 11 个项目</title>
