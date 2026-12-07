@@ -26351,5 +26351,174 @@
     ],
     "date": "2026-12-06",
     "url": "https://github.com/ArnasDon/wacrm"
+  },
+  {
+    "repo": "RinDig/icm-architect",
+    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "descriptionZh": "待翻译：Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "tags": [
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-07",
+    "url": "https://github.com/RinDig/icm-architect"
+  },
+  {
+    "repo": "Niko1221/Strata",
+    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "descriptionZh": "待翻译：Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "tags": [
+      "开发框架",
+      "模型/LLM",
+      "开发者工具"
+    ],
+    "date": "2026-12-07",
+    "url": "https://github.com/Niko1221/Strata"
+  },
+  {
+    "repo": "bitcoin/bitcoin",
+    "description": "Bitcoin Core integration/staging tree",
+    "descriptionZh": "待翻译：Bitcoin Core integration/staging tree",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-07",
+    "url": "https://github.com/bitcoin/bitcoin"
+  },
+  {
+    "repo": "thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "descriptionZh": "待翻译：The Open Standard for Generative UI",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-07",
+    "url": "https://github.com/thesysdev/openui"
+  },
+  {
+    "repo": "Infisical/infisical",
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "descriptionZh": "待翻译：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-07",
+    "url": "https://github.com/Infisical/infisical"
+  },
+  {
+    "repo": "jesdga95/basalt",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "descriptionZh": "待翻译：Local inference engine optimized for NVIDIA Blackwell",
+    "tags": [
+      "开发框架",
+      "模型/LLM"
+    ],
+    "date": "2026-12-07",
+    "url": "https://github.com/jesdga95/basalt"
+  },
+  {
+    "repo": "magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "descriptionZh": "待翻译：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "tags": [
+      "开发框架",
+      "模型/LLM"
+    ],
+    "date": "2026-12-07",
+    "url": "https://github.com/magnitudedev/magnitude"
+  },
+  {
+    "repo": "unslothai/unsloth",
+    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "descriptionZh": "待翻译：Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "tags": [
+      "模型/LLM"
+    ],
+    "date": "2026-12-07",
+    "url": "https://github.com/unslothai/unsloth"
+  },
+  {
+    "repo": "jundot/omlx",
+    "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "descriptionZh": "待翻译：LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "tags": [
+      "模型/LLM"
+    ],
+    "date": "2026-12-07",
+    "url": "https://github.com/jundot/omlx"
+  },
+  {
+    "repo": "lukasz-madon/awesome-remote-job",
+    "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+    "descriptionZh": "待翻译：A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+    "tags": [
+      "学习资源"
+    ],
+    "date": "2026-12-07",
+    "url": "https://github.com/lukasz-madon/awesome-remote-job"
+  },
+  {
+    "repo": "flectar/mail",
+    "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+    "descriptionZh": "待翻译：Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+    "tags": [
+      "记忆管理"
+    ],
+    "date": "2026-12-07",
+    "url": "https://github.com/flectar/mail"
+  },
+  {
+    "repo": "jackwener/OpenCLI",
+    "description": "Make Any Website into CLI &amp; Use your logged-in browser by AI agent.",
+    "descriptionZh": "待翻译：Make Any Website into CLI &amp; Use your logged-in browser by AI agent.",
+    "tags": [
+      "AI代理",
+      "开发者工具"
+    ],
+    "date": "2026-12-07",
+    "url": "https://github.com/jackwener/OpenCLI"
+  },
+  {
+    "repo": "ChromeDevTools/chrome-devtools-mcp",
+    "description": "Chrome DevTools for coding agents",
+    "descriptionZh": "待翻译：Chrome DevTools for coding agents",
+    "tags": [
+      "AI代理",
+      "开发者工具"
+    ],
+    "date": "2026-12-07",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+  },
+  {
+    "repo": "avelino/awesome-go",
+    "description": "A curated list of awesome Go frameworks, libraries and software",
+    "descriptionZh": "待翻译：A curated list of awesome Go frameworks, libraries and software",
+    "tags": [
+      "开发框架",
+      "学习资源"
+    ],
+    "date": "2026-12-07",
+    "url": "https://github.com/avelino/awesome-go"
+  },
+  {
+    "repo": "tt-a1i/archify",
+    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "descriptionZh": "待翻译：Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "tags": [
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-07",
+    "url": "https://github.com/tt-a1i/archify"
+  },
+  {
+    "repo": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "descriptionZh": "待翻译：Autonomous Hacking Agent for Red Team",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-07",
+    "url": "https://github.com/BitterSecurity/Decepticon"
   }
 ]
