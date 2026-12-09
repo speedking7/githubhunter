@@ -1,15 +1,15 @@
 {
   "meta": {
-    "date": "2026-12-08",
-    "githubDate": "2026-12-08",
-    "lastUpdated": "2026-12-08T13:03:35.374Z",
+    "date": "2026-12-09",
+    "githubDate": "2026-12-09",
+    "lastUpdated": "2026-12-09T14:40:13.939Z",
     "status": "live",
     "source": "github-trending-html",
     "timezone": "UTC",
     "issues": [
       {
-        "day": "08",
-        "title": "GitHub 热门日报 · 21 个项目"
+        "day": "09",
+        "title": "GitHub 热门日报 · 13 个项目"
       }
     ]
   },
@@ -24,52 +24,89 @@
         "开发者工具"
       ],
       "language": "TypeScript",
-      "starsToday": 400,
-      "starsTotal": 62018,
-      "forks": 5254,
+      "starsToday": 577,
+      "starsTotal": 62708,
+      "forks": 5280,
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "rank": 1,
-      "date": "2026-12-08",
-      "githubDate": "2026-12-08",
-      "lastUpdated": "2026-12-08T13:03:35.374Z"
+      "date": "2026-12-09",
+      "githubDate": "2026-12-09",
+      "lastUpdated": "2026-12-09T14:40:13.939Z"
     },
     {
-      "repo": "helm/helm",
-      "description": "The Kubernetes Package Manager",
-      "descriptionZh": "待翻译：The Kubernetes Package Manager",
+      "repo": "magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "descriptionZh": "待翻译：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "readmeSummary": "",
       "tags": [
-        "SDK/库",
-        "DevOps"
+        "开发框架",
+        "模型/LLM"
       ],
-      "language": "Go",
-      "starsToday": 17,
-      "starsTotal": 30653,
-      "forks": 7976,
-      "url": "https://github.com/helm/helm",
+      "language": "Rust",
+      "starsToday": 1585,
+      "starsTotal": 14210,
+      "forks": 1197,
+      "url": "https://github.com/magnitudedev/magnitude",
       "rank": 2,
-      "date": "2026-12-08",
-      "githubDate": "2026-12-08",
-      "lastUpdated": "2026-12-08T13:03:35.374Z"
+      "date": "2026-12-09",
+      "githubDate": "2026-12-09",
+      "lastUpdated": "2026-12-09T14:40:13.939Z"
     },
     {
-      "repo": "RinDig/icm-architect",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "descriptionZh": "待翻译：Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "repo": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "descriptionZh": "待翻译：Autonomous Hacking Agent for Red Team",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理"
+      ],
+      "language": "Python",
+      "starsToday": 602,
+      "starsTotal": 9587,
+      "forks": 1866,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "rank": 3,
+      "date": "2026-12-09",
+      "githubDate": "2026-12-09",
+      "lastUpdated": "2026-12-09T14:40:13.939Z"
+    },
+    {
+      "repo": "unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "descriptionZh": "待翻译：Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "readmeSummary": "",
+      "tags": [
+        "模型/LLM"
+      ],
+      "language": "Python",
+      "starsToday": 344,
+      "starsTotal": 82729,
+      "forks": 7964,
+      "url": "https://github.com/unslothai/unsloth",
+      "rank": 4,
+      "date": "2026-12-09",
+      "githubDate": "2026-12-09",
+      "lastUpdated": "2026-12-09T14:40:13.939Z"
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "descriptionZh": "待翻译：Hindsight: Agent Memory That Learns",
       "readmeSummary": "",
       "tags": [
         "AI代理",
-        "skills"
+        "记忆管理",
+        "学习资源"
       ],
       "language": "Python",
-      "starsToday": 1704,
-      "starsTotal": 9622,
-      "forks": 923,
-      "url": "https://github.com/RinDig/icm-architect",
-      "rank": 3,
-      "date": "2026-12-08",
-      "githubDate": "2026-12-08",
-      "lastUpdated": "2026-12-08T13:03:35.374Z"
+      "starsToday": 1563,
+      "starsTotal": 67016,
+      "forks": 7890,
+      "url": "https://github.com/hindsightai/hindsight",
+      "rank": 5,
+      "date": "2026-12-09",
+      "githubDate": "2026-12-09",
+      "lastUpdated": "2026-12-09T14:40:13.939Z"
     },
     {
       "repo": "ruvnet/ruflo",
@@ -86,179 +123,93 @@
         "学习资源"
       ],
       "language": "TypeScript",
-      "starsToday": 135,
-      "starsTotal": 83201,
-      "forks": 9835,
+      "starsToday": 470,
+      "starsTotal": 83667,
+      "forks": 9877,
       "url": "https://github.com/ruvnet/ruflo",
-      "rank": 4,
-      "date": "2026-12-08",
-      "githubDate": "2026-12-08",
-      "lastUpdated": "2026-12-08T13:03:35.374Z"
+      "rank": 6,
+      "date": "2026-12-09",
+      "githubDate": "2026-12-09",
+      "lastUpdated": "2026-12-09T14:40:13.939Z"
     },
     {
-      "repo": "prettier/prettier",
-      "description": "Prettier is an opinionated code formatter.",
-      "descriptionZh": "待翻译：Prettier is an opinionated code formatter.",
+      "repo": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "descriptionZh": "待翻译：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "readmeSummary": "",
       "tags": [
-        "其他"
+        "AI代理",
+        "harness",
+        "开发者工具",
+        "数据库",
+        "可观测性",
+        "编辑器插件"
       ],
       "language": "JavaScript",
-      "starsToday": 17,
-      "starsTotal": 52545,
-      "forks": 5094,
-      "url": "https://github.com/prettier/prettier",
-      "rank": 5,
-      "date": "2026-12-08",
-      "githubDate": "2026-12-08",
-      "lastUpdated": "2026-12-08T13:03:35.374Z"
+      "starsToday": 117,
+      "starsTotal": 35262,
+      "forks": 2435,
+      "url": "https://github.com/mksglu/context-mode",
+      "rank": 7,
+      "date": "2026-12-09",
+      "githubDate": "2026-12-09",
+      "lastUpdated": "2026-12-09T14:40:13.939Z"
     },
     {
-      "repo": "fluxcd/flux2",
-      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
-      "descriptionZh": "待翻译：Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "descriptionZh": "待翻译：The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "readmeSummary": "",
       "tags": [
-        "开发者工具",
+        "AI代理",
         "DevOps"
       ],
-      "language": "Go",
-      "starsToday": 5,
-      "starsTotal": 8607,
-      "forks": 851,
-      "url": "https://github.com/fluxcd/flux2",
-      "rank": 6,
-      "date": "2026-12-08",
-      "githubDate": "2026-12-08",
-      "lastUpdated": "2026-12-08T13:03:35.374Z"
+      "language": "TypeScript",
+      "starsToday": 463,
+      "starsTotal": 5897,
+      "forks": 920,
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "rank": 8,
+      "date": "2026-12-09",
+      "githubDate": "2026-12-09",
+      "lastUpdated": "2026-12-09T14:40:13.939Z"
     },
     {
-      "repo": "rohitg00/ai-engineering-from-scratch",
-      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-      "descriptionZh": "待翻译：Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "repo": "langbot-app/LangBot",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "descriptionZh": "待翻译：Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
       "readmeSummary": "",
       "tags": [
-        "开发框架",
-        "学习资源"
+        "AI代理",
+        "自动化"
       ],
       "language": "Python",
-      "starsToday": 219,
-      "starsTotal": 82172,
-      "forks": 14851,
-      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "rank": 7,
-      "date": "2026-12-08",
-      "githubDate": "2026-12-08",
-      "lastUpdated": "2026-12-08T13:03:35.374Z"
+      "starsToday": 282,
+      "starsTotal": 20367,
+      "forks": 1926,
+      "url": "https://github.com/langbot-app/LangBot",
+      "rank": 9,
+      "date": "2026-12-09",
+      "githubDate": "2026-12-09",
+      "lastUpdated": "2026-12-09T14:40:13.939Z"
     },
     {
-      "repo": "thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "descriptionZh": "待翻译：The Open Standard for Generative UI",
+      "repo": "ethanplusai/sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "descriptionZh": "待翻译：Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "readmeSummary": "",
       "tags": [
         "其他"
       ],
-      "language": "TypeScript",
-      "starsToday": 1182,
-      "starsTotal": 21193,
-      "forks": 1672,
-      "url": "https://github.com/thesysdev/openui",
-      "rank": 8,
-      "date": "2026-12-08",
-      "githubDate": "2026-12-08",
-      "lastUpdated": "2026-12-08T13:03:35.374Z"
-    },
-    {
-      "repo": "elastic/elasticsearch",
-      "description": "Free and Open Source, Distributed, RESTful Search Engine",
-      "descriptionZh": "待翻译：Free and Open Source, Distributed, RESTful Search Engine",
-      "readmeSummary": "",
-      "tags": [
-        "开发框架"
-      ],
-      "language": "Java",
-      "starsToday": 40,
-      "starsTotal": 79011,
-      "forks": 26148,
-      "url": "https://github.com/elastic/elasticsearch",
-      "rank": 9,
-      "date": "2026-12-08",
-      "githubDate": "2026-12-08",
-      "lastUpdated": "2026-12-08T13:03:35.374Z"
-    },
-    {
-      "repo": "nodejs/node",
-      "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-      "descriptionZh": "待翻译：Node.js JavaScript runtime ✨🐢🚀✨",
-      "readmeSummary": "",
-      "tags": [
-        "harness"
-      ],
-      "language": "JavaScript",
-      "starsToday": 79,
-      "starsTotal": 123677,
-      "forks": 37974,
-      "url": "https://github.com/nodejs/node",
+      "language": "Python",
+      "starsToday": 241,
+      "starsTotal": 9461,
+      "forks": 1977,
+      "url": "https://github.com/ethanplusai/sellbird",
       "rank": 10,
-      "date": "2026-12-08",
-      "githubDate": "2026-12-08",
-      "lastUpdated": "2026-12-08T13:03:35.374Z"
-    },
-    {
-      "repo": "magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "descriptionZh": "待翻译：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "readmeSummary": "",
-      "tags": [
-        "开发框架",
-        "模型/LLM"
-      ],
-      "language": "Rust",
-      "starsToday": 1416,
-      "starsTotal": 12475,
-      "forks": 1051,
-      "url": "https://github.com/magnitudedev/magnitude",
-      "rank": 11,
-      "date": "2026-12-08",
-      "githubDate": "2026-12-08",
-      "lastUpdated": "2026-12-08T13:03:35.374Z"
-    },
-    {
-      "repo": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "descriptionZh": "待翻译：Autonomous Hacking Agent for Red Team",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理"
-      ],
-      "language": "Python",
-      "starsToday": 713,
-      "starsTotal": 8924,
-      "forks": 1802,
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "rank": 12,
-      "date": "2026-12-08",
-      "githubDate": "2026-12-08",
-      "lastUpdated": "2026-12-08T13:03:35.374Z"
-    },
-    {
-      "repo": "unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "descriptionZh": "待翻译：Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "readmeSummary": "",
-      "tags": [
-        "模型/LLM"
-      ],
-      "language": "Python",
-      "starsToday": 464,
-      "starsTotal": 82374,
-      "forks": 7936,
-      "url": "https://github.com/unslothai/unsloth",
-      "rank": 13,
-      "date": "2026-12-08",
-      "githubDate": "2026-12-08",
-      "lastUpdated": "2026-12-08T13:03:35.374Z"
+      "date": "2026-12-09",
+      "githubDate": "2026-12-09",
+      "lastUpdated": "2026-12-09T14:40:13.939Z"
     },
     {
       "repo": "rancher/rancher",
@@ -269,143 +220,51 @@
         "其他"
       ],
       "language": "Go",
-      "starsToday": 2,
-      "starsTotal": 26142,
-      "forks": 3266,
+      "starsToday": 168,
+      "starsTotal": 26318,
+      "forks": 3282,
       "url": "https://github.com/rancher/rancher",
-      "rank": 14,
-      "date": "2026-12-08",
-      "githubDate": "2026-12-08",
-      "lastUpdated": "2026-12-08T13:03:35.374Z"
+      "rank": 11,
+      "date": "2026-12-09",
+      "githubDate": "2026-12-09",
+      "lastUpdated": "2026-12-09T14:40:13.939Z"
     },
     {
-      "repo": "goharbor/harbor",
-      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
-      "descriptionZh": "待翻译：Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "descriptionZh": "待翻译：ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
       "readmeSummary": "",
       "tags": [
-        "安全"
+        "RAG",
+        "学习资源"
       ],
-      "language": "Go",
-      "starsToday": 22,
-      "starsTotal": 29904,
-      "forks": 5474,
-      "url": "https://github.com/goharbor/harbor",
-      "rank": 15,
-      "date": "2026-12-08",
-      "githubDate": "2026-12-08",
-      "lastUpdated": "2026-12-08T13:03:35.374Z"
+      "language": "CSS",
+      "starsToday": 217,
+      "starsTotal": 9438,
+      "forks": 877,
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "rank": 12,
+      "date": "2026-12-09",
+      "githubDate": "2026-12-09",
+      "lastUpdated": "2026-12-09T14:40:13.939Z"
     },
     {
-      "repo": "zeux/meshoptimizer",
-      "description": "Mesh optimization library that makes meshes smaller and faster to render",
-      "descriptionZh": "待翻译：Mesh optimization library that makes meshes smaller and faster to render",
+      "repo": "elastic/elasticsearch",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "descriptionZh": "待翻译：Free and Open Source, Distributed, RESTful Search Engine",
       "readmeSummary": "",
       "tags": [
         "开发框架"
       ],
-      "language": "C++",
-      "starsToday": 60,
-      "starsTotal": 9233,
-      "forks": 810,
-      "url": "https://github.com/zeux/meshoptimizer",
-      "rank": 16,
-      "date": "2026-12-08",
-      "githubDate": "2026-12-08",
-      "lastUpdated": "2026-12-08T13:03:35.374Z"
-    },
-    {
-      "repo": "jesdga95/basalt",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "descriptionZh": "待翻译：Local inference engine optimized for NVIDIA Blackwell",
-      "readmeSummary": "",
-      "tags": [
-        "开发框架",
-        "模型/LLM"
-      ],
-      "language": "C++",
-      "starsToday": 616,
-      "starsTotal": 4388,
-      "forks": 870,
-      "url": "https://github.com/jesdga95/basalt",
-      "rank": 17,
-      "date": "2026-12-08",
-      "githubDate": "2026-12-08",
-      "lastUpdated": "2026-12-08T13:03:35.374Z"
-    },
-    {
-      "repo": "prometheus/prometheus",
-      "description": "The Prometheus monitoring system and time series database.",
-      "descriptionZh": "待翻译：The Prometheus monitoring system and time series database.",
-      "readmeSummary": "",
-      "tags": [
-        "数据库",
-        "可观测性"
-      ],
-      "language": "Go",
-      "starsToday": 42,
-      "starsTotal": 68321,
-      "forks": 11135,
-      "url": "https://github.com/prometheus/prometheus",
-      "rank": 18,
-      "date": "2026-12-08",
-      "githubDate": "2026-12-08",
-      "lastUpdated": "2026-12-08T13:03:35.374Z"
-    },
-    {
-      "repo": "grafana/loki",
-      "description": "Like Prometheus, but for logs.",
-      "descriptionZh": "待翻译：Like Prometheus, but for logs.",
-      "readmeSummary": "",
-      "tags": [
-        "其他"
-      ],
-      "language": "Go",
-      "starsToday": 28,
-      "starsTotal": 29426,
-      "forks": 4251,
-      "url": "https://github.com/grafana/loki",
-      "rank": 19,
-      "date": "2026-12-08",
-      "githubDate": "2026-12-08",
-      "lastUpdated": "2026-12-08T13:03:35.374Z"
-    },
-    {
-      "repo": "jackwener/OpenCLI",
-      "description": "Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-      "descriptionZh": "待翻译：Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理",
-        "开发者工具"
-      ],
-      "language": "JavaScript",
-      "starsToday": 576,
-      "starsTotal": 32564,
-      "forks": 3274,
-      "url": "https://github.com/jackwener/OpenCLI",
-      "rank": 20,
-      "date": "2026-12-08",
-      "githubDate": "2026-12-08",
-      "lastUpdated": "2026-12-08T13:03:35.374Z"
-    },
-    {
-      "repo": "andrewyng/openworker",
-      "description": "",
-      "descriptionZh": "待翻译：andrewyng/openworker",
-      "readmeSummary": "",
-      "tags": [
-        "其他"
-      ],
-      "language": "Python",
-      "starsToday": 241,
-      "starsTotal": 22025,
-      "forks": 3275,
-      "url": "https://github.com/andrewyng/openworker",
-      "rank": 21,
-      "date": "2026-12-08",
-      "githubDate": "2026-12-08",
-      "lastUpdated": "2026-12-08T13:03:35.374Z"
+      "language": "Java",
+      "starsToday": 196,
+      "starsTotal": 79219,
+      "forks": 26183,
+      "url": "https://github.com/elastic/elasticsearch",
+      "rank": 13,
+      "date": "2026-12-09",
+      "githubDate": "2026-12-09",
+      "lastUpdated": "2026-12-09T14:40:13.939Z"
     }
   ]
 }
