@@ -27026,5 +27026,171 @@
     ],
     "date": "2026-12-10",
     "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+  },
+  {
+    "repo": "mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "descriptionZh": "待翻译：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "tags": [
+      "AI代理",
+      "harness",
+      "开发者工具",
+      "数据库",
+      "可观测性",
+      "编辑器插件"
+    ],
+    "date": "2026-12-11",
+    "url": "https://github.com/mksglu/context-mode"
+  },
+  {
+    "repo": "cloudflare/security-audit-skill",
+    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "descriptionZh": "待翻译：A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "tags": [
+      "AI代理",
+      "skills",
+      "安全"
+    ],
+    "date": "2026-12-11",
+    "url": "https://github.com/cloudflare/security-audit-skill"
+  },
+  {
+    "repo": "langbot-app/LangBot",
+    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "descriptionZh": "待翻译：AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "tags": [
+      "AI代理",
+      "自动化"
+    ],
+    "date": "2026-12-11",
+    "url": "https://github.com/langbot-app/LangBot"
+  },
+  {
+    "repo": "koala73/worldmonitor",
+    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "descriptionZh": "待翻译：Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "tags": [
+      "AI代理",
+      "可视化"
+    ],
+    "date": "2026-12-11",
+    "url": "https://github.com/koala73/worldmonitor"
+  },
+  {
+    "repo": "KKKKhazix/khazix-skills",
+    "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents",
+    "descriptionZh": "待翻译：数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents",
+    "tags": [
+      "AI代理",
+      "RAG",
+      "skills"
+    ],
+    "date": "2026-12-11",
+    "url": "https://github.com/KKKKhazix/khazix-skills"
+  },
+  {
+    "repo": "hindsightai/hindsight",
+    "description": "Hindsight: Agent Memory That Learns",
+    "descriptionZh": "待翻译：Hindsight: Agent Memory That Learns",
+    "tags": [
+      "AI代理",
+      "记忆管理",
+      "学习资源"
+    ],
+    "date": "2026-12-11",
+    "url": "https://github.com/hindsightai/hindsight"
+  },
+  {
+    "repo": "forcedotcom/sf-skills",
+    "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+    "descriptionZh": "待翻译：Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+    "tags": [
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-11",
+    "url": "https://github.com/forcedotcom/sf-skills"
+  },
+  {
+    "repo": "MiniMax-AI/minimax-code",
+    "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+    "descriptionZh": "待翻译：MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-11",
+    "url": "https://github.com/MiniMax-AI/minimax-code"
+  },
+  {
+    "repo": "MervinPraison/PraisonAI",
+    "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+    "descriptionZh": "待翻译：Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+    "tags": [
+      "开发框架",
+      "AI代理"
+    ],
+    "date": "2026-12-11",
+    "url": "https://github.com/MervinPraison/PraisonAI"
+  },
+  {
+    "repo": "DietrichGebert/ponytail",
+    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "descriptionZh": "待翻译：Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-11",
+    "url": "https://github.com/DietrichGebert/ponytail"
+  },
+  {
+    "repo": "weave-os/router",
+    "description": "Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.",
+    "descriptionZh": "待翻译：Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-11",
+    "url": "https://github.com/weave-os/router"
+  },
+  {
+    "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "description": "",
+    "descriptionZh": "待翻译：PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-11",
+    "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+  },
+  {
+    "repo": "XiaomingX/ai-money-maker-handbook",
+    "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+    "descriptionZh": "待翻译：ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+    "tags": [
+      "RAG",
+      "学习资源"
+    ],
+    "date": "2026-12-11",
+    "url": "https://github.com/XiaomingX/ai-money-maker-handbook"
+  },
+  {
+    "repo": "zed-industries/gpui",
+    "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+    "descriptionZh": "待翻译：A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+    "tags": [
+      "开发框架"
+    ],
+    "date": "2026-12-11",
+    "url": "https://github.com/zed-industries/gpui"
+  },
+  {
+    "repo": "xtool-org/xtool",
+    "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+    "descriptionZh": "待翻译：Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+    "tags": [
+      "DevOps"
+    ],
+    "date": "2026-12-11",
+    "url": "https://github.com/xtool-org/xtool"
   }
 ]
