@@ -1,15 +1,15 @@
 {
   "meta": {
-    "date": "2026-12-11",
-    "githubDate": "2026-12-11",
-    "lastUpdated": "2026-12-11T17:58:32.608Z",
+    "date": "2026-12-12",
+    "githubDate": "2026-12-12",
+    "lastUpdated": "2026-12-12T16:47:32.326Z",
     "status": "live",
     "source": "github-trending-html",
     "timezone": "UTC",
     "issues": [
       {
-        "day": "11",
-        "title": "GitHub 热门日报 · 15 个项目"
+        "day": "12",
+        "title": "GitHub 热门日报 · 12 个项目"
       }
     ]
   },
@@ -28,14 +28,87 @@
         "编辑器插件"
       ],
       "language": "JavaScript",
-      "starsToday": 469,
-      "starsTotal": 36442,
-      "forks": 2474,
+      "starsToday": 1273,
+      "starsTotal": 37602,
+      "forks": 2531,
       "url": "https://github.com/mksglu/context-mode",
       "rank": 1,
-      "date": "2026-12-11",
-      "githubDate": "2026-12-11",
-      "lastUpdated": "2026-12-11T17:58:32.608Z"
+      "date": "2026-12-12",
+      "githubDate": "2026-12-12",
+      "lastUpdated": "2026-12-12T16:47:32.326Z"
+    },
+    {
+      "repo": "zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "descriptionZh": "待翻译：A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架"
+      ],
+      "language": "Rust",
+      "starsToday": 648,
+      "starsTotal": 5810,
+      "forks": 372,
+      "url": "https://github.com/zed-industries/gpui",
+      "rank": 2,
+      "date": "2026-12-12",
+      "githubDate": "2026-12-12",
+      "lastUpdated": "2026-12-12T16:47:32.326Z"
+    },
+    {
+      "repo": "langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "descriptionZh": "待翻译：AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理",
+        "自动化"
+      ],
+      "language": "Python",
+      "starsToday": 926,
+      "starsTotal": 23717,
+      "forks": 2345,
+      "url": "https://github.com/langbot-app/LangBot",
+      "rank": 3,
+      "date": "2026-12-12",
+      "githubDate": "2026-12-12",
+      "lastUpdated": "2026-12-12T16:47:32.326Z"
+    },
+    {
+      "repo": "BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "descriptionZh": "待翻译：ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "Go",
+      "starsToday": 1068,
+      "starsTotal": 38809,
+      "forks": 14059,
+      "url": "https://github.com/BaaRai/ARTEX",
+      "rank": 4,
+      "date": "2026-12-12",
+      "githubDate": "2026-12-12",
+      "lastUpdated": "2026-12-12T16:47:32.326Z"
+    },
+    {
+      "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description": "",
+      "descriptionZh": "待翻译：PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "Lua",
+      "starsToday": 108,
+      "starsTotal": 2165,
+      "forks": 702,
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "rank": 5,
+      "date": "2026-12-12",
+      "githubDate": "2026-12-12",
+      "lastUpdated": "2026-12-12T16:47:32.326Z"
     },
     {
       "repo": "cloudflare/security-audit-skill",
@@ -48,33 +121,14 @@
         "安全"
       ],
       "language": "JavaScript",
-      "starsToday": 453,
-      "starsTotal": 84839,
-      "forks": 5838,
+      "starsToday": 1418,
+      "starsTotal": 86034,
+      "forks": 6024,
       "url": "https://github.com/cloudflare/security-audit-skill",
-      "rank": 2,
-      "date": "2026-12-11",
-      "githubDate": "2026-12-11",
-      "lastUpdated": "2026-12-11T17:58:32.608Z"
-    },
-    {
-      "repo": "langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "descriptionZh": "待翻译：AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理",
-        "自动化"
-      ],
-      "language": "Python",
-      "starsToday": 1555,
-      "starsTotal": 22868,
-      "forks": 2188,
-      "url": "https://github.com/langbot-app/LangBot",
-      "rank": 3,
-      "date": "2026-12-11",
-      "githubDate": "2026-12-11",
-      "lastUpdated": "2026-12-11T17:58:32.608Z"
+      "rank": 6,
+      "date": "2026-12-12",
+      "githubDate": "2026-12-12",
+      "lastUpdated": "2026-12-12T16:47:32.326Z"
     },
     {
       "repo": "koala73/worldmonitor",
@@ -86,110 +140,51 @@
         "可视化"
       ],
       "language": "TypeScript",
-      "starsToday": 673,
-      "starsTotal": 92808,
-      "forks": 14560,
+      "starsToday": 608,
+      "starsTotal": 93346,
+      "forks": 14682,
       "url": "https://github.com/koala73/worldmonitor",
-      "rank": 4,
-      "date": "2026-12-11",
-      "githubDate": "2026-12-11",
-      "lastUpdated": "2026-12-11T17:58:32.608Z"
-    },
-    {
-      "repo": "KKKKhazix/khazix-skills",
-      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents",
-      "descriptionZh": "待翻译：数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理",
-        "RAG",
-        "skills"
-      ],
-      "language": "Python",
-      "starsToday": 175,
-      "starsTotal": 23403,
-      "forks": 2460,
-      "url": "https://github.com/KKKKhazix/khazix-skills",
-      "rank": 5,
-      "date": "2026-12-11",
-      "githubDate": "2026-12-11",
-      "lastUpdated": "2026-12-11T17:58:32.608Z"
-    },
-    {
-      "repo": "hindsightai/hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
-      "descriptionZh": "待翻译：Hindsight: Agent Memory That Learns",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理",
-        "记忆管理",
-        "学习资源"
-      ],
-      "language": "Python",
-      "starsToday": 1288,
-      "starsTotal": 70667,
-      "forks": 8673,
-      "url": "https://github.com/hindsightai/hindsight",
-      "rank": 6,
-      "date": "2026-12-11",
-      "githubDate": "2026-12-11",
-      "lastUpdated": "2026-12-11T17:58:32.608Z"
-    },
-    {
-      "repo": "forcedotcom/sf-skills",
-      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "descriptionZh": "待翻译：Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理",
-        "skills"
-      ],
-      "language": "Python",
-      "starsToday": 213,
-      "starsTotal": 1475,
-      "forks": 514,
-      "url": "https://github.com/forcedotcom/sf-skills",
       "rank": 7,
-      "date": "2026-12-11",
-      "githubDate": "2026-12-11",
-      "lastUpdated": "2026-12-11T17:58:32.608Z"
+      "date": "2026-12-12",
+      "githubDate": "2026-12-12",
+      "lastUpdated": "2026-12-12T16:47:32.326Z"
     },
     {
-      "repo": "MiniMax-AI/minimax-code",
-      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-      "descriptionZh": "待翻译：MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "repo": "CopilotKit/OpenBot",
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "descriptionZh": "待翻译：The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
       "readmeSummary": "",
       "tags": [
-        "其他"
+        "AI代理",
+        "自动化"
       ],
       "language": "TypeScript",
-      "starsToday": 413,
-      "starsTotal": 3281,
-      "forks": 471,
-      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "starsToday": 223,
+      "starsTotal": 15398,
+      "forks": 2021,
+      "url": "https://github.com/CopilotKit/OpenBot",
       "rank": 8,
-      "date": "2026-12-11",
-      "githubDate": "2026-12-11",
-      "lastUpdated": "2026-12-11T17:58:32.608Z"
+      "date": "2026-12-12",
+      "githubDate": "2026-12-12",
+      "lastUpdated": "2026-12-12T16:47:32.326Z"
     },
     {
-      "repo": "MervinPraison/PraisonAI",
-      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "descriptionZh": "待翻译：Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "repo": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "descriptionZh": "待翻译：The agent that grows with you",
       "readmeSummary": "",
       "tags": [
-        "开发框架",
         "AI代理"
       ],
       "language": "Python",
-      "starsToday": 24,
-      "starsTotal": 9992,
-      "forks": 1725,
-      "url": "https://github.com/MervinPraison/PraisonAI",
+      "starsToday": 336,
+      "starsTotal": 270959,
+      "forks": 61971,
+      "url": "https://github.com/NousResearch/hermes-agent",
       "rank": 9,
-      "date": "2026-12-11",
-      "githubDate": "2026-12-11",
-      "lastUpdated": "2026-12-11T17:58:32.608Z"
+      "date": "2026-12-12",
+      "githubDate": "2026-12-12",
+      "lastUpdated": "2026-12-12T16:47:32.326Z"
     },
     {
       "repo": "DietrichGebert/ponytail",
@@ -200,14 +195,14 @@
         "AI代理"
       ],
       "language": "JavaScript",
-      "starsToday": 645,
-      "starsTotal": 209137,
-      "forks": 12178,
+      "starsToday": 1110,
+      "starsTotal": 210221,
+      "forks": 12375,
       "url": "https://github.com/DietrichGebert/ponytail",
       "rank": 10,
-      "date": "2026-12-11",
-      "githubDate": "2026-12-11",
-      "lastUpdated": "2026-12-11T17:58:32.608Z"
+      "date": "2026-12-12",
+      "githubDate": "2026-12-12",
+      "lastUpdated": "2026-12-12T16:47:32.326Z"
     },
     {
       "repo": "weave-os/router",
@@ -218,87 +213,33 @@
         "AI代理"
       ],
       "language": "Go",
-      "starsToday": 93,
-      "starsTotal": 5948,
-      "forks": 302,
+      "starsToday": 293,
+      "starsTotal": 6205,
+      "forks": 329,
       "url": "https://github.com/weave-os/router",
       "rank": 11,
-      "date": "2026-12-11",
-      "githubDate": "2026-12-11",
-      "lastUpdated": "2026-12-11T17:58:32.608Z"
+      "date": "2026-12-12",
+      "githubDate": "2026-12-12",
+      "lastUpdated": "2026-12-12T16:47:32.326Z"
     },
     {
-      "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "description": "",
-      "descriptionZh": "待翻译：PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "repo": "twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "descriptionZh": "待翻译：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "readmeSummary": "",
       "tags": [
-        "其他"
+        "SDK/库",
+        "开发者工具"
       ],
-      "language": "Lua",
-      "starsToday": 47,
-      "starsTotal": 2065,
-      "forks": 587,
-      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "language": "TypeScript",
+      "starsToday": 1638,
+      "starsTotal": 9478,
+      "forks": 1011,
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
       "rank": 12,
-      "date": "2026-12-11",
-      "githubDate": "2026-12-11",
-      "lastUpdated": "2026-12-11T17:58:32.608Z"
-    },
-    {
-      "repo": "XiaomingX/ai-money-maker-handbook",
-      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-      "descriptionZh": "待翻译：ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-      "readmeSummary": "",
-      "tags": [
-        "RAG",
-        "学习资源"
-      ],
-      "language": "CSS",
-      "starsToday": 1312,
-      "starsTotal": 12010,
-      "forks": 1109,
-      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-      "rank": 13,
-      "date": "2026-12-11",
-      "githubDate": "2026-12-11",
-      "lastUpdated": "2026-12-11T17:58:32.608Z"
-    },
-    {
-      "repo": "zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "descriptionZh": "待翻译：A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "readmeSummary": "",
-      "tags": [
-        "开发框架"
-      ],
-      "language": "Rust",
-      "starsToday": 1078,
-      "starsTotal": 5266,
-      "forks": 227,
-      "url": "https://github.com/zed-industries/gpui",
-      "rank": 14,
-      "date": "2026-12-11",
-      "githubDate": "2026-12-11",
-      "lastUpdated": "2026-12-11T17:58:32.608Z"
-    },
-    {
-      "repo": "xtool-org/xtool",
-      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
-      "descriptionZh": "待翻译：Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
-      "readmeSummary": "",
-      "tags": [
-        "DevOps"
-      ],
-      "language": "Swift",
-      "starsToday": 531,
-      "starsTotal": 17337,
-      "forks": 1157,
-      "url": "https://github.com/xtool-org/xtool",
-      "rank": 15,
-      "date": "2026-12-11",
-      "githubDate": "2026-12-11",
-      "lastUpdated": "2026-12-11T17:58:32.608Z"
+      "date": "2026-12-12",
+      "githubDate": "2026-12-12",
+      "lastUpdated": "2026-12-12T16:47:32.326Z"
     }
   ]
 }
