@@ -1,14 +1,14 @@
 {
   "meta": {
-    "date": "2026-12-12",
-    "githubDate": "2026-12-12",
-    "lastUpdated": "2026-12-12T16:47:32.326Z",
+    "date": "2026-12-13",
+    "githubDate": "2026-12-13",
+    "lastUpdated": "2026-12-13T15:52:30.070Z",
     "status": "live",
     "source": "github-trending-html",
     "timezone": "UTC",
     "issues": [
       {
-        "day": "12",
+        "day": "13",
         "title": "GitHub 热门日报 · 12 个项目"
       }
     ]
@@ -28,87 +28,32 @@
         "编辑器插件"
       ],
       "language": "JavaScript",
-      "starsToday": 1273,
-      "starsTotal": 37602,
-      "forks": 2531,
+      "starsToday": 1067,
+      "starsTotal": 38621,
+      "forks": 2753,
       "url": "https://github.com/mksglu/context-mode",
       "rank": 1,
-      "date": "2026-12-12",
-      "githubDate": "2026-12-12",
-      "lastUpdated": "2026-12-12T16:47:32.326Z"
+      "date": "2026-12-13",
+      "githubDate": "2026-12-13",
+      "lastUpdated": "2026-12-13T15:52:30.070Z"
     },
     {
-      "repo": "zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "descriptionZh": "待翻译：A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "repo": "DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "descriptionZh": "待翻译：Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "readmeSummary": "",
       "tags": [
-        "开发框架"
+        "AI代理"
       ],
-      "language": "Rust",
-      "starsToday": 648,
-      "starsTotal": 5810,
-      "forks": 372,
-      "url": "https://github.com/zed-industries/gpui",
+      "language": "JavaScript",
+      "starsToday": 1323,
+      "starsTotal": 211473,
+      "forks": 12665,
+      "url": "https://github.com/DietrichGebert/ponytail",
       "rank": 2,
-      "date": "2026-12-12",
-      "githubDate": "2026-12-12",
-      "lastUpdated": "2026-12-12T16:47:32.326Z"
-    },
-    {
-      "repo": "langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "descriptionZh": "待翻译：AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理",
-        "自动化"
-      ],
-      "language": "Python",
-      "starsToday": 926,
-      "starsTotal": 23717,
-      "forks": 2345,
-      "url": "https://github.com/langbot-app/LangBot",
-      "rank": 3,
-      "date": "2026-12-12",
-      "githubDate": "2026-12-12",
-      "lastUpdated": "2026-12-12T16:47:32.326Z"
-    },
-    {
-      "repo": "BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "descriptionZh": "待翻译：ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "readmeSummary": "",
-      "tags": [
-        "其他"
-      ],
-      "language": "Go",
-      "starsToday": 1068,
-      "starsTotal": 38809,
-      "forks": 14059,
-      "url": "https://github.com/BaaRai/ARTEX",
-      "rank": 4,
-      "date": "2026-12-12",
-      "githubDate": "2026-12-12",
-      "lastUpdated": "2026-12-12T16:47:32.326Z"
-    },
-    {
-      "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "description": "",
-      "descriptionZh": "待翻译：PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "readmeSummary": "",
-      "tags": [
-        "其他"
-      ],
-      "language": "Lua",
-      "starsToday": 108,
-      "starsTotal": 2165,
-      "forks": 702,
-      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "rank": 5,
-      "date": "2026-12-12",
-      "githubDate": "2026-12-12",
-      "lastUpdated": "2026-12-12T16:47:32.326Z"
+      "date": "2026-12-13",
+      "githubDate": "2026-12-13",
+      "lastUpdated": "2026-12-13T15:52:30.070Z"
     },
     {
       "repo": "cloudflare/security-audit-skill",
@@ -121,106 +66,14 @@
         "安全"
       ],
       "language": "JavaScript",
-      "starsToday": 1418,
-      "starsTotal": 86034,
-      "forks": 6024,
+      "starsToday": 835,
+      "starsTotal": 86762,
+      "forks": 6298,
       "url": "https://github.com/cloudflare/security-audit-skill",
-      "rank": 6,
-      "date": "2026-12-12",
-      "githubDate": "2026-12-12",
-      "lastUpdated": "2026-12-12T16:47:32.326Z"
-    },
-    {
-      "repo": "koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "descriptionZh": "待翻译：Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理",
-        "可视化"
-      ],
-      "language": "TypeScript",
-      "starsToday": 608,
-      "starsTotal": 93346,
-      "forks": 14682,
-      "url": "https://github.com/koala73/worldmonitor",
-      "rank": 7,
-      "date": "2026-12-12",
-      "githubDate": "2026-12-12",
-      "lastUpdated": "2026-12-12T16:47:32.326Z"
-    },
-    {
-      "repo": "CopilotKit/OpenBot",
-      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-      "descriptionZh": "待翻译：The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理",
-        "自动化"
-      ],
-      "language": "TypeScript",
-      "starsToday": 223,
-      "starsTotal": 15398,
-      "forks": 2021,
-      "url": "https://github.com/CopilotKit/OpenBot",
-      "rank": 8,
-      "date": "2026-12-12",
-      "githubDate": "2026-12-12",
-      "lastUpdated": "2026-12-12T16:47:32.326Z"
-    },
-    {
-      "repo": "NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "descriptionZh": "待翻译：The agent that grows with you",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理"
-      ],
-      "language": "Python",
-      "starsToday": 336,
-      "starsTotal": 270959,
-      "forks": 61971,
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "rank": 9,
-      "date": "2026-12-12",
-      "githubDate": "2026-12-12",
-      "lastUpdated": "2026-12-12T16:47:32.326Z"
-    },
-    {
-      "repo": "DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "descriptionZh": "待翻译：Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理"
-      ],
-      "language": "JavaScript",
-      "starsToday": 1110,
-      "starsTotal": 210221,
-      "forks": 12375,
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "rank": 10,
-      "date": "2026-12-12",
-      "githubDate": "2026-12-12",
-      "lastUpdated": "2026-12-12T16:47:32.326Z"
-    },
-    {
-      "repo": "weave-os/router",
-      "description": "Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.",
-      "descriptionZh": "待翻译：Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理"
-      ],
-      "language": "Go",
-      "starsToday": 293,
-      "starsTotal": 6205,
-      "forks": 329,
-      "url": "https://github.com/weave-os/router",
-      "rank": 11,
-      "date": "2026-12-12",
-      "githubDate": "2026-12-12",
-      "lastUpdated": "2026-12-12T16:47:32.326Z"
+      "rank": 3,
+      "date": "2026-12-13",
+      "githubDate": "2026-12-13",
+      "lastUpdated": "2026-12-13T15:52:30.070Z"
     },
     {
       "repo": "twobirdsfly/Hentai-Park",
@@ -232,14 +85,160 @@
         "开发者工具"
       ],
       "language": "TypeScript",
-      "starsToday": 1638,
-      "starsTotal": 9478,
-      "forks": 1011,
+      "starsToday": 1651,
+      "starsTotal": 11233,
+      "forks": 1408,
       "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "rank": 4,
+      "date": "2026-12-13",
+      "githubDate": "2026-12-13",
+      "lastUpdated": "2026-12-13T15:52:30.070Z"
+    },
+    {
+      "repo": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "descriptionZh": "待翻译：Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理",
+        "可视化"
+      ],
+      "language": "TypeScript",
+      "starsToday": 606,
+      "starsTotal": 93920,
+      "forks": 14862,
+      "url": "https://github.com/koala73/worldmonitor",
+      "rank": 5,
+      "date": "2026-12-13",
+      "githubDate": "2026-12-13",
+      "lastUpdated": "2026-12-13T15:52:30.070Z"
+    },
+    {
+      "repo": "KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "descriptionZh": "待翻译：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "TypeScript",
+      "starsToday": 78,
+      "starsTotal": 53204,
+      "forks": 6343,
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "rank": 6,
+      "date": "2026-12-13",
+      "githubDate": "2026-12-13",
+      "lastUpdated": "2026-12-13T15:52:30.070Z"
+    },
+    {
+      "repo": "AlexsJones/llmfit",
+      "description": "Hundreds of models &amp; providers. One command to find what runs on your hardware.",
+      "descriptionZh": "待翻译：Hundreds of models &amp; providers. One command to find what runs on your hardware.",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "Rust",
+      "starsToday": 193,
+      "starsTotal": 40056,
+      "forks": 2683,
+      "url": "https://github.com/AlexsJones/llmfit",
+      "rank": 7,
+      "date": "2026-12-13",
+      "githubDate": "2026-12-13",
+      "lastUpdated": "2026-12-13T15:52:30.070Z"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "descriptionZh": "待翻译：The agent that grows with you",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理"
+      ],
+      "language": "Python",
+      "starsToday": 579,
+      "starsTotal": 271473,
+      "forks": 62305,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "rank": 8,
+      "date": "2026-12-13",
+      "githubDate": "2026-12-13",
+      "lastUpdated": "2026-12-13T15:52:30.070Z"
+    },
+    {
+      "repo": "shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "descriptionZh": "待翻译：Kronos: A Foundation Model for the Language of Financial Markets",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "Python",
+      "starsToday": 65,
+      "starsTotal": 48941,
+      "forks": 8121,
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "rank": 9,
+      "date": "2026-12-13",
+      "githubDate": "2026-12-13",
+      "lastUpdated": "2026-12-13T15:52:30.070Z"
+    },
+    {
+      "repo": "MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "descriptionZh": "待翻译：Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "AI代理"
+      ],
+      "language": "Python",
+      "starsToday": 27,
+      "starsTotal": 10193,
+      "forks": 1822,
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "rank": 10,
+      "date": "2026-12-13",
+      "githubDate": "2026-12-13",
+      "lastUpdated": "2026-12-13T15:52:30.070Z"
+    },
+    {
+      "repo": "antoniaci/blackbird",
+      "description": "An OSINT tool to search for accounts by username and email in social networks.",
+      "descriptionZh": "待翻译：An OSINT tool to search for accounts by username and email in social networks.",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "Python",
+      "starsToday": 61,
+      "starsTotal": 10658,
+      "forks": 1598,
+      "url": "https://github.com/antoniaci/blackbird",
+      "rank": 11,
+      "date": "2026-12-13",
+      "githubDate": "2026-12-13",
+      "lastUpdated": "2026-12-13T15:52:30.070Z"
+    },
+    {
+      "repo": "abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "descriptionZh": "待翻译：Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "Go",
+      "starsToday": 247,
+      "starsTotal": 3949,
+      "forks": 468,
+      "url": "https://github.com/abhinavxd/libredesk",
       "rank": 12,
-      "date": "2026-12-12",
-      "githubDate": "2026-12-12",
-      "lastUpdated": "2026-12-12T16:47:32.326Z"
+      "date": "2026-12-13",
+      "githubDate": "2026-12-13",
+      "lastUpdated": "2026-12-13T15:52:30.070Z"
     }
   ]
 }

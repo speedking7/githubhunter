@@ -5,102 +5,109 @@
     <link>https://githubhunter.example</link>
     <description>每天一份 GitHub Trending 中文精选</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 19:28:42 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 15:52:31 GMT</lastBuildDate>
     <item>
       <title>mksglu/context-mode</title>
       <link>https://github.com/mksglu/context-mode</link>
       <guid>https://github.com/mksglu/context-mode</guid>
-      <pubDate>Sat, 12 Dec 2026 16:47:32 GMT</pubDate>
+      <pubDate>Sun, 13 Dec 2026 15:52:30 GMT</pubDate>
       <description>待翻译：Free, local plugin that keeps tool output out of your coding agent&apos;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</description>
       <category>AI代理, harness, 开发者工具, 数据库, 可观测性, 编辑器插件</category>
-    </item>
-    <item>
-      <title>zed-industries/gpui</title>
-      <link>https://github.com/zed-industries/gpui</link>
-      <guid>https://github.com/zed-industries/gpui</guid>
-      <pubDate>Sat, 12 Dec 2026 16:47:32 GMT</pubDate>
-      <description>待翻译：A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀</description>
-      <category>开发框架</category>
-    </item>
-    <item>
-      <title>langbot-app/LangBot</title>
-      <link>https://github.com/langbot-app/LangBot</link>
-      <guid>https://github.com/langbot-app/LangBot</guid>
-      <pubDate>Sat, 12 Dec 2026 16:47:32 GMT</pubDate>
-      <description>待翻译：AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</description>
-      <category>AI代理, 自动化</category>
-    </item>
-    <item>
-      <title>BaaRai/ARTEX</title>
-      <link>https://github.com/BaaRai/ARTEX</link>
-      <guid>https://github.com/BaaRai/ARTEX</guid>
-      <pubDate>Sat, 12 Dec 2026 16:47:32 GMT</pubDate>
-      <description>待翻译：ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
-      <category>其他</category>
-    </item>
-    <item>
-      <title>PathOfBuildingCommunity/PathOfBuilding-PoE2</title>
-      <link>https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2</link>
-      <guid>https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2</guid>
-      <pubDate>Sat, 12 Dec 2026 16:47:32 GMT</pubDate>
-      <description>待翻译：PathOfBuildingCommunity/PathOfBuilding-PoE2</description>
-      <category>其他</category>
-    </item>
-    <item>
-      <title>cloudflare/security-audit-skill</title>
-      <link>https://github.com/cloudflare/security-audit-skill</link>
-      <guid>https://github.com/cloudflare/security-audit-skill</guid>
-      <pubDate>Sat, 12 Dec 2026 16:47:32 GMT</pubDate>
-      <description>待翻译：A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings</description>
-      <category>AI代理, skills, 安全</category>
-    </item>
-    <item>
-      <title>koala73/worldmonitor</title>
-      <link>https://github.com/koala73/worldmonitor</link>
-      <guid>https://github.com/koala73/worldmonitor</guid>
-      <pubDate>Sat, 12 Dec 2026 16:47:32 GMT</pubDate>
-      <description>待翻译：Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</description>
-      <category>AI代理, 可视化</category>
-    </item>
-    <item>
-      <title>CopilotKit/OpenBot</title>
-      <link>https://github.com/CopilotKit/OpenBot</link>
-      <guid>https://github.com/CopilotKit/OpenBot</guid>
-      <pubDate>Sat, 12 Dec 2026 16:47:32 GMT</pubDate>
-      <description>待翻译：The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.</description>
-      <category>AI代理, 自动化</category>
-    </item>
-    <item>
-      <title>NousResearch/hermes-agent</title>
-      <link>https://github.com/NousResearch/hermes-agent</link>
-      <guid>https://github.com/NousResearch/hermes-agent</guid>
-      <pubDate>Sat, 12 Dec 2026 16:47:32 GMT</pubDate>
-      <description>待翻译：The agent that grows with you</description>
-      <category>AI代理</category>
     </item>
     <item>
       <title>DietrichGebert/ponytail</title>
       <link>https://github.com/DietrichGebert/ponytail</link>
       <guid>https://github.com/DietrichGebert/ponytail</guid>
-      <pubDate>Sat, 12 Dec 2026 16:47:32 GMT</pubDate>
+      <pubDate>Sun, 13 Dec 2026 15:52:30 GMT</pubDate>
       <description>待翻译：Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</description>
       <category>AI代理</category>
     </item>
     <item>
-      <title>weave-os/router</title>
-      <link>https://github.com/weave-os/router</link>
-      <guid>https://github.com/weave-os/router</guid>
-      <pubDate>Sat, 12 Dec 2026 16:47:32 GMT</pubDate>
-      <description>待翻译：Model router for agentic systems. Routes every prompt to the right model in &amp;lt;50ms. Cut costs 40-70% with just an endpoint change.</description>
-      <category>AI代理</category>
+      <title>cloudflare/security-audit-skill</title>
+      <link>https://github.com/cloudflare/security-audit-skill</link>
+      <guid>https://github.com/cloudflare/security-audit-skill</guid>
+      <pubDate>Sun, 13 Dec 2026 15:52:30 GMT</pubDate>
+      <description>待翻译：A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings</description>
+      <category>AI代理, skills, 安全</category>
     </item>
     <item>
       <title>twobirdsfly/Hentai-Park</title>
       <link>https://github.com/twobirdsfly/Hentai-Park</link>
       <guid>https://github.com/twobirdsfly/Hentai-Park</guid>
-      <pubDate>Sat, 12 Dec 2026 16:47:32 GMT</pubDate>
+      <pubDate>Sun, 13 Dec 2026 15:52:30 GMT</pubDate>
       <description>待翻译：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</description>
       <category>SDK/库, 开发者工具</category>
+    </item>
+    <item>
+      <title>koala73/worldmonitor</title>
+      <link>https://github.com/koala73/worldmonitor</link>
+      <guid>https://github.com/koala73/worldmonitor</guid>
+      <pubDate>Sun, 13 Dec 2026 15:52:30 GMT</pubDate>
+      <description>待翻译：Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</description>
+      <category>AI代理, 可视化</category>
+    </item>
+    <item>
+      <title>KeygraphHQ/shannon</title>
+      <link>https://github.com/KeygraphHQ/shannon</link>
+      <guid>https://github.com/KeygraphHQ/shannon</guid>
+      <pubDate>Sun, 13 Dec 2026 15:52:30 GMT</pubDate>
+      <description>待翻译：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</description>
+      <category>其他</category>
+    </item>
+    <item>
+      <title>AlexsJones/llmfit</title>
+      <link>https://github.com/AlexsJones/llmfit</link>
+      <guid>https://github.com/AlexsJones/llmfit</guid>
+      <pubDate>Sun, 13 Dec 2026 15:52:30 GMT</pubDate>
+      <description>待翻译：Hundreds of models &amp;amp; providers. One command to find what runs on your hardware.</description>
+      <category>其他</category>
+    </item>
+    <item>
+      <title>NousResearch/hermes-agent</title>
+      <link>https://github.com/NousResearch/hermes-agent</link>
+      <guid>https://github.com/NousResearch/hermes-agent</guid>
+      <pubDate>Sun, 13 Dec 2026 15:52:30 GMT</pubDate>
+      <description>待翻译：The agent that grows with you</description>
+      <category>AI代理</category>
+    </item>
+    <item>
+      <title>shiyu-coder/Kronos</title>
+      <link>https://github.com/shiyu-coder/Kronos</link>
+      <guid>https://github.com/shiyu-coder/Kronos</guid>
+      <pubDate>Sun, 13 Dec 2026 15:52:30 GMT</pubDate>
+      <description>待翻译：Kronos: A Foundation Model for the Language of Financial Markets</description>
+      <category>其他</category>
+    </item>
+    <item>
+      <title>MervinPraison/PraisonAI</title>
+      <link>https://github.com/MervinPraison/PraisonAI</link>
+      <guid>https://github.com/MervinPraison/PraisonAI</guid>
+      <pubDate>Sun, 13 Dec 2026 15:52:30 GMT</pubDate>
+      <description>待翻译：Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.</description>
+      <category>开发框架, AI代理</category>
+    </item>
+    <item>
+      <title>antoniaci/blackbird</title>
+      <link>https://github.com/antoniaci/blackbird</link>
+      <guid>https://github.com/antoniaci/blackbird</guid>
+      <pubDate>Sun, 13 Dec 2026 15:52:30 GMT</pubDate>
+      <description>待翻译：An OSINT tool to search for accounts by username and email in social networks.</description>
+      <category>其他</category>
+    </item>
+    <item>
+      <title>abhinavxd/libredesk</title>
+      <link>https://github.com/abhinavxd/libredesk</link>
+      <guid>https://github.com/abhinavxd/libredesk</guid>
+      <pubDate>Sun, 13 Dec 2026 15:52:30 GMT</pubDate>
+      <description>待翻译：Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.</description>
+      <category>其他</category>
+    </item>
+    <item>
+      <title>GitHub 热门日报 · 12 个项目</title>
+      <link>https://githubhunter.example/data/issues/2026-12-13.json</link>
+      <guid>https://githubhunter.example/data/issues/2026-12-13.json</guid>
+      <pubDate>Sun, 13 Dec 2026 15:52:30 GMT</pubDate>
+      <description>GitHub 热门日报 · 12 个项目</description>
     </item>
     <item>
       <title>GitHub 热门日报 · 12 个项目</title>

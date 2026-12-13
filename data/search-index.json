@@ -27323,5 +27323,135 @@
     ],
     "date": "2026-12-12",
     "url": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  {
+    "repo": "mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "descriptionZh": "待翻译：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "tags": [
+      "AI代理",
+      "harness",
+      "开发者工具",
+      "数据库",
+      "可观测性",
+      "编辑器插件"
+    ],
+    "date": "2026-12-13",
+    "url": "https://github.com/mksglu/context-mode"
+  },
+  {
+    "repo": "DietrichGebert/ponytail",
+    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "descriptionZh": "待翻译：Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-13",
+    "url": "https://github.com/DietrichGebert/ponytail"
+  },
+  {
+    "repo": "cloudflare/security-audit-skill",
+    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "descriptionZh": "待翻译：A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "tags": [
+      "AI代理",
+      "skills",
+      "安全"
+    ],
+    "date": "2026-12-13",
+    "url": "https://github.com/cloudflare/security-audit-skill"
+  },
+  {
+    "repo": "twobirdsfly/Hentai-Park",
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "descriptionZh": "待翻译：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "tags": [
+      "SDK/库",
+      "开发者工具"
+    ],
+    "date": "2026-12-13",
+    "url": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  {
+    "repo": "koala73/worldmonitor",
+    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "descriptionZh": "待翻译：Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "tags": [
+      "AI代理",
+      "可视化"
+    ],
+    "date": "2026-12-13",
+    "url": "https://github.com/koala73/worldmonitor"
+  },
+  {
+    "repo": "KeygraphHQ/shannon",
+    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "descriptionZh": "待翻译：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-13",
+    "url": "https://github.com/KeygraphHQ/shannon"
+  },
+  {
+    "repo": "AlexsJones/llmfit",
+    "description": "Hundreds of models &amp; providers. One command to find what runs on your hardware.",
+    "descriptionZh": "待翻译：Hundreds of models &amp; providers. One command to find what runs on your hardware.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-13",
+    "url": "https://github.com/AlexsJones/llmfit"
+  },
+  {
+    "repo": "NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "descriptionZh": "待翻译：The agent that grows with you",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-13",
+    "url": "https://github.com/NousResearch/hermes-agent"
+  },
+  {
+    "repo": "shiyu-coder/Kronos",
+    "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "descriptionZh": "待翻译：Kronos: A Foundation Model for the Language of Financial Markets",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-13",
+    "url": "https://github.com/shiyu-coder/Kronos"
+  },
+  {
+    "repo": "MervinPraison/PraisonAI",
+    "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+    "descriptionZh": "待翻译：Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+    "tags": [
+      "开发框架",
+      "AI代理"
+    ],
+    "date": "2026-12-13",
+    "url": "https://github.com/MervinPraison/PraisonAI"
+  },
+  {
+    "repo": "antoniaci/blackbird",
+    "description": "An OSINT tool to search for accounts by username and email in social networks.",
+    "descriptionZh": "待翻译：An OSINT tool to search for accounts by username and email in social networks.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-13",
+    "url": "https://github.com/antoniaci/blackbird"
+  },
+  {
+    "repo": "abhinavxd/libredesk",
+    "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+    "descriptionZh": "待翻译：Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-13",
+    "url": "https://github.com/abhinavxd/libredesk"
   }
 ]
