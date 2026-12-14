@@ -1,19 +1,37 @@
 {
   "meta": {
-    "date": "2026-12-13",
-    "githubDate": "2026-12-13",
-    "lastUpdated": "2026-12-13T15:52:30.070Z",
+    "date": "2026-12-14",
+    "githubDate": "2026-12-14",
+    "lastUpdated": "2026-12-14T17:12:53.551Z",
     "status": "live",
     "source": "github-trending-html",
     "timezone": "UTC",
     "issues": [
       {
-        "day": "13",
-        "title": "GitHub 热门日报 · 12 个项目"
+        "day": "14",
+        "title": "GitHub 热门日报 · 13 个项目"
       }
     ]
   },
   "products": [
+    {
+      "repo": "heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "descriptionZh": "待翻译：Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "TypeScript",
+      "starsToday": 2731,
+      "starsTotal": 103521,
+      "forks": 9822,
+      "url": "https://github.com/heygen-com/hyperframes",
+      "rank": 1,
+      "date": "2026-12-14",
+      "githubDate": "2026-12-14",
+      "lastUpdated": "2026-12-14T17:12:53.551Z"
+    },
     {
       "repo": "mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
@@ -28,52 +46,87 @@
         "编辑器插件"
       ],
       "language": "JavaScript",
-      "starsToday": 1067,
-      "starsTotal": 38621,
-      "forks": 2753,
+      "starsToday": 1524,
+      "starsTotal": 40090,
+      "forks": 2771,
       "url": "https://github.com/mksglu/context-mode",
-      "rank": 1,
-      "date": "2026-12-13",
-      "githubDate": "2026-12-13",
-      "lastUpdated": "2026-12-13T15:52:30.070Z"
-    },
-    {
-      "repo": "DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "descriptionZh": "待翻译：Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理"
-      ],
-      "language": "JavaScript",
-      "starsToday": 1323,
-      "starsTotal": 211473,
-      "forks": 12665,
-      "url": "https://github.com/DietrichGebert/ponytail",
       "rank": 2,
-      "date": "2026-12-13",
-      "githubDate": "2026-12-13",
-      "lastUpdated": "2026-12-13T15:52:30.070Z"
+      "date": "2026-12-14",
+      "githubDate": "2026-12-14",
+      "lastUpdated": "2026-12-14T17:12:53.551Z"
     },
     {
-      "repo": "cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "descriptionZh": "待翻译：A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "repo": "abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "descriptionZh": "待翻译：Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
       "readmeSummary": "",
       "tags": [
-        "AI代理",
-        "skills",
-        "安全"
+        "其他"
       ],
-      "language": "JavaScript",
-      "starsToday": 835,
-      "starsTotal": 86762,
-      "forks": 6298,
-      "url": "https://github.com/cloudflare/security-audit-skill",
+      "language": "Go",
+      "starsToday": 773,
+      "starsTotal": 4782,
+      "forks": 640,
+      "url": "https://github.com/abhinavxd/libredesk",
       "rank": 3,
-      "date": "2026-12-13",
-      "githubDate": "2026-12-13",
-      "lastUpdated": "2026-12-13T15:52:30.070Z"
+      "date": "2026-12-14",
+      "githubDate": "2026-12-14",
+      "lastUpdated": "2026-12-14T17:12:53.551Z"
+    },
+    {
+      "repo": "horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "descriptionZh": "待翻译：Minecraft 26.3 rewritten in Rust.",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "Rust",
+      "starsToday": 131,
+      "starsTotal": 12590,
+      "forks": 2458,
+      "url": "https://github.com/horizon-rust/horizon",
+      "rank": 4,
+      "date": "2026-12-14",
+      "githubDate": "2026-12-14",
+      "lastUpdated": "2026-12-14T17:12:53.551Z"
+    },
+    {
+      "repo": "openai/skills",
+      "description": "Skills Catalog for Codex",
+      "descriptionZh": "待翻译：Skills Catalog for Codex",
+      "readmeSummary": "",
+      "tags": [
+        "skills"
+      ],
+      "language": "Python",
+      "starsToday": 185,
+      "starsTotal": 29744,
+      "forks": 2165,
+      "url": "https://github.com/openai/skills",
+      "rank": 5,
+      "date": "2026-12-14",
+      "githubDate": "2026-12-14",
+      "lastUpdated": "2026-12-14T17:12:53.551Z"
+    },
+    {
+      "repo": "Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "descriptionZh": "待翻译：Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "readmeSummary": "",
+      "tags": [
+        "harness",
+        "编辑器插件"
+      ],
+      "language": "Python",
+      "starsToday": 500,
+      "starsTotal": 79829,
+      "forks": 12403,
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "rank": 6,
+      "date": "2026-12-14",
+      "githubDate": "2026-12-14",
+      "lastUpdated": "2026-12-14T17:12:53.551Z"
     },
     {
       "repo": "twobirdsfly/Hentai-Park",
@@ -85,51 +138,14 @@
         "开发者工具"
       ],
       "language": "TypeScript",
-      "starsToday": 1651,
-      "starsTotal": 11233,
-      "forks": 1408,
+      "starsToday": 3388,
+      "starsTotal": 14692,
+      "forks": 1818,
       "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "rank": 4,
-      "date": "2026-12-13",
-      "githubDate": "2026-12-13",
-      "lastUpdated": "2026-12-13T15:52:30.070Z"
-    },
-    {
-      "repo": "koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "descriptionZh": "待翻译：Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理",
-        "可视化"
-      ],
-      "language": "TypeScript",
-      "starsToday": 606,
-      "starsTotal": 93920,
-      "forks": 14862,
-      "url": "https://github.com/koala73/worldmonitor",
-      "rank": 5,
-      "date": "2026-12-13",
-      "githubDate": "2026-12-13",
-      "lastUpdated": "2026-12-13T15:52:30.070Z"
-    },
-    {
-      "repo": "KeygraphHQ/shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "descriptionZh": "待翻译：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "readmeSummary": "",
-      "tags": [
-        "其他"
-      ],
-      "language": "TypeScript",
-      "starsToday": 78,
-      "starsTotal": 53204,
-      "forks": 6343,
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "rank": 6,
-      "date": "2026-12-13",
-      "githubDate": "2026-12-13",
-      "lastUpdated": "2026-12-13T15:52:30.070Z"
+      "rank": 7,
+      "date": "2026-12-14",
+      "githubDate": "2026-12-14",
+      "lastUpdated": "2026-12-14T17:12:53.551Z"
     },
     {
       "repo": "AlexsJones/llmfit",
@@ -140,14 +156,32 @@
         "其他"
       ],
       "language": "Rust",
-      "starsToday": 193,
-      "starsTotal": 40056,
-      "forks": 2683,
+      "starsToday": 553,
+      "starsTotal": 40641,
+      "forks": 2873,
       "url": "https://github.com/AlexsJones/llmfit",
-      "rank": 7,
-      "date": "2026-12-13",
-      "githubDate": "2026-12-13",
-      "lastUpdated": "2026-12-13T15:52:30.070Z"
+      "rank": 8,
+      "date": "2026-12-14",
+      "githubDate": "2026-12-14",
+      "lastUpdated": "2026-12-14T17:12:53.551Z"
+    },
+    {
+      "repo": "KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "descriptionZh": "待翻译：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "TypeScript",
+      "starsToday": 672,
+      "starsTotal": 53915,
+      "forks": 6578,
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "rank": 9,
+      "date": "2026-12-14",
+      "githubDate": "2026-12-14",
+      "lastUpdated": "2026-12-14T17:12:53.551Z"
     },
     {
       "repo": "NousResearch/hermes-agent",
@@ -158,87 +192,69 @@
         "AI代理"
       ],
       "language": "Python",
-      "starsToday": 579,
-      "starsTotal": 271473,
-      "forks": 62305,
+      "starsToday": 676,
+      "starsTotal": 272126,
+      "forks": 62497,
       "url": "https://github.com/NousResearch/hermes-agent",
-      "rank": 8,
-      "date": "2026-12-13",
-      "githubDate": "2026-12-13",
-      "lastUpdated": "2026-12-13T15:52:30.070Z"
-    },
-    {
-      "repo": "shiyu-coder/Kronos",
-      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "descriptionZh": "待翻译：Kronos: A Foundation Model for the Language of Financial Markets",
-      "readmeSummary": "",
-      "tags": [
-        "其他"
-      ],
-      "language": "Python",
-      "starsToday": 65,
-      "starsTotal": 48941,
-      "forks": 8121,
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "rank": 9,
-      "date": "2026-12-13",
-      "githubDate": "2026-12-13",
-      "lastUpdated": "2026-12-13T15:52:30.070Z"
-    },
-    {
-      "repo": "MervinPraison/PraisonAI",
-      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "descriptionZh": "待翻译：Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "readmeSummary": "",
-      "tags": [
-        "开发框架",
-        "AI代理"
-      ],
-      "language": "Python",
-      "starsToday": 27,
-      "starsTotal": 10193,
-      "forks": 1822,
-      "url": "https://github.com/MervinPraison/PraisonAI",
       "rank": 10,
-      "date": "2026-12-13",
-      "githubDate": "2026-12-13",
-      "lastUpdated": "2026-12-13T15:52:30.070Z"
+      "date": "2026-12-14",
+      "githubDate": "2026-12-14",
+      "lastUpdated": "2026-12-14T17:12:53.551Z"
     },
     {
-      "repo": "antoniaci/blackbird",
-      "description": "An OSINT tool to search for accounts by username and email in social networks.",
-      "descriptionZh": "待翻译：An OSINT tool to search for accounts by username and email in social networks.",
+      "repo": "qbittorrent/qBittorrent",
+      "description": "qBittorrent BitTorrent client",
+      "descriptionZh": "待翻译：qBittorrent BitTorrent client",
       "readmeSummary": "",
       "tags": [
-        "其他"
+        "SDK/库",
+        "开发者工具"
       ],
-      "language": "Python",
-      "starsToday": 61,
-      "starsTotal": 10658,
-      "forks": 1598,
-      "url": "https://github.com/antoniaci/blackbird",
+      "language": "C++",
+      "starsToday": 40,
+      "starsTotal": 42537,
+      "forks": 5125,
+      "url": "https://github.com/qbittorrent/qBittorrent",
       "rank": 11,
-      "date": "2026-12-13",
-      "githubDate": "2026-12-13",
-      "lastUpdated": "2026-12-13T15:52:30.070Z"
+      "date": "2026-12-14",
+      "githubDate": "2026-12-14",
+      "lastUpdated": "2026-12-14T17:12:53.551Z"
     },
     {
-      "repo": "abhinavxd/libredesk",
-      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "descriptionZh": "待翻译：Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "repo": "openai/openai-cookbook",
+      "description": "Examples and guides for using the OpenAI API",
+      "descriptionZh": "待翻译：Examples and guides for using the OpenAI API",
+      "readmeSummary": "",
+      "tags": [
+        "学习资源"
+      ],
+      "language": "Jupyter Notebook",
+      "starsToday": 70,
+      "starsTotal": 78018,
+      "forks": 13203,
+      "url": "https://github.com/openai/openai-cookbook",
+      "rank": 12,
+      "date": "2026-12-14",
+      "githubDate": "2026-12-14",
+      "lastUpdated": "2026-12-14T17:12:53.551Z"
+    },
+    {
+      "repo": "Genymobile/scrcpy",
+      "description": "Display and control your Android device",
+      "descriptionZh": "待翻译：Display and control your Android device",
       "readmeSummary": "",
       "tags": [
         "其他"
       ],
-      "language": "Go",
-      "starsToday": 247,
-      "starsTotal": 3949,
-      "forks": 468,
-      "url": "https://github.com/abhinavxd/libredesk",
-      "rank": 12,
-      "date": "2026-12-13",
-      "githubDate": "2026-12-13",
-      "lastUpdated": "2026-12-13T15:52:30.070Z"
+      "language": "C",
+      "starsToday": 310,
+      "starsTotal": 157637,
+      "forks": 14459,
+      "url": "https://github.com/Genymobile/scrcpy",
+      "rank": 13,
+      "date": "2026-12-14",
+      "githubDate": "2026-12-14",
+      "lastUpdated": "2026-12-14T17:12:53.551Z"
     }
   ]
 }

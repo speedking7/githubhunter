@@ -27453,5 +27453,143 @@
     ],
     "date": "2026-12-13",
     "url": "https://github.com/abhinavxd/libredesk"
+  },
+  {
+    "repo": "heygen-com/hyperframes",
+    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+    "descriptionZh": "待翻译：Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-14",
+    "url": "https://github.com/heygen-com/hyperframes"
+  },
+  {
+    "repo": "mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "descriptionZh": "待翻译：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "tags": [
+      "AI代理",
+      "harness",
+      "开发者工具",
+      "数据库",
+      "可观测性",
+      "编辑器插件"
+    ],
+    "date": "2026-12-14",
+    "url": "https://github.com/mksglu/context-mode"
+  },
+  {
+    "repo": "abhinavxd/libredesk",
+    "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+    "descriptionZh": "待翻译：Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-14",
+    "url": "https://github.com/abhinavxd/libredesk"
+  },
+  {
+    "repo": "horizon-rust/horizon",
+    "description": "Minecraft 26.3 rewritten in Rust.",
+    "descriptionZh": "待翻译：Minecraft 26.3 rewritten in Rust.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-14",
+    "url": "https://github.com/horizon-rust/horizon"
+  },
+  {
+    "repo": "openai/skills",
+    "description": "Skills Catalog for Codex",
+    "descriptionZh": "待翻译：Skills Catalog for Codex",
+    "tags": [
+      "skills"
+    ],
+    "date": "2026-12-14",
+    "url": "https://github.com/openai/skills"
+  },
+  {
+    "repo": "Alishahryar1/free-claude-code",
+    "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+    "descriptionZh": "待翻译：Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+    "tags": [
+      "harness",
+      "编辑器插件"
+    ],
+    "date": "2026-12-14",
+    "url": "https://github.com/Alishahryar1/free-claude-code"
+  },
+  {
+    "repo": "twobirdsfly/Hentai-Park",
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "descriptionZh": "待翻译：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "tags": [
+      "SDK/库",
+      "开发者工具"
+    ],
+    "date": "2026-12-14",
+    "url": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  {
+    "repo": "AlexsJones/llmfit",
+    "description": "Hundreds of models &amp; providers. One command to find what runs on your hardware.",
+    "descriptionZh": "待翻译：Hundreds of models &amp; providers. One command to find what runs on your hardware.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-14",
+    "url": "https://github.com/AlexsJones/llmfit"
+  },
+  {
+    "repo": "KeygraphHQ/shannon",
+    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "descriptionZh": "待翻译：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-14",
+    "url": "https://github.com/KeygraphHQ/shannon"
+  },
+  {
+    "repo": "NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "descriptionZh": "待翻译：The agent that grows with you",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-14",
+    "url": "https://github.com/NousResearch/hermes-agent"
+  },
+  {
+    "repo": "qbittorrent/qBittorrent",
+    "description": "qBittorrent BitTorrent client",
+    "descriptionZh": "待翻译：qBittorrent BitTorrent client",
+    "tags": [
+      "SDK/库",
+      "开发者工具"
+    ],
+    "date": "2026-12-14",
+    "url": "https://github.com/qbittorrent/qBittorrent"
+  },
+  {
+    "repo": "openai/openai-cookbook",
+    "description": "Examples and guides for using the OpenAI API",
+    "descriptionZh": "待翻译：Examples and guides for using the OpenAI API",
+    "tags": [
+      "学习资源"
+    ],
+    "date": "2026-12-14",
+    "url": "https://github.com/openai/openai-cookbook"
+  },
+  {
+    "repo": "Genymobile/scrcpy",
+    "description": "Display and control your Android device",
+    "descriptionZh": "待翻译：Display and control your Android device",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-14",
+    "url": "https://github.com/Genymobile/scrcpy"
   }
 ]
