@@ -27591,5 +27591,126 @@
     ],
     "date": "2026-12-14",
     "url": "https://github.com/Genymobile/scrcpy"
+  },
+  {
+    "repo": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "descriptionZh": "待翻译：Autonomous Hacking Agent for Red Team",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-15",
+    "url": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+    "repo": "heygen-com/hyperframes",
+    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+    "descriptionZh": "待翻译：Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-15",
+    "url": "https://github.com/heygen-com/hyperframes"
+  },
+  {
+    "repo": "NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "descriptionZh": "待翻译：The agent that grows with you",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-15",
+    "url": "https://github.com/NousResearch/hermes-agent"
+  },
+  {
+    "repo": "horizon-rust/horizon",
+    "description": "Minecraft 26.3 rewritten in Rust.",
+    "descriptionZh": "待翻译：Minecraft 26.3 rewritten in Rust.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-15",
+    "url": "https://github.com/horizon-rust/horizon"
+  },
+  {
+    "repo": "twobirdsfly/Hentai-Park",
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "descriptionZh": "待翻译：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "tags": [
+      "SDK/库",
+      "开发者工具"
+    ],
+    "date": "2026-12-15",
+    "url": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  {
+    "repo": "obra/superpowers",
+    "description": "An agentic skills framework &amp; software development methodology that works.",
+    "descriptionZh": "待翻译：An agentic skills framework &amp; software development methodology that works.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-15",
+    "url": "https://github.com/obra/superpowers"
+  },
+  {
+    "repo": "mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "descriptionZh": "待翻译：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "tags": [
+      "AI代理",
+      "harness",
+      "开发者工具",
+      "数据库",
+      "可观测性",
+      "编辑器插件"
+    ],
+    "date": "2026-12-15",
+    "url": "https://github.com/mksglu/context-mode"
+  },
+  {
+    "repo": "shiyu-coder/Kronos",
+    "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "descriptionZh": "待翻译：Kronos: A Foundation Model for the Language of Financial Markets",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-15",
+    "url": "https://github.com/shiyu-coder/Kronos"
+  },
+  {
+    "repo": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "descriptionZh": "待翻译：Skills for Real Engineers. Straight from my .agents directory.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-15",
+    "url": "https://github.com/mattpocock/skills"
+  },
+  {
+    "repo": "danieldaeschle/rusty-teams",
+    "description": "A fast, native Microsoft Teams chat client.",
+    "descriptionZh": "待翻译：A fast, native Microsoft Teams chat client.",
+    "tags": [
+      "SDK/库",
+      "开发者工具"
+    ],
+    "date": "2026-12-15",
+    "url": "https://github.com/danieldaeschle/rusty-teams"
+  },
+  {
+    "repo": "openai/plugins",
+    "description": "OpenAI Plugins",
+    "descriptionZh": "待翻译：OpenAI Plugins",
+    "tags": [
+      "编辑器插件"
+    ],
+    "date": "2026-12-15",
+    "url": "https://github.com/openai/plugins"
   }
 ]

@@ -1,19 +1,37 @@
 {
   "meta": {
-    "date": "2026-12-14",
-    "githubDate": "2026-12-14",
-    "lastUpdated": "2026-12-14T17:12:53.551Z",
+    "date": "2026-12-15",
+    "githubDate": "2026-12-15",
+    "lastUpdated": "2026-12-15T21:32:07.648Z",
     "status": "live",
     "source": "github-trending-html",
     "timezone": "UTC",
     "issues": [
       {
-        "day": "14",
-        "title": "GitHub 热门日报 · 13 个项目"
+        "day": "15",
+        "title": "GitHub 热门日报 · 11 个项目"
       }
     ]
   },
   "products": [
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "descriptionZh": "待翻译：Autonomous Hacking Agent for Red Team",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理"
+      ],
+      "language": "Python",
+      "starsToday": 1689,
+      "starsTotal": 15748,
+      "forks": 2820,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "rank": 1,
+      "date": "2026-12-15",
+      "githubDate": "2026-12-15",
+      "lastUpdated": "2026-12-15T21:32:07.648Z"
+    },
     {
       "repo": "heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
@@ -23,14 +41,89 @@
         "其他"
       ],
       "language": "TypeScript",
-      "starsToday": 2731,
-      "starsTotal": 103521,
-      "forks": 9822,
+      "starsToday": 3188,
+      "starsTotal": 106510,
+      "forks": 10075,
       "url": "https://github.com/heygen-com/hyperframes",
-      "rank": 1,
-      "date": "2026-12-14",
-      "githubDate": "2026-12-14",
-      "lastUpdated": "2026-12-14T17:12:53.551Z"
+      "rank": 2,
+      "date": "2026-12-15",
+      "githubDate": "2026-12-15",
+      "lastUpdated": "2026-12-15T21:32:07.648Z"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "descriptionZh": "待翻译：The agent that grows with you",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理"
+      ],
+      "language": "Python",
+      "starsToday": 671,
+      "starsTotal": 272943,
+      "forks": 62541,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "rank": 3,
+      "date": "2026-12-15",
+      "githubDate": "2026-12-15",
+      "lastUpdated": "2026-12-15T21:32:07.648Z"
+    },
+    {
+      "repo": "horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "descriptionZh": "待翻译：Minecraft 26.3 rewritten in Rust.",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "Rust",
+      "starsToday": 1215,
+      "starsTotal": 13876,
+      "forks": 2547,
+      "url": "https://github.com/horizon-rust/horizon",
+      "rank": 4,
+      "date": "2026-12-15",
+      "githubDate": "2026-12-15",
+      "lastUpdated": "2026-12-15T21:32:07.648Z"
+    },
+    {
+      "repo": "twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "descriptionZh": "待翻译：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "readmeSummary": "",
+      "tags": [
+        "SDK/库",
+        "开发者工具"
+      ],
+      "language": "TypeScript",
+      "starsToday": 2655,
+      "starsTotal": 17233,
+      "forks": 2012,
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "rank": 5,
+      "date": "2026-12-15",
+      "githubDate": "2026-12-15",
+      "lastUpdated": "2026-12-15T21:32:07.648Z"
+    },
+    {
+      "repo": "obra/superpowers",
+      "description": "An agentic skills framework &amp; software development methodology that works.",
+      "descriptionZh": "待翻译：An agentic skills framework &amp; software development methodology that works.",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "AI代理",
+        "skills"
+      ],
+      "language": "Shell",
+      "starsToday": 589,
+      "starsTotal": 338440,
+      "forks": 30202,
+      "url": "https://github.com/obra/superpowers",
+      "rank": 6,
+      "date": "2026-12-15",
+      "githubDate": "2026-12-15",
+      "lastUpdated": "2026-12-15T21:32:07.648Z"
     },
     {
       "repo": "mksglu/context-mode",
@@ -46,215 +139,89 @@
         "编辑器插件"
       ],
       "language": "JavaScript",
-      "starsToday": 1524,
-      "starsTotal": 40090,
-      "forks": 2771,
+      "starsToday": 970,
+      "starsTotal": 41091,
+      "forks": 2720,
       "url": "https://github.com/mksglu/context-mode",
-      "rank": 2,
-      "date": "2026-12-14",
-      "githubDate": "2026-12-14",
-      "lastUpdated": "2026-12-14T17:12:53.551Z"
+      "rank": 7,
+      "date": "2026-12-15",
+      "githubDate": "2026-12-15",
+      "lastUpdated": "2026-12-15T21:32:07.648Z"
     },
     {
-      "repo": "abhinavxd/libredesk",
-      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "descriptionZh": "待翻译：Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "repo": "shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "descriptionZh": "待翻译：Kronos: A Foundation Model for the Language of Financial Markets",
       "readmeSummary": "",
       "tags": [
         "其他"
       ],
-      "language": "Go",
-      "starsToday": 773,
-      "starsTotal": 4782,
-      "forks": 640,
-      "url": "https://github.com/abhinavxd/libredesk",
-      "rank": 3,
-      "date": "2026-12-14",
-      "githubDate": "2026-12-14",
-      "lastUpdated": "2026-12-14T17:12:53.551Z"
+      "language": "Python",
+      "starsToday": 109,
+      "starsTotal": 49419,
+      "forks": 8275,
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "rank": 8,
+      "date": "2026-12-15",
+      "githubDate": "2026-12-15",
+      "lastUpdated": "2026-12-15T21:32:07.648Z"
     },
     {
-      "repo": "horizon-rust/horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "descriptionZh": "待翻译：Minecraft 26.3 rewritten in Rust.",
+      "repo": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "descriptionZh": "待翻译：Skills for Real Engineers. Straight from my .agents directory.",
       "readmeSummary": "",
       "tags": [
-        "其他"
-      ],
-      "language": "Rust",
-      "starsToday": 131,
-      "starsTotal": 12590,
-      "forks": 2458,
-      "url": "https://github.com/horizon-rust/horizon",
-      "rank": 4,
-      "date": "2026-12-14",
-      "githubDate": "2026-12-14",
-      "lastUpdated": "2026-12-14T17:12:53.551Z"
-    },
-    {
-      "repo": "openai/skills",
-      "description": "Skills Catalog for Codex",
-      "descriptionZh": "待翻译：Skills Catalog for Codex",
-      "readmeSummary": "",
-      "tags": [
+        "开发框架",
+        "AI代理",
         "skills"
       ],
-      "language": "Python",
-      "starsToday": 185,
-      "starsTotal": 29744,
-      "forks": 2165,
-      "url": "https://github.com/openai/skills",
-      "rank": 5,
-      "date": "2026-12-14",
-      "githubDate": "2026-12-14",
-      "lastUpdated": "2026-12-14T17:12:53.551Z"
+      "language": "Shell",
+      "starsToday": 904,
+      "starsTotal": 348155,
+      "forks": 29574,
+      "url": "https://github.com/mattpocock/skills",
+      "rank": 9,
+      "date": "2026-12-15",
+      "githubDate": "2026-12-15",
+      "lastUpdated": "2026-12-15T21:32:07.648Z"
     },
     {
-      "repo": "Alishahryar1/free-claude-code",
-      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-      "descriptionZh": "待翻译：Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-      "readmeSummary": "",
-      "tags": [
-        "harness",
-        "编辑器插件"
-      ],
-      "language": "Python",
-      "starsToday": 500,
-      "starsTotal": 79829,
-      "forks": 12403,
-      "url": "https://github.com/Alishahryar1/free-claude-code",
-      "rank": 6,
-      "date": "2026-12-14",
-      "githubDate": "2026-12-14",
-      "lastUpdated": "2026-12-14T17:12:53.551Z"
-    },
-    {
-      "repo": "twobirdsfly/Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "descriptionZh": "待翻译：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "repo": "danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "descriptionZh": "待翻译：A fast, native Microsoft Teams chat client.",
       "readmeSummary": "",
       "tags": [
         "SDK/库",
         "开发者工具"
-      ],
-      "language": "TypeScript",
-      "starsToday": 3388,
-      "starsTotal": 14692,
-      "forks": 1818,
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "rank": 7,
-      "date": "2026-12-14",
-      "githubDate": "2026-12-14",
-      "lastUpdated": "2026-12-14T17:12:53.551Z"
-    },
-    {
-      "repo": "AlexsJones/llmfit",
-      "description": "Hundreds of models &amp; providers. One command to find what runs on your hardware.",
-      "descriptionZh": "待翻译：Hundreds of models &amp; providers. One command to find what runs on your hardware.",
-      "readmeSummary": "",
-      "tags": [
-        "其他"
       ],
       "language": "Rust",
-      "starsToday": 553,
-      "starsTotal": 40641,
-      "forks": 2873,
-      "url": "https://github.com/AlexsJones/llmfit",
-      "rank": 8,
-      "date": "2026-12-14",
-      "githubDate": "2026-12-14",
-      "lastUpdated": "2026-12-14T17:12:53.551Z"
-    },
-    {
-      "repo": "KeygraphHQ/shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "descriptionZh": "待翻译：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "readmeSummary": "",
-      "tags": [
-        "其他"
-      ],
-      "language": "TypeScript",
-      "starsToday": 672,
-      "starsTotal": 53915,
-      "forks": 6578,
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "rank": 9,
-      "date": "2026-12-14",
-      "githubDate": "2026-12-14",
-      "lastUpdated": "2026-12-14T17:12:53.551Z"
-    },
-    {
-      "repo": "NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "descriptionZh": "待翻译：The agent that grows with you",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理"
-      ],
-      "language": "Python",
-      "starsToday": 676,
-      "starsTotal": 272126,
-      "forks": 62497,
-      "url": "https://github.com/NousResearch/hermes-agent",
+      "starsToday": 616,
+      "starsTotal": 1768,
+      "forks": 211,
+      "url": "https://github.com/danieldaeschle/rusty-teams",
       "rank": 10,
-      "date": "2026-12-14",
-      "githubDate": "2026-12-14",
-      "lastUpdated": "2026-12-14T17:12:53.551Z"
+      "date": "2026-12-15",
+      "githubDate": "2026-12-15",
+      "lastUpdated": "2026-12-15T21:32:07.648Z"
     },
     {
-      "repo": "qbittorrent/qBittorrent",
-      "description": "qBittorrent BitTorrent client",
-      "descriptionZh": "待翻译：qBittorrent BitTorrent client",
+      "repo": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "descriptionZh": "待翻译：OpenAI Plugins",
       "readmeSummary": "",
       "tags": [
-        "SDK/库",
-        "开发者工具"
+        "编辑器插件"
       ],
-      "language": "C++",
-      "starsToday": 40,
-      "starsTotal": 42537,
-      "forks": 5125,
-      "url": "https://github.com/qbittorrent/qBittorrent",
+      "language": "JavaScript",
+      "starsToday": 232,
+      "starsTotal": 9115,
+      "forks": 1188,
+      "url": "https://github.com/openai/plugins",
       "rank": 11,
-      "date": "2026-12-14",
-      "githubDate": "2026-12-14",
-      "lastUpdated": "2026-12-14T17:12:53.551Z"
-    },
-    {
-      "repo": "openai/openai-cookbook",
-      "description": "Examples and guides for using the OpenAI API",
-      "descriptionZh": "待翻译：Examples and guides for using the OpenAI API",
-      "readmeSummary": "",
-      "tags": [
-        "学习资源"
-      ],
-      "language": "Jupyter Notebook",
-      "starsToday": 70,
-      "starsTotal": 78018,
-      "forks": 13203,
-      "url": "https://github.com/openai/openai-cookbook",
-      "rank": 12,
-      "date": "2026-12-14",
-      "githubDate": "2026-12-14",
-      "lastUpdated": "2026-12-14T17:12:53.551Z"
-    },
-    {
-      "repo": "Genymobile/scrcpy",
-      "description": "Display and control your Android device",
-      "descriptionZh": "待翻译：Display and control your Android device",
-      "readmeSummary": "",
-      "tags": [
-        "其他"
-      ],
-      "language": "C",
-      "starsToday": 310,
-      "starsTotal": 157637,
-      "forks": 14459,
-      "url": "https://github.com/Genymobile/scrcpy",
-      "rank": 13,
-      "date": "2026-12-14",
-      "githubDate": "2026-12-14",
-      "lastUpdated": "2026-12-14T17:12:53.551Z"
+      "date": "2026-12-15",
+      "githubDate": "2026-12-15",
+      "lastUpdated": "2026-12-15T21:32:07.648Z"
     }
   ]
 }
