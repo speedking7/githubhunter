@@ -1,36 +1,55 @@
 {
   "meta": {
-    "date": "2026-12-16",
-    "githubDate": "2026-12-16",
-    "lastUpdated": "2026-12-16T00:12:50.154Z",
+    "date": "2026-12-17",
+    "githubDate": "2026-12-17",
+    "lastUpdated": "2026-12-17T08:18:50.248Z",
     "status": "live",
     "source": "github-trending-html",
     "timezone": "UTC",
     "issues": [
       {
-        "day": "16",
-        "title": "GitHub 热门日报 · 11 个项目"
+        "day": "17",
+        "title": "GitHub 热门日报 · 12 个项目"
       }
     ]
   },
   "products": [
     {
-      "repo": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "descriptionZh": "待翻译：Autonomous Hacking Agent for Red Team",
+      "repo": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "descriptionZh": "待翻译：OpenAI Plugins",
       "readmeSummary": "",
       "tags": [
-        "AI代理"
+        "编辑器插件"
       ],
-      "language": "Python",
-      "starsToday": 1685,
-      "starsTotal": 15989,
-      "forks": 2861,
-      "url": "https://github.com/BitterSecurity/Decepticon",
+      "language": "JavaScript",
+      "starsToday": 620,
+      "starsTotal": 10520,
+      "forks": 1288,
+      "url": "https://github.com/openai/plugins",
       "rank": 1,
-      "date": "2026-12-16",
-      "githubDate": "2026-12-16",
-      "lastUpdated": "2026-12-16T00:12:50.154Z"
+      "date": "2026-12-17",
+      "githubDate": "2026-12-17",
+      "lastUpdated": "2026-12-17T08:18:50.248Z"
+    },
+    {
+      "repo": "danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "descriptionZh": "待翻译：A fast, native Microsoft Teams chat client.",
+      "readmeSummary": "",
+      "tags": [
+        "SDK/库",
+        "开发者工具"
+      ],
+      "language": "Rust",
+      "starsToday": 825,
+      "starsTotal": 2788,
+      "forks": 299,
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "rank": 2,
+      "date": "2026-12-17",
+      "githubDate": "2026-12-17",
+      "lastUpdated": "2026-12-17T08:18:50.248Z"
     },
     {
       "repo": "heygen-com/hyperframes",
@@ -41,130 +60,33 @@
         "其他"
       ],
       "language": "TypeScript",
-      "starsToday": 3193,
-      "starsTotal": 106688,
-      "forks": 10085,
+      "starsToday": 2118,
+      "starsTotal": 109161,
+      "forks": 10173,
       "url": "https://github.com/heygen-com/hyperframes",
-      "rank": 2,
-      "date": "2026-12-16",
-      "githubDate": "2026-12-16",
-      "lastUpdated": "2026-12-16T00:12:50.154Z"
-    },
-    {
-      "repo": "NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "descriptionZh": "待翻译：The agent that grows with you",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理"
-      ],
-      "language": "Python",
-      "starsToday": 672,
-      "starsTotal": 273010,
-      "forks": 62561,
-      "url": "https://github.com/NousResearch/hermes-agent",
       "rank": 3,
-      "date": "2026-12-16",
-      "githubDate": "2026-12-16",
-      "lastUpdated": "2026-12-16T00:12:50.154Z"
+      "date": "2026-12-17",
+      "githubDate": "2026-12-17",
+      "lastUpdated": "2026-12-17T08:18:50.248Z"
     },
     {
-      "repo": "horizon-rust/horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "descriptionZh": "待翻译：Minecraft 26.3 rewritten in Rust.",
-      "readmeSummary": "",
-      "tags": [
-        "其他"
-      ],
-      "language": "Rust",
-      "starsToday": 1216,
-      "starsTotal": 13964,
-      "forks": 2553,
-      "url": "https://github.com/horizon-rust/horizon",
-      "rank": 4,
-      "date": "2026-12-16",
-      "githubDate": "2026-12-16",
-      "lastUpdated": "2026-12-16T00:12:50.154Z"
-    },
-    {
-      "repo": "twobirdsfly/Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "descriptionZh": "待翻译：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "readmeSummary": "",
-      "tags": [
-        "SDK/库",
-        "开发者工具"
-      ],
-      "language": "TypeScript",
-      "starsToday": 2654,
-      "starsTotal": 17278,
-      "forks": 2013,
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "rank": 5,
-      "date": "2026-12-16",
-      "githubDate": "2026-12-16",
-      "lastUpdated": "2026-12-16T00:12:50.154Z"
-    },
-    {
-      "repo": "obra/superpowers",
-      "description": "An agentic skills framework &amp; software development methodology that works.",
-      "descriptionZh": "待翻译：An agentic skills framework &amp; software development methodology that works.",
+      "repo": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "descriptionZh": "待翻译：from vibe coding to agentic engineering - practice makes claude perfect",
       "readmeSummary": "",
       "tags": [
         "开发框架",
-        "AI代理",
-        "skills"
+        "AI代理"
       ],
-      "language": "Shell",
-      "starsToday": 588,
-      "starsTotal": 338500,
-      "forks": 30206,
-      "url": "https://github.com/obra/superpowers",
-      "rank": 6,
-      "date": "2026-12-16",
-      "githubDate": "2026-12-16",
-      "lastUpdated": "2026-12-16T00:12:50.154Z"
-    },
-    {
-      "repo": "mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "descriptionZh": "待翻译：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理",
-        "harness",
-        "开发者工具",
-        "数据库",
-        "可观测性",
-        "编辑器插件"
-      ],
-      "language": "JavaScript",
-      "starsToday": 968,
-      "starsTotal": 41165,
-      "forks": 2725,
-      "url": "https://github.com/mksglu/context-mode",
-      "rank": 7,
-      "date": "2026-12-16",
-      "githubDate": "2026-12-16",
-      "lastUpdated": "2026-12-16T00:12:50.154Z"
-    },
-    {
-      "repo": "shiyu-coder/Kronos",
-      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "descriptionZh": "待翻译：Kronos: A Foundation Model for the Language of Financial Markets",
-      "readmeSummary": "",
-      "tags": [
-        "其他"
-      ],
-      "language": "Python",
-      "starsToday": 76,
-      "starsTotal": 49448,
-      "forks": 8277,
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "rank": 8,
-      "date": "2026-12-16",
-      "githubDate": "2026-12-16",
-      "lastUpdated": "2026-12-16T00:12:50.154Z"
+      "language": "HTML",
+      "starsToday": 753,
+      "starsTotal": 71720,
+      "forks": 7054,
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "rank": 4,
+      "date": "2026-12-17",
+      "githubDate": "2026-12-17",
+      "lastUpdated": "2026-12-17T08:18:50.248Z"
     },
     {
       "repo": "mattpocock/skills",
@@ -177,51 +99,145 @@
         "skills"
       ],
       "language": "Shell",
-      "starsToday": 953,
-      "starsTotal": 348260,
-      "forks": 29581,
+      "starsToday": 1313,
+      "starsTotal": 350058,
+      "forks": 29689,
       "url": "https://github.com/mattpocock/skills",
-      "rank": 9,
-      "date": "2026-12-16",
-      "githubDate": "2026-12-16",
-      "lastUpdated": "2026-12-16T00:12:50.154Z"
+      "rank": 5,
+      "date": "2026-12-17",
+      "githubDate": "2026-12-17",
+      "lastUpdated": "2026-12-17T08:18:50.248Z"
     },
     {
-      "repo": "danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "descriptionZh": "待翻译：A fast, native Microsoft Teams chat client.",
+      "repo": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "descriptionZh": "待翻译：Autonomous Hacking Agent for Red Team",
       "readmeSummary": "",
       "tags": [
-        "SDK/库",
+        "AI代理"
+      ],
+      "language": "Python",
+      "starsToday": 2614,
+      "starsTotal": 18380,
+      "forks": 3147,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "rank": 6,
+      "date": "2026-12-17",
+      "githubDate": "2026-12-17",
+      "lastUpdated": "2026-12-17T08:18:50.248Z"
+    },
+    {
+      "repo": "Zaneris/passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "descriptionZh": "待翻译：An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理",
+        "记忆管理",
         "开发者工具"
       ],
-      "language": "Rust",
-      "starsToday": 621,
-      "starsTotal": 1850,
-      "forks": 217,
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "rank": 10,
-      "date": "2026-12-16",
-      "githubDate": "2026-12-16",
-      "lastUpdated": "2026-12-16T00:12:50.154Z"
+      "language": "C#",
+      "starsToday": 523,
+      "starsTotal": 1998,
+      "forks": 144,
+      "url": "https://github.com/Zaneris/passenger",
+      "rank": 7,
+      "date": "2026-12-17",
+      "githubDate": "2026-12-17",
+      "lastUpdated": "2026-12-17T08:18:50.248Z"
     },
     {
-      "repo": "openai/plugins",
-      "description": "OpenAI Plugins",
-      "descriptionZh": "待翻译：OpenAI Plugins",
+      "repo": "horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "descriptionZh": "待翻译：Minecraft 26.3 rewritten in Rust.",
       "readmeSummary": "",
       "tags": [
+        "其他"
+      ],
+      "language": "Rust",
+      "starsToday": 1040,
+      "starsTotal": 14992,
+      "forks": 2521,
+      "url": "https://github.com/horizon-rust/horizon",
+      "rank": 8,
+      "date": "2026-12-17",
+      "githubDate": "2026-12-17",
+      "lastUpdated": "2026-12-17T08:18:50.248Z"
+    },
+    {
+      "repo": "jamwithai/production-agentic-rag-course",
+      "description": "",
+      "descriptionZh": "待翻译：jamwithai/production-agentic-rag-course",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理",
+        "RAG",
+        "学习资源"
+      ],
+      "language": "Python",
+      "starsToday": 173,
+      "starsTotal": 11064,
+      "forks": 2367,
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "rank": 9,
+      "date": "2026-12-17",
+      "githubDate": "2026-12-17",
+      "lastUpdated": "2026-12-17T08:18:50.248Z"
+    },
+    {
+      "repo": "vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "descriptionZh": "待翻译：Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "readmeSummary": "",
+      "tags": [
+        "模型/LLM",
         "编辑器插件"
       ],
-      "language": "JavaScript",
-      "starsToday": 106,
-      "starsTotal": 9186,
-      "forks": 1193,
-      "url": "https://github.com/openai/plugins",
+      "language": "Python",
+      "starsToday": 6,
+      "starsTotal": 3422,
+      "forks": 3059,
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "rank": 10,
+      "date": "2026-12-17",
+      "githubDate": "2026-12-17",
+      "lastUpdated": "2026-12-17T08:18:50.248Z"
+    },
+    {
+      "repo": "aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "descriptionZh": "待翻译：Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "readmeSummary": "",
+      "tags": [
+        "DevOps"
+      ],
+      "language": "Go",
+      "starsToday": 48,
+      "starsTotal": 40613,
+      "forks": 1075,
+      "url": "https://github.com/aquasecurity/trivy",
       "rank": 11,
-      "date": "2026-12-16",
-      "githubDate": "2026-12-16",
-      "lastUpdated": "2026-12-16T00:12:50.154Z"
+      "date": "2026-12-17",
+      "githubDate": "2026-12-17",
+      "lastUpdated": "2026-12-17T08:18:50.248Z"
+    },
+    {
+      "repo": "gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "descriptionZh": "待翻译：⚡️ Express inspired web framework written in Go",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架"
+      ],
+      "language": "Go",
+      "starsToday": 33,
+      "starsTotal": 40792,
+      "forks": 2241,
+      "url": "https://github.com/gofiber/fiber",
+      "rank": 12,
+      "date": "2026-12-17",
+      "githubDate": "2026-12-17",
+      "lastUpdated": "2026-12-17T08:18:50.248Z"
     }
   ]
 }
