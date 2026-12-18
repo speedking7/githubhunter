@@ -5,102 +5,101 @@
     <link>https://githubhunter.example</link>
     <description>每天一份 GitHub Trending 中文精选</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 10:53:17 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:01:11 GMT</lastBuildDate>
     <item>
       <title>openai/plugins</title>
       <link>https://github.com/openai/plugins</link>
       <guid>https://github.com/openai/plugins</guid>
-      <pubDate>Thu, 17 Dec 2026 08:18:50 GMT</pubDate>
+      <pubDate>Fri, 18 Dec 2026 08:01:10 GMT</pubDate>
       <description>待翻译：OpenAI Plugins</description>
       <category>编辑器插件</category>
-    </item>
-    <item>
-      <title>danieldaeschle/rusty-teams</title>
-      <link>https://github.com/danieldaeschle/rusty-teams</link>
-      <guid>https://github.com/danieldaeschle/rusty-teams</guid>
-      <pubDate>Thu, 17 Dec 2026 08:18:50 GMT</pubDate>
-      <description>待翻译：A fast, native Microsoft Teams chat client.</description>
-      <category>SDK/库, 开发者工具</category>
-    </item>
-    <item>
-      <title>heygen-com/hyperframes</title>
-      <link>https://github.com/heygen-com/hyperframes</link>
-      <guid>https://github.com/heygen-com/hyperframes</guid>
-      <pubDate>Thu, 17 Dec 2026 08:18:50 GMT</pubDate>
-      <description>待翻译：Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</description>
-      <category>其他</category>
-    </item>
-    <item>
-      <title>shanraisshan/claude-code-best-practice</title>
-      <link>https://github.com/shanraisshan/claude-code-best-practice</link>
-      <guid>https://github.com/shanraisshan/claude-code-best-practice</guid>
-      <pubDate>Thu, 17 Dec 2026 08:18:50 GMT</pubDate>
-      <description>待翻译：from vibe coding to agentic engineering - practice makes claude perfect</description>
-      <category>开发框架, AI代理</category>
     </item>
     <item>
       <title>mattpocock/skills</title>
       <link>https://github.com/mattpocock/skills</link>
       <guid>https://github.com/mattpocock/skills</guid>
-      <pubDate>Thu, 17 Dec 2026 08:18:50 GMT</pubDate>
+      <pubDate>Fri, 18 Dec 2026 08:01:10 GMT</pubDate>
       <description>待翻译：Skills for Real Engineers. Straight from my .agents directory.</description>
       <category>开发框架, AI代理, skills</category>
     </item>
     <item>
-      <title>BitterSecurity/Decepticon</title>
-      <link>https://github.com/BitterSecurity/Decepticon</link>
-      <guid>https://github.com/BitterSecurity/Decepticon</guid>
-      <pubDate>Thu, 17 Dec 2026 08:18:50 GMT</pubDate>
-      <description>待翻译：Autonomous Hacking Agent for Red Team</description>
-      <category>AI代理</category>
+      <title>shanraisshan/claude-code-best-practice</title>
+      <link>https://github.com/shanraisshan/claude-code-best-practice</link>
+      <guid>https://github.com/shanraisshan/claude-code-best-practice</guid>
+      <pubDate>Fri, 18 Dec 2026 08:01:10 GMT</pubDate>
+      <description>待翻译：from vibe coding to agentic engineering - practice makes claude perfect</description>
+      <category>开发框架, AI代理</category>
     </item>
     <item>
-      <title>Zaneris/passenger</title>
-      <link>https://github.com/Zaneris/passenger</link>
-      <guid>https://github.com/Zaneris/passenger</guid>
-      <pubDate>Thu, 17 Dec 2026 08:18:50 GMT</pubDate>
-      <description>待翻译：An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.</description>
-      <category>AI代理, 记忆管理, 开发者工具</category>
+      <title>google-gemini/gemini-skills</title>
+      <link>https://github.com/google-gemini/gemini-skills</link>
+      <guid>https://github.com/google-gemini/gemini-skills</guid>
+      <pubDate>Fri, 18 Dec 2026 08:01:10 GMT</pubDate>
+      <description>待翻译：Skills for the Gemini API, SDK and model/agent interactions</description>
+      <category>开发框架, AI代理, skills</category>
     </item>
     <item>
-      <title>horizon-rust/horizon</title>
-      <link>https://github.com/horizon-rust/horizon</link>
-      <guid>https://github.com/horizon-rust/horizon</guid>
-      <pubDate>Thu, 17 Dec 2026 08:18:50 GMT</pubDate>
-      <description>待翻译：Minecraft 26.3 rewritten in Rust.</description>
-      <category>其他</category>
-    </item>
-    <item>
-      <title>jamwithai/production-agentic-rag-course</title>
-      <link>https://github.com/jamwithai/production-agentic-rag-course</link>
-      <guid>https://github.com/jamwithai/production-agentic-rag-course</guid>
-      <pubDate>Thu, 17 Dec 2026 08:18:50 GMT</pubDate>
-      <description>待翻译：jamwithai/production-agentic-rag-course</description>
-      <category>AI代理, RAG, 学习资源</category>
-    </item>
-    <item>
-      <title>vllm-project/vllm-ascend</title>
-      <link>https://github.com/vllm-project/vllm-ascend</link>
-      <guid>https://github.com/vllm-project/vllm-ascend</guid>
-      <pubDate>Thu, 17 Dec 2026 08:18:50 GMT</pubDate>
-      <description>待翻译：Community maintained hardware plugin for vLLM on Huawei Ascend</description>
-      <category>模型/LLM, 编辑器插件</category>
-    </item>
-    <item>
-      <title>aquasecurity/trivy</title>
-      <link>https://github.com/aquasecurity/trivy</link>
-      <guid>https://github.com/aquasecurity/trivy</guid>
-      <pubDate>Thu, 17 Dec 2026 08:18:50 GMT</pubDate>
-      <description>待翻译：Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</description>
-      <category>DevOps</category>
+      <title>danieldaeschle/rusty-teams</title>
+      <link>https://github.com/danieldaeschle/rusty-teams</link>
+      <guid>https://github.com/danieldaeschle/rusty-teams</guid>
+      <pubDate>Fri, 18 Dec 2026 08:01:10 GMT</pubDate>
+      <description>待翻译：A fast, native Microsoft Teams chat client.</description>
+      <category>SDK/库, 开发者工具</category>
     </item>
     <item>
       <title>gofiber/fiber</title>
       <link>https://github.com/gofiber/fiber</link>
       <guid>https://github.com/gofiber/fiber</guid>
-      <pubDate>Thu, 17 Dec 2026 08:18:50 GMT</pubDate>
+      <pubDate>Fri, 18 Dec 2026 08:01:10 GMT</pubDate>
       <description>待翻译：⚡️ Express inspired web framework written in Go</description>
       <category>开发框架</category>
+    </item>
+    <item>
+      <title>commaai/openpilot</title>
+      <link>https://github.com/commaai/openpilot</link>
+      <guid>https://github.com/commaai/openpilot</guid>
+      <pubDate>Fri, 18 Dec 2026 08:01:10 GMT</pubDate>
+      <description>待翻译：openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</description>
+      <category>自动化</category>
+    </item>
+    <item>
+      <title>aquasecurity/trivy</title>
+      <link>https://github.com/aquasecurity/trivy</link>
+      <guid>https://github.com/aquasecurity/trivy</guid>
+      <pubDate>Fri, 18 Dec 2026 08:01:10 GMT</pubDate>
+      <description>待翻译：Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</description>
+      <category>DevOps</category>
+    </item>
+    <item>
+      <title>Zaneris/passenger</title>
+      <link>https://github.com/Zaneris/passenger</link>
+      <guid>https://github.com/Zaneris/passenger</guid>
+      <pubDate>Fri, 18 Dec 2026 08:01:10 GMT</pubDate>
+      <description>待翻译：A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.</description>
+      <category>AI代理, 记忆管理, 数据库</category>
+    </item>
+    <item>
+      <title>BitterSecurity/Decepticon</title>
+      <link>https://github.com/BitterSecurity/Decepticon</link>
+      <guid>https://github.com/BitterSecurity/Decepticon</guid>
+      <pubDate>Fri, 18 Dec 2026 08:01:10 GMT</pubDate>
+      <description>待翻译：Autonomous Hacking Agent for Red Team</description>
+      <category>AI代理</category>
+    </item>
+    <item>
+      <title>obra/superpowers</title>
+      <link>https://github.com/obra/superpowers</link>
+      <guid>https://github.com/obra/superpowers</guid>
+      <pubDate>Fri, 18 Dec 2026 08:01:10 GMT</pubDate>
+      <description>待翻译：An agentic skills framework &amp;amp; software development methodology that works.</description>
+      <category>开发框架, AI代理, skills</category>
+    </item>
+    <item>
+      <title>GitHub 热门日报 · 11 个项目</title>
+      <link>https://githubhunter.example/data/issues/2026-12-18.json</link>
+      <guid>https://githubhunter.example/data/issues/2026-12-18.json</guid>
+      <pubDate>Fri, 18 Dec 2026 08:01:10 GMT</pubDate>
+      <description>GitHub 热门日报 · 11 个项目</description>
     </item>
     <item>
       <title>GitHub 热门日报 · 12 个项目</title>

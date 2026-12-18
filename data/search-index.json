@@ -27962,5 +27962,125 @@
     ],
     "date": "2026-12-17",
     "url": "https://github.com/gofiber/fiber"
+  },
+  {
+    "repo": "openai/plugins",
+    "description": "OpenAI Plugins",
+    "descriptionZh": "待翻译：OpenAI Plugins",
+    "tags": [
+      "编辑器插件"
+    ],
+    "date": "2026-12-18",
+    "url": "https://github.com/openai/plugins"
+  },
+  {
+    "repo": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "descriptionZh": "待翻译：Skills for Real Engineers. Straight from my .agents directory.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-18",
+    "url": "https://github.com/mattpocock/skills"
+  },
+  {
+    "repo": "shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "descriptionZh": "待翻译：from vibe coding to agentic engineering - practice makes claude perfect",
+    "tags": [
+      "开发框架",
+      "AI代理"
+    ],
+    "date": "2026-12-18",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice"
+  },
+  {
+    "repo": "google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "descriptionZh": "待翻译：Skills for the Gemini API, SDK and model/agent interactions",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-18",
+    "url": "https://github.com/google-gemini/gemini-skills"
+  },
+  {
+    "repo": "danieldaeschle/rusty-teams",
+    "description": "A fast, native Microsoft Teams chat client.",
+    "descriptionZh": "待翻译：A fast, native Microsoft Teams chat client.",
+    "tags": [
+      "SDK/库",
+      "开发者工具"
+    ],
+    "date": "2026-12-18",
+    "url": "https://github.com/danieldaeschle/rusty-teams"
+  },
+  {
+    "repo": "gofiber/fiber",
+    "description": "⚡️ Express inspired web framework written in Go",
+    "descriptionZh": "待翻译：⚡️ Express inspired web framework written in Go",
+    "tags": [
+      "开发框架"
+    ],
+    "date": "2026-12-18",
+    "url": "https://github.com/gofiber/fiber"
+  },
+  {
+    "repo": "commaai/openpilot",
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "descriptionZh": "待翻译：openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "tags": [
+      "自动化"
+    ],
+    "date": "2026-12-18",
+    "url": "https://github.com/commaai/openpilot"
+  },
+  {
+    "repo": "aquasecurity/trivy",
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "descriptionZh": "待翻译：Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "tags": [
+      "DevOps"
+    ],
+    "date": "2026-12-18",
+    "url": "https://github.com/aquasecurity/trivy"
+  },
+  {
+    "repo": "Zaneris/passenger",
+    "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+    "descriptionZh": "待翻译：A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+    "tags": [
+      "AI代理",
+      "记忆管理",
+      "数据库"
+    ],
+    "date": "2026-12-18",
+    "url": "https://github.com/Zaneris/passenger"
+  },
+  {
+    "repo": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "descriptionZh": "待翻译：Autonomous Hacking Agent for Red Team",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-18",
+    "url": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+    "repo": "obra/superpowers",
+    "description": "An agentic skills framework &amp; software development methodology that works.",
+    "descriptionZh": "待翻译：An agentic skills framework &amp; software development methodology that works.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-18",
+    "url": "https://github.com/obra/superpowers"
   }
 ]

@@ -1,15 +1,15 @@
 {
   "meta": {
-    "date": "2026-12-17",
-    "githubDate": "2026-12-17",
-    "lastUpdated": "2026-12-17T08:18:50.248Z",
+    "date": "2026-12-18",
+    "githubDate": "2026-12-18",
+    "lastUpdated": "2026-12-18T08:01:10.256Z",
     "status": "live",
     "source": "github-trending-html",
     "timezone": "UTC",
     "issues": [
       {
-        "day": "17",
-        "title": "GitHub 热门日报 · 12 个项目"
+        "day": "18",
+        "title": "GitHub 热门日报 · 11 个项目"
       }
     ]
   },
@@ -23,70 +23,14 @@
         "编辑器插件"
       ],
       "language": "JavaScript",
-      "starsToday": 620,
-      "starsTotal": 10520,
-      "forks": 1288,
+      "starsToday": 1248,
+      "starsTotal": 11645,
+      "forks": 1361,
       "url": "https://github.com/openai/plugins",
       "rank": 1,
-      "date": "2026-12-17",
-      "githubDate": "2026-12-17",
-      "lastUpdated": "2026-12-17T08:18:50.248Z"
-    },
-    {
-      "repo": "danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "descriptionZh": "待翻译：A fast, native Microsoft Teams chat client.",
-      "readmeSummary": "",
-      "tags": [
-        "SDK/库",
-        "开发者工具"
-      ],
-      "language": "Rust",
-      "starsToday": 825,
-      "starsTotal": 2788,
-      "forks": 299,
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "rank": 2,
-      "date": "2026-12-17",
-      "githubDate": "2026-12-17",
-      "lastUpdated": "2026-12-17T08:18:50.248Z"
-    },
-    {
-      "repo": "heygen-com/hyperframes",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "descriptionZh": "待翻译：Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "readmeSummary": "",
-      "tags": [
-        "其他"
-      ],
-      "language": "TypeScript",
-      "starsToday": 2118,
-      "starsTotal": 109161,
-      "forks": 10173,
-      "url": "https://github.com/heygen-com/hyperframes",
-      "rank": 3,
-      "date": "2026-12-17",
-      "githubDate": "2026-12-17",
-      "lastUpdated": "2026-12-17T08:18:50.248Z"
-    },
-    {
-      "repo": "shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "descriptionZh": "待翻译：from vibe coding to agentic engineering - practice makes claude perfect",
-      "readmeSummary": "",
-      "tags": [
-        "开发框架",
-        "AI代理"
-      ],
-      "language": "HTML",
-      "starsToday": 753,
-      "starsTotal": 71720,
-      "forks": 7054,
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "rank": 4,
-      "date": "2026-12-17",
-      "githubDate": "2026-12-17",
-      "lastUpdated": "2026-12-17T08:18:50.248Z"
+      "date": "2026-12-18",
+      "githubDate": "2026-12-18",
+      "lastUpdated": "2026-12-18T08:01:10.256Z"
     },
     {
       "repo": "mattpocock/skills",
@@ -99,127 +43,72 @@
         "skills"
       ],
       "language": "Shell",
-      "starsToday": 1313,
-      "starsTotal": 350058,
-      "forks": 29689,
+      "starsToday": 1347,
+      "starsTotal": 351260,
+      "forks": 29777,
       "url": "https://github.com/mattpocock/skills",
-      "rank": 5,
-      "date": "2026-12-17",
-      "githubDate": "2026-12-17",
-      "lastUpdated": "2026-12-17T08:18:50.248Z"
+      "rank": 2,
+      "date": "2026-12-18",
+      "githubDate": "2026-12-18",
+      "lastUpdated": "2026-12-18T08:01:10.256Z"
     },
     {
-      "repo": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "descriptionZh": "待翻译：Autonomous Hacking Agent for Red Team",
+      "repo": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "descriptionZh": "待翻译：from vibe coding to agentic engineering - practice makes claude perfect",
       "readmeSummary": "",
       "tags": [
+        "开发框架",
         "AI代理"
       ],
-      "language": "Python",
-      "starsToday": 2614,
-      "starsTotal": 18380,
-      "forks": 3147,
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "rank": 6,
-      "date": "2026-12-17",
-      "githubDate": "2026-12-17",
-      "lastUpdated": "2026-12-17T08:18:50.248Z"
+      "language": "HTML",
+      "starsToday": 1265,
+      "starsTotal": 72882,
+      "forks": 7119,
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "rank": 3,
+      "date": "2026-12-18",
+      "githubDate": "2026-12-18",
+      "lastUpdated": "2026-12-18T08:01:10.256Z"
     },
     {
-      "repo": "Zaneris/passenger",
-      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-      "descriptionZh": "待翻译：An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "repo": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "descriptionZh": "待翻译：Skills for the Gemini API, SDK and model/agent interactions",
       "readmeSummary": "",
       "tags": [
+        "开发框架",
         "AI代理",
-        "记忆管理",
+        "skills"
+      ],
+      "language": "Python",
+      "starsToday": 265,
+      "starsTotal": 6220,
+      "forks": 660,
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "rank": 4,
+      "date": "2026-12-18",
+      "githubDate": "2026-12-18",
+      "lastUpdated": "2026-12-18T08:01:10.256Z"
+    },
+    {
+      "repo": "danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "descriptionZh": "待翻译：A fast, native Microsoft Teams chat client.",
+      "readmeSummary": "",
+      "tags": [
+        "SDK/库",
         "开发者工具"
       ],
-      "language": "C#",
-      "starsToday": 523,
-      "starsTotal": 1998,
-      "forks": 144,
-      "url": "https://github.com/Zaneris/passenger",
-      "rank": 7,
-      "date": "2026-12-17",
-      "githubDate": "2026-12-17",
-      "lastUpdated": "2026-12-17T08:18:50.248Z"
-    },
-    {
-      "repo": "horizon-rust/horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "descriptionZh": "待翻译：Minecraft 26.3 rewritten in Rust.",
-      "readmeSummary": "",
-      "tags": [
-        "其他"
-      ],
       "language": "Rust",
-      "starsToday": 1040,
-      "starsTotal": 14992,
-      "forks": 2521,
-      "url": "https://github.com/horizon-rust/horizon",
-      "rank": 8,
-      "date": "2026-12-17",
-      "githubDate": "2026-12-17",
-      "lastUpdated": "2026-12-17T08:18:50.248Z"
-    },
-    {
-      "repo": "jamwithai/production-agentic-rag-course",
-      "description": "",
-      "descriptionZh": "待翻译：jamwithai/production-agentic-rag-course",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理",
-        "RAG",
-        "学习资源"
-      ],
-      "language": "Python",
-      "starsToday": 173,
-      "starsTotal": 11064,
-      "forks": 2367,
-      "url": "https://github.com/jamwithai/production-agentic-rag-course",
-      "rank": 9,
-      "date": "2026-12-17",
-      "githubDate": "2026-12-17",
-      "lastUpdated": "2026-12-17T08:18:50.248Z"
-    },
-    {
-      "repo": "vllm-project/vllm-ascend",
-      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "descriptionZh": "待翻译：Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "readmeSummary": "",
-      "tags": [
-        "模型/LLM",
-        "编辑器插件"
-      ],
-      "language": "Python",
-      "starsToday": 6,
-      "starsTotal": 3422,
-      "forks": 3059,
-      "url": "https://github.com/vllm-project/vllm-ascend",
-      "rank": 10,
-      "date": "2026-12-17",
-      "githubDate": "2026-12-17",
-      "lastUpdated": "2026-12-17T08:18:50.248Z"
-    },
-    {
-      "repo": "aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "descriptionZh": "待翻译：Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "readmeSummary": "",
-      "tags": [
-        "DevOps"
-      ],
-      "language": "Go",
-      "starsToday": 48,
-      "starsTotal": 40613,
-      "forks": 1075,
-      "url": "https://github.com/aquasecurity/trivy",
-      "rank": 11,
-      "date": "2026-12-17",
-      "githubDate": "2026-12-17",
-      "lastUpdated": "2026-12-17T08:18:50.248Z"
+      "starsToday": 670,
+      "starsTotal": 3146,
+      "forks": 335,
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "rank": 5,
+      "date": "2026-12-18",
+      "githubDate": "2026-12-18",
+      "lastUpdated": "2026-12-18T08:01:10.256Z"
     },
     {
       "repo": "gofiber/fiber",
@@ -230,14 +119,108 @@
         "开发框架"
       ],
       "language": "Go",
-      "starsToday": 33,
-      "starsTotal": 40792,
-      "forks": 2241,
+      "starsToday": 385,
+      "starsTotal": 41049,
+      "forks": 2253,
       "url": "https://github.com/gofiber/fiber",
-      "rank": 12,
-      "date": "2026-12-17",
-      "githubDate": "2026-12-17",
-      "lastUpdated": "2026-12-17T08:18:50.248Z"
+      "rank": 6,
+      "date": "2026-12-18",
+      "githubDate": "2026-12-18",
+      "lastUpdated": "2026-12-18T08:01:10.256Z"
+    },
+    {
+      "repo": "commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "descriptionZh": "待翻译：openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "readmeSummary": "",
+      "tags": [
+        "自动化"
+      ],
+      "language": "Python",
+      "starsToday": 218,
+      "starsTotal": 65542,
+      "forks": 11594,
+      "url": "https://github.com/commaai/openpilot",
+      "rank": 7,
+      "date": "2026-12-18",
+      "githubDate": "2026-12-18",
+      "lastUpdated": "2026-12-18T08:01:10.256Z"
+    },
+    {
+      "repo": "aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "descriptionZh": "待翻译：Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "readmeSummary": "",
+      "tags": [
+        "DevOps"
+      ],
+      "language": "Go",
+      "starsToday": 369,
+      "starsTotal": 40923,
+      "forks": 1083,
+      "url": "https://github.com/aquasecurity/trivy",
+      "rank": 8,
+      "date": "2026-12-18",
+      "githubDate": "2026-12-18",
+      "lastUpdated": "2026-12-18T08:01:10.256Z"
+    },
+    {
+      "repo": "Zaneris/passenger",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "descriptionZh": "待翻译：A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理",
+        "记忆管理",
+        "数据库"
+      ],
+      "language": "C#",
+      "starsToday": 386,
+      "starsTotal": 2238,
+      "forks": 155,
+      "url": "https://github.com/Zaneris/passenger",
+      "rank": 9,
+      "date": "2026-12-18",
+      "githubDate": "2026-12-18",
+      "lastUpdated": "2026-12-18T08:01:10.256Z"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "descriptionZh": "待翻译：Autonomous Hacking Agent for Red Team",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理"
+      ],
+      "language": "Python",
+      "starsToday": 1419,
+      "starsTotal": 19484,
+      "forks": 3281,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "rank": 10,
+      "date": "2026-12-18",
+      "githubDate": "2026-12-18",
+      "lastUpdated": "2026-12-18T08:01:10.256Z"
+    },
+    {
+      "repo": "obra/superpowers",
+      "description": "An agentic skills framework &amp; software development methodology that works.",
+      "descriptionZh": "待翻译：An agentic skills framework &amp; software development methodology that works.",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "AI代理",
+        "skills"
+      ],
+      "language": "Shell",
+      "starsToday": 571,
+      "starsTotal": 340001,
+      "forks": 30270,
+      "url": "https://github.com/obra/superpowers",
+      "rank": 11,
+      "date": "2026-12-18",
+      "githubDate": "2026-12-18",
+      "lastUpdated": "2026-12-18T08:01:10.256Z"
     }
   ]
 }
