@@ -1,0 +1,263 @@
+{
+  "meta": {
+    "date": "2026-12-19",
+    "githubDate": "2026-12-19",
+    "lastUpdated": "2026-12-19T07:45:06.666Z",
+    "status": "live",
+    "source": "github-trending-html",
+    "timezone": "UTC",
+    "issues": [
+      {
+        "day": "19",
+        "title": "GitHub 热门日报 · 13 个项目"
+      }
+    ]
+  },
+  "products": [
+    {
+      "repo": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "descriptionZh": "待翻译：Skills for Real Engineers. Straight from my .agents directory.",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "AI代理",
+        "skills"
+      ],
+      "language": "Shell",
+      "starsToday": 1243,
+      "starsTotal": 352341,
+      "forks": 29882,
+      "url": "https://github.com/mattpocock/skills",
+      "rank": 1,
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "descriptionZh": "待翻译：Cinematic launch films and motion design from code, directed by your coding agent.",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理"
+      ],
+      "language": "TypeScript",
+      "starsToday": 677,
+      "starsTotal": 4358,
+      "forks": 292,
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "rank": 2,
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
+    },
+    {
+      "repo": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "descriptionZh": "待翻译：OpenAI Plugins",
+      "readmeSummary": "",
+      "tags": [
+        "编辑器插件"
+      ],
+      "language": "JavaScript",
+      "starsToday": 1136,
+      "starsTotal": 12122,
+      "forks": 1422,
+      "url": "https://github.com/openai/plugins",
+      "rank": 3,
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
+    },
+    {
+      "repo": "php/php-src",
+      "description": "The PHP Interpreter",
+      "descriptionZh": "待翻译：The PHP Interpreter",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "C",
+      "starsToday": 24,
+      "starsTotal": 42009,
+      "forks": 8566,
+      "url": "https://github.com/php/php-src",
+      "rank": 4,
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
+    },
+    {
+      "repo": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "descriptionZh": "待翻译：Skills for the Gemini API, SDK and model/agent interactions",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "AI代理",
+        "skills"
+      ],
+      "language": "Python",
+      "starsToday": 718,
+      "starsTotal": 6706,
+      "forks": 685,
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "rank": 5,
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
+    },
+    {
+      "repo": "commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "descriptionZh": "待翻译：openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "readmeSummary": "",
+      "tags": [
+        "自动化"
+      ],
+      "language": "Python",
+      "starsToday": 719,
+      "starsTotal": 65934,
+      "forks": 11627,
+      "url": "https://github.com/commaai/openpilot",
+      "rank": 6,
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
+    },
+    {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "descriptionZh": "待翻译：from vibe coding to agentic engineering - practice makes claude perfect",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "AI代理"
+      ],
+      "language": "HTML",
+      "starsToday": 1184,
+      "starsTotal": 73793,
+      "forks": 7156,
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "rank": 7,
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
+    },
+    {
+      "repo": "obra/superpowers",
+      "description": "An agentic skills framework &amp; software development methodology that works.",
+      "descriptionZh": "待翻译：An agentic skills framework &amp; software development methodology that works.",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "AI代理",
+        "skills"
+      ],
+      "language": "Shell",
+      "starsToday": 712,
+      "starsTotal": 340566,
+      "forks": 30313,
+      "url": "https://github.com/obra/superpowers",
+      "rank": 8,
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
+    },
+    {
+      "repo": "unitycatalog/unitycatalog",
+      "description": "Open, Multi-modal Catalog for Data &amp; AI",
+      "descriptionZh": "待翻译：Open, Multi-modal Catalog for Data &amp; AI",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "Java",
+      "starsToday": 68,
+      "starsTotal": 4124,
+      "forks": 762,
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "rank": 9,
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
+    },
+    {
+      "repo": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "descriptionZh": "待翻译：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "readmeSummary": "",
+      "tags": [
+        "数据库",
+        "自动化"
+      ],
+      "language": "Rust",
+      "starsToday": 24,
+      "starsTotal": 10714,
+      "forks": 890,
+      "url": "https://github.com/fastrepl/anarlog",
+      "rank": 10,
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
+    },
+    {
+      "repo": "aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "descriptionZh": "待翻译：Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "readmeSummary": "",
+      "tags": [
+        "DevOps"
+      ],
+      "language": "Go",
+      "starsToday": 323,
+      "starsTotal": 41165,
+      "forks": 1093,
+      "url": "https://github.com/aquasecurity/trivy",
+      "rank": 11,
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
+    },
+    {
+      "repo": "vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "descriptionZh": "待翻译：Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "readmeSummary": "",
+      "tags": [
+        "模型/LLM",
+        "编辑器插件"
+      ],
+      "language": "Python",
+      "starsToday": 22,
+      "starsTotal": 3530,
+      "forks": 3083,
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "rank": 12,
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
+    },
+    {
+      "repo": "NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "descriptionZh": "待翻译：PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "模型/LLM",
+        "DevOps"
+      ],
+      "language": "Python",
+      "starsToday": 38,
+      "starsTotal": 3892,
+      "forks": 896,
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "rank": 13,
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
+    }
+  ]
+}

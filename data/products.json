@@ -1,37 +1,19 @@
 {
   "meta": {
-    "date": "2026-12-18",
-    "githubDate": "2026-12-18",
-    "lastUpdated": "2026-12-18T08:01:10.256Z",
+    "date": "2026-12-19",
+    "githubDate": "2026-12-19",
+    "lastUpdated": "2026-12-19T07:45:06.666Z",
     "status": "live",
     "source": "github-trending-html",
     "timezone": "UTC",
     "issues": [
       {
-        "day": "18",
-        "title": "GitHub 热门日报 · 11 个项目"
+        "day": "19",
+        "title": "GitHub 热门日报 · 13 个项目"
       }
     ]
   },
   "products": [
-    {
-      "repo": "openai/plugins",
-      "description": "OpenAI Plugins",
-      "descriptionZh": "待翻译：OpenAI Plugins",
-      "readmeSummary": "",
-      "tags": [
-        "编辑器插件"
-      ],
-      "language": "JavaScript",
-      "starsToday": 1248,
-      "starsTotal": 11645,
-      "forks": 1361,
-      "url": "https://github.com/openai/plugins",
-      "rank": 1,
-      "date": "2026-12-18",
-      "githubDate": "2026-12-18",
-      "lastUpdated": "2026-12-18T08:01:10.256Z"
-    },
     {
       "repo": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
@@ -43,33 +25,68 @@
         "skills"
       ],
       "language": "Shell",
-      "starsToday": 1347,
-      "starsTotal": 351260,
-      "forks": 29777,
+      "starsToday": 1243,
+      "starsTotal": 352341,
+      "forks": 29882,
       "url": "https://github.com/mattpocock/skills",
-      "rank": 2,
-      "date": "2026-12-18",
-      "githubDate": "2026-12-18",
-      "lastUpdated": "2026-12-18T08:01:10.256Z"
+      "rank": 1,
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
     },
     {
-      "repo": "shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "descriptionZh": "待翻译：from vibe coding to agentic engineering - practice makes claude perfect",
+      "repo": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "descriptionZh": "待翻译：Cinematic launch films and motion design from code, directed by your coding agent.",
       "readmeSummary": "",
       "tags": [
-        "开发框架",
         "AI代理"
       ],
-      "language": "HTML",
-      "starsToday": 1265,
-      "starsTotal": 72882,
-      "forks": 7119,
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "language": "TypeScript",
+      "starsToday": 677,
+      "starsTotal": 4358,
+      "forks": 292,
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "rank": 2,
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
+    },
+    {
+      "repo": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "descriptionZh": "待翻译：OpenAI Plugins",
+      "readmeSummary": "",
+      "tags": [
+        "编辑器插件"
+      ],
+      "language": "JavaScript",
+      "starsToday": 1136,
+      "starsTotal": 12122,
+      "forks": 1422,
+      "url": "https://github.com/openai/plugins",
       "rank": 3,
-      "date": "2026-12-18",
-      "githubDate": "2026-12-18",
-      "lastUpdated": "2026-12-18T08:01:10.256Z"
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
+    },
+    {
+      "repo": "php/php-src",
+      "description": "The PHP Interpreter",
+      "descriptionZh": "待翻译：The PHP Interpreter",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "C",
+      "starsToday": 24,
+      "starsTotal": 42009,
+      "forks": 8566,
+      "url": "https://github.com/php/php-src",
+      "rank": 4,
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
     },
     {
       "repo": "google-gemini/gemini-skills",
@@ -82,51 +99,14 @@
         "skills"
       ],
       "language": "Python",
-      "starsToday": 265,
-      "starsTotal": 6220,
-      "forks": 660,
+      "starsToday": 718,
+      "starsTotal": 6706,
+      "forks": 685,
       "url": "https://github.com/google-gemini/gemini-skills",
-      "rank": 4,
-      "date": "2026-12-18",
-      "githubDate": "2026-12-18",
-      "lastUpdated": "2026-12-18T08:01:10.256Z"
-    },
-    {
-      "repo": "danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "descriptionZh": "待翻译：A fast, native Microsoft Teams chat client.",
-      "readmeSummary": "",
-      "tags": [
-        "SDK/库",
-        "开发者工具"
-      ],
-      "language": "Rust",
-      "starsToday": 670,
-      "starsTotal": 3146,
-      "forks": 335,
-      "url": "https://github.com/danieldaeschle/rusty-teams",
       "rank": 5,
-      "date": "2026-12-18",
-      "githubDate": "2026-12-18",
-      "lastUpdated": "2026-12-18T08:01:10.256Z"
-    },
-    {
-      "repo": "gofiber/fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
-      "descriptionZh": "待翻译：⚡️ Express inspired web framework written in Go",
-      "readmeSummary": "",
-      "tags": [
-        "开发框架"
-      ],
-      "language": "Go",
-      "starsToday": 385,
-      "starsTotal": 41049,
-      "forks": 2253,
-      "url": "https://github.com/gofiber/fiber",
-      "rank": 6,
-      "date": "2026-12-18",
-      "githubDate": "2026-12-18",
-      "lastUpdated": "2026-12-18T08:01:10.256Z"
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
     },
     {
       "repo": "commaai/openpilot",
@@ -137,70 +117,33 @@
         "自动化"
       ],
       "language": "Python",
-      "starsToday": 218,
-      "starsTotal": 65542,
-      "forks": 11594,
+      "starsToday": 719,
+      "starsTotal": 65934,
+      "forks": 11627,
       "url": "https://github.com/commaai/openpilot",
-      "rank": 7,
-      "date": "2026-12-18",
-      "githubDate": "2026-12-18",
-      "lastUpdated": "2026-12-18T08:01:10.256Z"
+      "rank": 6,
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
     },
     {
-      "repo": "aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "descriptionZh": "待翻译：Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "repo": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "descriptionZh": "待翻译：from vibe coding to agentic engineering - practice makes claude perfect",
       "readmeSummary": "",
       "tags": [
-        "DevOps"
-      ],
-      "language": "Go",
-      "starsToday": 369,
-      "starsTotal": 40923,
-      "forks": 1083,
-      "url": "https://github.com/aquasecurity/trivy",
-      "rank": 8,
-      "date": "2026-12-18",
-      "githubDate": "2026-12-18",
-      "lastUpdated": "2026-12-18T08:01:10.256Z"
-    },
-    {
-      "repo": "Zaneris/passenger",
-      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-      "descriptionZh": "待翻译：A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理",
-        "记忆管理",
-        "数据库"
-      ],
-      "language": "C#",
-      "starsToday": 386,
-      "starsTotal": 2238,
-      "forks": 155,
-      "url": "https://github.com/Zaneris/passenger",
-      "rank": 9,
-      "date": "2026-12-18",
-      "githubDate": "2026-12-18",
-      "lastUpdated": "2026-12-18T08:01:10.256Z"
-    },
-    {
-      "repo": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "descriptionZh": "待翻译：Autonomous Hacking Agent for Red Team",
-      "readmeSummary": "",
-      "tags": [
+        "开发框架",
         "AI代理"
       ],
-      "language": "Python",
-      "starsToday": 1419,
-      "starsTotal": 19484,
-      "forks": 3281,
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "rank": 10,
-      "date": "2026-12-18",
-      "githubDate": "2026-12-18",
-      "lastUpdated": "2026-12-18T08:01:10.256Z"
+      "language": "HTML",
+      "starsToday": 1184,
+      "starsTotal": 73793,
+      "forks": 7156,
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "rank": 7,
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
     },
     {
       "repo": "obra/superpowers",
@@ -213,14 +156,108 @@
         "skills"
       ],
       "language": "Shell",
-      "starsToday": 571,
-      "starsTotal": 340001,
-      "forks": 30270,
+      "starsToday": 712,
+      "starsTotal": 340566,
+      "forks": 30313,
       "url": "https://github.com/obra/superpowers",
+      "rank": 8,
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
+    },
+    {
+      "repo": "unitycatalog/unitycatalog",
+      "description": "Open, Multi-modal Catalog for Data &amp; AI",
+      "descriptionZh": "待翻译：Open, Multi-modal Catalog for Data &amp; AI",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "Java",
+      "starsToday": 68,
+      "starsTotal": 4124,
+      "forks": 762,
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "rank": 9,
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
+    },
+    {
+      "repo": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "descriptionZh": "待翻译：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "readmeSummary": "",
+      "tags": [
+        "数据库",
+        "自动化"
+      ],
+      "language": "Rust",
+      "starsToday": 24,
+      "starsTotal": 10714,
+      "forks": 890,
+      "url": "https://github.com/fastrepl/anarlog",
+      "rank": 10,
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
+    },
+    {
+      "repo": "aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "descriptionZh": "待翻译：Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "readmeSummary": "",
+      "tags": [
+        "DevOps"
+      ],
+      "language": "Go",
+      "starsToday": 323,
+      "starsTotal": 41165,
+      "forks": 1093,
+      "url": "https://github.com/aquasecurity/trivy",
       "rank": 11,
-      "date": "2026-12-18",
-      "githubDate": "2026-12-18",
-      "lastUpdated": "2026-12-18T08:01:10.256Z"
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
+    },
+    {
+      "repo": "vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "descriptionZh": "待翻译：Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "readmeSummary": "",
+      "tags": [
+        "模型/LLM",
+        "编辑器插件"
+      ],
+      "language": "Python",
+      "starsToday": 22,
+      "starsTotal": 3530,
+      "forks": 3083,
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "rank": 12,
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
+    },
+    {
+      "repo": "NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "descriptionZh": "待翻译：PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "模型/LLM",
+        "DevOps"
+      ],
+      "language": "Python",
+      "starsToday": 38,
+      "starsTotal": 3892,
+      "forks": 896,
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "rank": 13,
+      "date": "2026-12-19",
+      "githubDate": "2026-12-19",
+      "lastUpdated": "2026-12-19T07:45:06.666Z"
     }
   ]
 }

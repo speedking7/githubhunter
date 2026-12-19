@@ -28082,5 +28082,146 @@
     ],
     "date": "2026-12-18",
     "url": "https://github.com/obra/superpowers"
+  },
+  {
+    "repo": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "descriptionZh": "待翻译：Skills for Real Engineers. Straight from my .agents directory.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-19",
+    "url": "https://github.com/mattpocock/skills"
+  },
+  {
+    "repo": "Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "descriptionZh": "待翻译：Cinematic launch films and motion design from code, directed by your coding agent.",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-19",
+    "url": "https://github.com/Leonxlnx/cinetic"
+  },
+  {
+    "repo": "openai/plugins",
+    "description": "OpenAI Plugins",
+    "descriptionZh": "待翻译：OpenAI Plugins",
+    "tags": [
+      "编辑器插件"
+    ],
+    "date": "2026-12-19",
+    "url": "https://github.com/openai/plugins"
+  },
+  {
+    "repo": "php/php-src",
+    "description": "The PHP Interpreter",
+    "descriptionZh": "待翻译：The PHP Interpreter",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-19",
+    "url": "https://github.com/php/php-src"
+  },
+  {
+    "repo": "google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "descriptionZh": "待翻译：Skills for the Gemini API, SDK and model/agent interactions",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-19",
+    "url": "https://github.com/google-gemini/gemini-skills"
+  },
+  {
+    "repo": "commaai/openpilot",
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "descriptionZh": "待翻译：openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "tags": [
+      "自动化"
+    ],
+    "date": "2026-12-19",
+    "url": "https://github.com/commaai/openpilot"
+  },
+  {
+    "repo": "shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "descriptionZh": "待翻译：from vibe coding to agentic engineering - practice makes claude perfect",
+    "tags": [
+      "开发框架",
+      "AI代理"
+    ],
+    "date": "2026-12-19",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice"
+  },
+  {
+    "repo": "obra/superpowers",
+    "description": "An agentic skills framework &amp; software development methodology that works.",
+    "descriptionZh": "待翻译：An agentic skills framework &amp; software development methodology that works.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-19",
+    "url": "https://github.com/obra/superpowers"
+  },
+  {
+    "repo": "unitycatalog/unitycatalog",
+    "description": "Open, Multi-modal Catalog for Data &amp; AI",
+    "descriptionZh": "待翻译：Open, Multi-modal Catalog for Data &amp; AI",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-19",
+    "url": "https://github.com/unitycatalog/unitycatalog"
+  },
+  {
+    "repo": "fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+    "descriptionZh": "待翻译：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+    "tags": [
+      "数据库",
+      "自动化"
+    ],
+    "date": "2026-12-19",
+    "url": "https://github.com/fastrepl/anarlog"
+  },
+  {
+    "repo": "aquasecurity/trivy",
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "descriptionZh": "待翻译：Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "tags": [
+      "DevOps"
+    ],
+    "date": "2026-12-19",
+    "url": "https://github.com/aquasecurity/trivy"
+  },
+  {
+    "repo": "vllm-project/vllm-ascend",
+    "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "descriptionZh": "待翻译：Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "tags": [
+      "模型/LLM",
+      "编辑器插件"
+    ],
+    "date": "2026-12-19",
+    "url": "https://github.com/vllm-project/vllm-ascend"
+  },
+  {
+    "repo": "NVIDIA/physicsnemo",
+    "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+    "descriptionZh": "待翻译：PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+    "tags": [
+      "开发框架",
+      "模型/LLM",
+      "DevOps"
+    ],
+    "date": "2026-12-19",
+    "url": "https://github.com/NVIDIA/physicsnemo"
   }
 ]
