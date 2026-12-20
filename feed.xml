@@ -5,110 +5,125 @@
     <link>https://githubhunter.example</link>
     <description>每天一份 GitHub Trending 中文精选</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 09:57:36 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:55:19 GMT</lastBuildDate>
     <item>
-      <title>mattpocock/skills</title>
-      <link>https://github.com/mattpocock/skills</link>
-      <guid>https://github.com/mattpocock/skills</guid>
-      <pubDate>Sat, 19 Dec 2026 07:45:06 GMT</pubDate>
-      <description>待翻译：Skills for Real Engineers. Straight from my .agents directory.</description>
-      <category>开发框架, AI代理, skills</category>
+      <title>google/GNM</title>
+      <link>https://github.com/google/GNM</link>
+      <guid>https://github.com/google/GNM</guid>
+      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
+      <description>待翻译：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</description>
+      <category>其他</category>
     </item>
     <item>
       <title>Leonxlnx/cinetic</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
       <guid>https://github.com/Leonxlnx/cinetic</guid>
-      <pubDate>Sat, 19 Dec 2026 07:45:06 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
       <description>待翻译：Cinematic launch films and motion design from code, directed by your coding agent.</description>
       <category>AI代理</category>
     </item>
     <item>
-      <title>openai/plugins</title>
-      <link>https://github.com/openai/plugins</link>
-      <guid>https://github.com/openai/plugins</guid>
-      <pubDate>Sat, 19 Dec 2026 07:45:06 GMT</pubDate>
-      <description>待翻译：OpenAI Plugins</description>
-      <category>编辑器插件</category>
+      <title>sickn33/agentic-awesome-skills</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills</link>
+      <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
+      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
+      <description>待翻译：3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
+      <category>AI代理, skills, 开发者工具, 编辑器插件</category>
     </item>
     <item>
-      <title>php/php-src</title>
-      <link>https://github.com/php/php-src</link>
-      <guid>https://github.com/php/php-src</guid>
-      <pubDate>Sat, 19 Dec 2026 07:45:06 GMT</pubDate>
-      <description>待翻译：The PHP Interpreter</description>
-      <category>其他</category>
+      <title>HiveForensics-AI/knolo-core</title>
+      <link>https://github.com/HiveForensics-AI/knolo-core</link>
+      <guid>https://github.com/HiveForensics-AI/knolo-core</guid>
+      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
+      <description>待翻译：The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</description>
+      <category>开发框架, AI代理, 向量数据库</category>
     </item>
     <item>
-      <title>google-gemini/gemini-skills</title>
-      <link>https://github.com/google-gemini/gemini-skills</link>
-      <guid>https://github.com/google-gemini/gemini-skills</guid>
-      <pubDate>Sat, 19 Dec 2026 07:45:06 GMT</pubDate>
-      <description>待翻译：Skills for the Gemini API, SDK and model/agent interactions</description>
+      <title>mattpocock/skills</title>
+      <link>https://github.com/mattpocock/skills</link>
+      <guid>https://github.com/mattpocock/skills</guid>
+      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
+      <description>待翻译：Skills for Real Engineers. Straight from my .agents directory.</description>
       <category>开发框架, AI代理, skills</category>
     </item>
     <item>
       <title>commaai/openpilot</title>
       <link>https://github.com/commaai/openpilot</link>
       <guid>https://github.com/commaai/openpilot</guid>
-      <pubDate>Sat, 19 Dec 2026 07:45:06 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
       <description>待翻译：openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</description>
       <category>自动化</category>
-    </item>
-    <item>
-      <title>shanraisshan/claude-code-best-practice</title>
-      <link>https://github.com/shanraisshan/claude-code-best-practice</link>
-      <guid>https://github.com/shanraisshan/claude-code-best-practice</guid>
-      <pubDate>Sat, 19 Dec 2026 07:45:06 GMT</pubDate>
-      <description>待翻译：from vibe coding to agentic engineering - practice makes claude perfect</description>
-      <category>开发框架, AI代理</category>
-    </item>
-    <item>
-      <title>obra/superpowers</title>
-      <link>https://github.com/obra/superpowers</link>
-      <guid>https://github.com/obra/superpowers</guid>
-      <pubDate>Sat, 19 Dec 2026 07:45:06 GMT</pubDate>
-      <description>待翻译：An agentic skills framework &amp;amp; software development methodology that works.</description>
-      <category>开发框架, AI代理, skills</category>
-    </item>
-    <item>
-      <title>unitycatalog/unitycatalog</title>
-      <link>https://github.com/unitycatalog/unitycatalog</link>
-      <guid>https://github.com/unitycatalog/unitycatalog</guid>
-      <pubDate>Sat, 19 Dec 2026 07:45:06 GMT</pubDate>
-      <description>待翻译：Open, Multi-modal Catalog for Data &amp;amp; AI</description>
-      <category>其他</category>
     </item>
     <item>
       <title>fastrepl/anarlog</title>
       <link>https://github.com/fastrepl/anarlog</link>
       <guid>https://github.com/fastrepl/anarlog</guid>
-      <pubDate>Sat, 19 Dec 2026 07:45:06 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
       <description>待翻译：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp;amp; native Rust/GPUI alternative to Granola.</description>
       <category>数据库, 自动化</category>
-    </item>
-    <item>
-      <title>aquasecurity/trivy</title>
-      <link>https://github.com/aquasecurity/trivy</link>
-      <guid>https://github.com/aquasecurity/trivy</guid>
-      <pubDate>Sat, 19 Dec 2026 07:45:06 GMT</pubDate>
-      <description>待翻译：Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</description>
-      <category>DevOps</category>
-    </item>
-    <item>
-      <title>vllm-project/vllm-ascend</title>
-      <link>https://github.com/vllm-project/vllm-ascend</link>
-      <guid>https://github.com/vllm-project/vllm-ascend</guid>
-      <pubDate>Sat, 19 Dec 2026 07:45:06 GMT</pubDate>
-      <description>待翻译：Community maintained hardware plugin for vLLM on Huawei Ascend</description>
-      <category>模型/LLM, 编辑器插件</category>
     </item>
     <item>
       <title>NVIDIA/physicsnemo</title>
       <link>https://github.com/NVIDIA/physicsnemo</link>
       <guid>https://github.com/NVIDIA/physicsnemo</guid>
-      <pubDate>Sat, 19 Dec 2026 07:45:06 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
       <description>待翻译：PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models</description>
       <category>开发框架, 模型/LLM, DevOps</category>
+    </item>
+    <item>
+      <title>antirez/ds4</title>
+      <link>https://github.com/antirez/ds4</link>
+      <guid>https://github.com/antirez/ds4</guid>
+      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
+      <description>待翻译：DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm</description>
+      <category>开发框架, 模型/LLM</category>
+    </item>
+    <item>
+      <title>0x4m4/hexstrike-ai</title>
+      <link>https://github.com/0x4m4/hexstrike-ai</link>
+      <guid>https://github.com/0x4m4/hexstrike-ai</guid>
+      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
+      <description>待翻译：HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.</description>
+      <category>AI代理, 模型/LLM, 安全, 自动化</category>
+    </item>
+    <item>
+      <title>seemoo-lab/openhaystack</title>
+      <link>https://github.com/seemoo-lab/openhaystack</link>
+      <guid>https://github.com/seemoo-lab/openhaystack</guid>
+      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
+      <description>待翻译：Build your own &apos;AirTags&apos; 🏷 today! Framework for tracking personal Bluetooth devices via Apple&apos;s massive Find My network.</description>
+      <category>开发框架</category>
+    </item>
+    <item>
+      <title>immich-app/immich</title>
+      <link>https://github.com/immich-app/immich</link>
+      <guid>https://github.com/immich-app/immich</guid>
+      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
+      <description>待翻译：High performance self-hosted photo and video management solution.</description>
+      <category>其他</category>
+    </item>
+    <item>
+      <title>google-gemini/gemini-skills</title>
+      <link>https://github.com/google-gemini/gemini-skills</link>
+      <guid>https://github.com/google-gemini/gemini-skills</guid>
+      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
+      <description>待翻译：Skills for the Gemini API, SDK and model/agent interactions</description>
+      <category>开发框架, AI代理, skills</category>
+    </item>
+    <item>
+      <title>HKUDS/Vibe-Trading</title>
+      <link>https://github.com/HKUDS/Vibe-Trading</link>
+      <guid>https://github.com/HKUDS/Vibe-Trading</guid>
+      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
+      <description>待翻译：&quot;Vibe-Trading: Your Personal Trading Agent&quot;</description>
+      <category>AI代理</category>
+    </item>
+    <item>
+      <title>GitHub 热门日报 · 14 个项目</title>
+      <link>https://githubhunter.example/data/issues/2026-12-20.json</link>
+      <guid>https://githubhunter.example/data/issues/2026-12-20.json</guid>
+      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
+      <description>GitHub 热门日报 · 14 个项目</description>
     </item>
     <item>
       <title>GitHub 热门日报 · 13 个项目</title>

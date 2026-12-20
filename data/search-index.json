@@ -28223,5 +28223,161 @@
     ],
     "date": "2026-12-19",
     "url": "https://github.com/NVIDIA/physicsnemo"
+  },
+  {
+    "repo": "google/GNM",
+    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "descriptionZh": "待翻译：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-20",
+    "url": "https://github.com/google/GNM"
+  },
+  {
+    "repo": "Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "descriptionZh": "待翻译：Cinematic launch films and motion design from code, directed by your coding agent.",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-20",
+    "url": "https://github.com/Leonxlnx/cinetic"
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "descriptionZh": "待翻译：3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "tags": [
+      "AI代理",
+      "skills",
+      "开发者工具",
+      "编辑器插件"
+    ],
+    "date": "2026-12-20",
+    "url": "https://github.com/sickn33/agentic-awesome-skills"
+  },
+  {
+    "repo": "HiveForensics-AI/knolo-core",
+    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+    "descriptionZh": "待翻译：The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "向量数据库"
+    ],
+    "date": "2026-12-20",
+    "url": "https://github.com/HiveForensics-AI/knolo-core"
+  },
+  {
+    "repo": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "descriptionZh": "待翻译：Skills for Real Engineers. Straight from my .agents directory.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-20",
+    "url": "https://github.com/mattpocock/skills"
+  },
+  {
+    "repo": "commaai/openpilot",
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "descriptionZh": "待翻译：openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "tags": [
+      "自动化"
+    ],
+    "date": "2026-12-20",
+    "url": "https://github.com/commaai/openpilot"
+  },
+  {
+    "repo": "fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+    "descriptionZh": "待翻译：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+    "tags": [
+      "数据库",
+      "自动化"
+    ],
+    "date": "2026-12-20",
+    "url": "https://github.com/fastrepl/anarlog"
+  },
+  {
+    "repo": "NVIDIA/physicsnemo",
+    "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+    "descriptionZh": "待翻译：PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+    "tags": [
+      "开发框架",
+      "模型/LLM",
+      "DevOps"
+    ],
+    "date": "2026-12-20",
+    "url": "https://github.com/NVIDIA/physicsnemo"
+  },
+  {
+    "repo": "antirez/ds4",
+    "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+    "descriptionZh": "待翻译：DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+    "tags": [
+      "开发框架",
+      "模型/LLM"
+    ],
+    "date": "2026-12-20",
+    "url": "https://github.com/antirez/ds4"
+  },
+  {
+    "repo": "0x4m4/hexstrike-ai",
+    "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+    "descriptionZh": "待翻译：HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+    "tags": [
+      "AI代理",
+      "模型/LLM",
+      "安全",
+      "自动化"
+    ],
+    "date": "2026-12-20",
+    "url": "https://github.com/0x4m4/hexstrike-ai"
+  },
+  {
+    "repo": "seemoo-lab/openhaystack",
+    "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+    "descriptionZh": "待翻译：Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+    "tags": [
+      "开发框架"
+    ],
+    "date": "2026-12-20",
+    "url": "https://github.com/seemoo-lab/openhaystack"
+  },
+  {
+    "repo": "immich-app/immich",
+    "description": "High performance self-hosted photo and video management solution.",
+    "descriptionZh": "待翻译：High performance self-hosted photo and video management solution.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-20",
+    "url": "https://github.com/immich-app/immich"
+  },
+  {
+    "repo": "google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "descriptionZh": "待翻译：Skills for the Gemini API, SDK and model/agent interactions",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-20",
+    "url": "https://github.com/google-gemini/gemini-skills"
+  },
+  {
+    "repo": "HKUDS/Vibe-Trading",
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "descriptionZh": "待翻译：\"Vibe-Trading: Your Personal Trading Agent\"",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-20",
+    "url": "https://github.com/HKUDS/Vibe-Trading"
   }
 ]
