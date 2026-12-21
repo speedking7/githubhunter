@@ -1,0 +1,264 @@
+{
+  "meta": {
+    "date": "2026-12-21",
+    "githubDate": "2026-12-21",
+    "lastUpdated": "2026-12-21T08:44:22.060Z",
+    "status": "live",
+    "source": "github-trending-html",
+    "timezone": "UTC",
+    "issues": [
+      {
+        "day": "21",
+        "title": "GitHub 热门日报 · 13 个项目"
+      }
+    ]
+  },
+  "products": [
+    {
+      "repo": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "descriptionZh": "待翻译：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "Python",
+      "starsToday": 1240,
+      "starsTotal": 4966,
+      "forks": 428,
+      "url": "https://github.com/google/GNM",
+      "rank": 1,
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
+    },
+    {
+      "repo": "HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "descriptionZh": "待翻译：The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "AI代理",
+        "向量数据库"
+      ],
+      "language": "JavaScript",
+      "starsToday": 327,
+      "starsTotal": 1018,
+      "forks": 341,
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "rank": 2,
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "descriptionZh": "待翻译：Cinematic launch films and motion design from code, directed by your coding agent.",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理"
+      ],
+      "language": "TypeScript",
+      "starsToday": 1369,
+      "starsTotal": 7611,
+      "forks": 495,
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "rank": 3,
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
+    },
+    {
+      "repo": "ag-ui-protocol/ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "descriptionZh": "待翻译：AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理"
+      ],
+      "language": "TypeScript",
+      "starsToday": 57,
+      "starsTotal": 23565,
+      "forks": 2074,
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "rank": 4,
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
+    },
+    {
+      "repo": "1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "descriptionZh": "待翻译：High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理",
+        "harness",
+        "自动化"
+      ],
+      "language": "Rust",
+      "starsToday": 180,
+      "starsTotal": 23232,
+      "forks": 2738,
+      "url": "https://github.com/1jehuang/jcode",
+      "rank": 5,
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
+    },
+    {
+      "repo": "antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "descriptionZh": "待翻译：DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "模型/LLM"
+      ],
+      "language": "C",
+      "starsToday": 202,
+      "starsTotal": 25151,
+      "forks": 2459,
+      "url": "https://github.com/antirez/ds4",
+      "rank": 6,
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
+    },
+    {
+      "repo": "sickn33/agentic-awesome-skills",
+      "description": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "descriptionZh": "待翻译：3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理",
+        "skills",
+        "开发者工具",
+        "编辑器插件"
+      ],
+      "language": "Python",
+      "starsToday": 613,
+      "starsTotal": 53066,
+      "forks": 7661,
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "rank": 7,
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
+    },
+    {
+      "repo": "google-research/harness2",
+      "description": "",
+      "descriptionZh": "待翻译：google-research/harness2",
+      "readmeSummary": "",
+      "tags": [
+        "harness"
+      ],
+      "language": "Python",
+      "starsToday": 352,
+      "starsTotal": 31332,
+      "forks": 3109,
+      "url": "https://github.com/google-research/harness2",
+      "rank": 8,
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
+    },
+    {
+      "repo": "SnailSploit/Claude-Red",
+      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "descriptionZh": "待翻译：claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "skills",
+        "数据库",
+        "安全"
+      ],
+      "language": "Python",
+      "starsToday": 188,
+      "starsTotal": 13166,
+      "forks": 1857,
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "rank": 9,
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
+    },
+    {
+      "repo": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "descriptionZh": "待翻译：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "readmeSummary": "",
+      "tags": [
+        "数据库",
+        "自动化"
+      ],
+      "language": "Rust",
+      "starsToday": 533,
+      "starsTotal": 12045,
+      "forks": 946,
+      "url": "https://github.com/fastrepl/anarlog",
+      "rank": 10,
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
+    },
+    {
+      "repo": "immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "descriptionZh": "待翻译：High performance self-hosted photo and video management solution.",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "TypeScript",
+      "starsToday": 682,
+      "starsTotal": 123255,
+      "forks": 8001,
+      "url": "https://github.com/immich-app/immich",
+      "rank": 11,
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
+    },
+    {
+      "repo": "openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "descriptionZh": "待翻译：The #1 Open Source Pentest Harness",
+      "readmeSummary": "",
+      "tags": [
+        "harness"
+      ],
+      "language": "TypeScript",
+      "starsToday": 511,
+      "starsTotal": 3359,
+      "forks": 581,
+      "url": "https://github.com/openhackai/OpenHack",
+      "rank": 12,
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
+    },
+    {
+      "repo": "debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.",
+      "descriptionZh": "待翻译：VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "Python",
+      "starsToday": 659,
+      "starsTotal": 132102,
+      "forks": 14861,
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "rank": 13,
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
+    }
+  ]
+}

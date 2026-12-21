@@ -5,118 +5,117 @@
     <link>https://githubhunter.example</link>
     <description>每天一份 GitHub Trending 中文精选</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 10:01:11 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:44:22 GMT</lastBuildDate>
     <item>
       <title>google/GNM</title>
       <link>https://github.com/google/GNM</link>
       <guid>https://github.com/google/GNM</guid>
-      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 08:44:22 GMT</pubDate>
       <description>待翻译：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</description>
       <category>其他</category>
-    </item>
-    <item>
-      <title>Leonxlnx/cinetic</title>
-      <link>https://github.com/Leonxlnx/cinetic</link>
-      <guid>https://github.com/Leonxlnx/cinetic</guid>
-      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
-      <description>待翻译：Cinematic launch films and motion design from code, directed by your coding agent.</description>
-      <category>AI代理</category>
-    </item>
-    <item>
-      <title>sickn33/agentic-awesome-skills</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills</link>
-      <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
-      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
-      <description>待翻译：3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
-      <category>AI代理, skills, 开发者工具, 编辑器插件</category>
     </item>
     <item>
       <title>HiveForensics-AI/knolo-core</title>
       <link>https://github.com/HiveForensics-AI/knolo-core</link>
       <guid>https://github.com/HiveForensics-AI/knolo-core</guid>
-      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 08:44:22 GMT</pubDate>
       <description>待翻译：The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</description>
       <category>开发框架, AI代理, 向量数据库</category>
     </item>
     <item>
-      <title>mattpocock/skills</title>
-      <link>https://github.com/mattpocock/skills</link>
-      <guid>https://github.com/mattpocock/skills</guid>
-      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
-      <description>待翻译：Skills for Real Engineers. Straight from my .agents directory.</description>
-      <category>开发框架, AI代理, skills</category>
+      <title>Leonxlnx/cinetic</title>
+      <link>https://github.com/Leonxlnx/cinetic</link>
+      <guid>https://github.com/Leonxlnx/cinetic</guid>
+      <pubDate>Mon, 21 Dec 2026 08:44:22 GMT</pubDate>
+      <description>待翻译：Cinematic launch films and motion design from code, directed by your coding agent.</description>
+      <category>AI代理</category>
     </item>
     <item>
-      <title>commaai/openpilot</title>
-      <link>https://github.com/commaai/openpilot</link>
-      <guid>https://github.com/commaai/openpilot</guid>
-      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
-      <description>待翻译：openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</description>
-      <category>自动化</category>
+      <title>ag-ui-protocol/ag-ui</title>
+      <link>https://github.com/ag-ui-protocol/ag-ui</link>
+      <guid>https://github.com/ag-ui-protocol/ag-ui</guid>
+      <pubDate>Mon, 21 Dec 2026 08:44:22 GMT</pubDate>
+      <description>待翻译：AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.</description>
+      <category>AI代理</category>
     </item>
     <item>
-      <title>fastrepl/anarlog</title>
-      <link>https://github.com/fastrepl/anarlog</link>
-      <guid>https://github.com/fastrepl/anarlog</guid>
-      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
-      <description>待翻译：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp;amp; native Rust/GPUI alternative to Granola.</description>
-      <category>数据库, 自动化</category>
-    </item>
-    <item>
-      <title>NVIDIA/physicsnemo</title>
-      <link>https://github.com/NVIDIA/physicsnemo</link>
-      <guid>https://github.com/NVIDIA/physicsnemo</guid>
-      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
-      <description>待翻译：PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models</description>
-      <category>开发框架, 模型/LLM, DevOps</category>
+      <title>1jehuang/jcode</title>
+      <link>https://github.com/1jehuang/jcode</link>
+      <guid>https://github.com/1jehuang/jcode</guid>
+      <pubDate>Mon, 21 Dec 2026 08:44:22 GMT</pubDate>
+      <description>待翻译：High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</description>
+      <category>AI代理, harness, 自动化</category>
     </item>
     <item>
       <title>antirez/ds4</title>
       <link>https://github.com/antirez/ds4</link>
       <guid>https://github.com/antirez/ds4</guid>
-      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 08:44:22 GMT</pubDate>
       <description>待翻译：DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm</description>
       <category>开发框架, 模型/LLM</category>
     </item>
     <item>
-      <title>0x4m4/hexstrike-ai</title>
-      <link>https://github.com/0x4m4/hexstrike-ai</link>
-      <guid>https://github.com/0x4m4/hexstrike-ai</guid>
-      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
-      <description>待翻译：HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.</description>
-      <category>AI代理, 模型/LLM, 安全, 自动化</category>
+      <title>sickn33/agentic-awesome-skills</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills</link>
+      <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
+      <pubDate>Mon, 21 Dec 2026 08:44:22 GMT</pubDate>
+      <description>待翻译：3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
+      <category>AI代理, skills, 开发者工具, 编辑器插件</category>
     </item>
     <item>
-      <title>seemoo-lab/openhaystack</title>
-      <link>https://github.com/seemoo-lab/openhaystack</link>
-      <guid>https://github.com/seemoo-lab/openhaystack</guid>
-      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
-      <description>待翻译：Build your own &apos;AirTags&apos; 🏷 today! Framework for tracking personal Bluetooth devices via Apple&apos;s massive Find My network.</description>
-      <category>开发框架</category>
+      <title>google-research/harness2</title>
+      <link>https://github.com/google-research/harness2</link>
+      <guid>https://github.com/google-research/harness2</guid>
+      <pubDate>Mon, 21 Dec 2026 08:44:22 GMT</pubDate>
+      <description>待翻译：google-research/harness2</description>
+      <category>harness</category>
+    </item>
+    <item>
+      <title>SnailSploit/Claude-Red</title>
+      <link>https://github.com/SnailSploit/Claude-Red</link>
+      <guid>https://github.com/SnailSploit/Claude-Red</guid>
+      <pubDate>Mon, 21 Dec 2026 08:44:22 GMT</pubDate>
+      <description>待翻译：claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.</description>
+      <category>开发框架, skills, 数据库, 安全</category>
+    </item>
+    <item>
+      <title>fastrepl/anarlog</title>
+      <link>https://github.com/fastrepl/anarlog</link>
+      <guid>https://github.com/fastrepl/anarlog</guid>
+      <pubDate>Mon, 21 Dec 2026 08:44:22 GMT</pubDate>
+      <description>待翻译：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp;amp; native Rust/GPUI alternative to Granola.</description>
+      <category>数据库, 自动化</category>
     </item>
     <item>
       <title>immich-app/immich</title>
       <link>https://github.com/immich-app/immich</link>
       <guid>https://github.com/immich-app/immich</guid>
-      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 08:44:22 GMT</pubDate>
       <description>待翻译：High performance self-hosted photo and video management solution.</description>
       <category>其他</category>
     </item>
     <item>
-      <title>google-gemini/gemini-skills</title>
-      <link>https://github.com/google-gemini/gemini-skills</link>
-      <guid>https://github.com/google-gemini/gemini-skills</guid>
-      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
-      <description>待翻译：Skills for the Gemini API, SDK and model/agent interactions</description>
-      <category>开发框架, AI代理, skills</category>
+      <title>openhackai/OpenHack</title>
+      <link>https://github.com/openhackai/OpenHack</link>
+      <guid>https://github.com/openhackai/OpenHack</guid>
+      <pubDate>Mon, 21 Dec 2026 08:44:22 GMT</pubDate>
+      <description>待翻译：The #1 Open Source Pentest Harness</description>
+      <category>harness</category>
     </item>
     <item>
-      <title>HKUDS/Vibe-Trading</title>
-      <link>https://github.com/HKUDS/Vibe-Trading</link>
-      <guid>https://github.com/HKUDS/Vibe-Trading</guid>
-      <pubDate>Sun, 20 Dec 2026 07:55:17 GMT</pubDate>
-      <description>待翻译：&quot;Vibe-Trading: Your Personal Trading Agent&quot;</description>
-      <category>AI代理</category>
+      <title>debpalash/VoiceStudio</title>
+      <link>https://github.com/debpalash/VoiceStudio</link>
+      <guid>https://github.com/debpalash/VoiceStudio</guid>
+      <pubDate>Mon, 21 Dec 2026 08:44:22 GMT</pubDate>
+      <description>待翻译：VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp;amp; audiobook creation in 646 languages.</description>
+      <category>其他</category>
+    </item>
+    <item>
+      <title>GitHub 热门日报 · 13 个项目</title>
+      <link>https://githubhunter.example/data/issues/2026-12-21.json</link>
+      <guid>https://githubhunter.example/data/issues/2026-12-21.json</guid>
+      <pubDate>Mon, 21 Dec 2026 08:44:22 GMT</pubDate>
+      <description>GitHub 热门日报 · 13 个项目</description>
     </item>
     <item>
       <title>GitHub 热门日报 · 14 个项目</title>

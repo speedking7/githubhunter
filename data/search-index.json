@@ -28379,5 +28379,147 @@
     ],
     "date": "2026-12-20",
     "url": "https://github.com/HKUDS/Vibe-Trading"
+  },
+  {
+    "repo": "google/GNM",
+    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "descriptionZh": "待翻译：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-21",
+    "url": "https://github.com/google/GNM"
+  },
+  {
+    "repo": "HiveForensics-AI/knolo-core",
+    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+    "descriptionZh": "待翻译：The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "向量数据库"
+    ],
+    "date": "2026-12-21",
+    "url": "https://github.com/HiveForensics-AI/knolo-core"
+  },
+  {
+    "repo": "Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "descriptionZh": "待翻译：Cinematic launch films and motion design from code, directed by your coding agent.",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-21",
+    "url": "https://github.com/Leonxlnx/cinetic"
+  },
+  {
+    "repo": "ag-ui-protocol/ag-ui",
+    "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+    "descriptionZh": "待翻译：AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-21",
+    "url": "https://github.com/ag-ui-protocol/ag-ui"
+  },
+  {
+    "repo": "1jehuang/jcode",
+    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "descriptionZh": "待翻译：High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "tags": [
+      "AI代理",
+      "harness",
+      "自动化"
+    ],
+    "date": "2026-12-21",
+    "url": "https://github.com/1jehuang/jcode"
+  },
+  {
+    "repo": "antirez/ds4",
+    "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+    "descriptionZh": "待翻译：DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+    "tags": [
+      "开发框架",
+      "模型/LLM"
+    ],
+    "date": "2026-12-21",
+    "url": "https://github.com/antirez/ds4"
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "description": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "descriptionZh": "待翻译：3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "tags": [
+      "AI代理",
+      "skills",
+      "开发者工具",
+      "编辑器插件"
+    ],
+    "date": "2026-12-21",
+    "url": "https://github.com/sickn33/agentic-awesome-skills"
+  },
+  {
+    "repo": "google-research/harness2",
+    "description": "",
+    "descriptionZh": "待翻译：google-research/harness2",
+    "tags": [
+      "harness"
+    ],
+    "date": "2026-12-21",
+    "url": "https://github.com/google-research/harness2"
+  },
+  {
+    "repo": "SnailSploit/Claude-Red",
+    "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+    "descriptionZh": "待翻译：claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+    "tags": [
+      "开发框架",
+      "skills",
+      "数据库",
+      "安全"
+    ],
+    "date": "2026-12-21",
+    "url": "https://github.com/SnailSploit/Claude-Red"
+  },
+  {
+    "repo": "fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+    "descriptionZh": "待翻译：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+    "tags": [
+      "数据库",
+      "自动化"
+    ],
+    "date": "2026-12-21",
+    "url": "https://github.com/fastrepl/anarlog"
+  },
+  {
+    "repo": "immich-app/immich",
+    "description": "High performance self-hosted photo and video management solution.",
+    "descriptionZh": "待翻译：High performance self-hosted photo and video management solution.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-21",
+    "url": "https://github.com/immich-app/immich"
+  },
+  {
+    "repo": "openhackai/OpenHack",
+    "description": "The #1 Open Source Pentest Harness",
+    "descriptionZh": "待翻译：The #1 Open Source Pentest Harness",
+    "tags": [
+      "harness"
+    ],
+    "date": "2026-12-21",
+    "url": "https://github.com/openhackai/OpenHack"
+  },
+  {
+    "repo": "debpalash/VoiceStudio",
+    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.",
+    "descriptionZh": "待翻译：VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-21",
+    "url": "https://github.com/debpalash/VoiceStudio"
   }
 ]

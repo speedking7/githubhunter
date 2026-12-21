@@ -1,15 +1,15 @@
 {
   "meta": {
-    "date": "2026-12-20",
-    "githubDate": "2026-12-20",
-    "lastUpdated": "2026-12-20T07:55:17.503Z",
+    "date": "2026-12-21",
+    "githubDate": "2026-12-21",
+    "lastUpdated": "2026-12-21T08:44:22.060Z",
     "status": "live",
     "source": "github-trending-html",
     "timezone": "UTC",
     "issues": [
       {
-        "day": "20",
-        "title": "GitHub 热门日报 · 14 个项目"
+        "day": "21",
+        "title": "GitHub 热门日报 · 13 个项目"
       }
     ]
   },
@@ -23,53 +23,14 @@
         "其他"
       ],
       "language": "Python",
-      "starsToday": 351,
-      "starsTotal": 3308,
-      "forks": 310,
+      "starsToday": 1240,
+      "starsTotal": 4966,
+      "forks": 428,
       "url": "https://github.com/google/GNM",
       "rank": 1,
-      "date": "2026-12-20",
-      "githubDate": "2026-12-20",
-      "lastUpdated": "2026-12-20T07:55:17.503Z"
-    },
-    {
-      "repo": "Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "descriptionZh": "待翻译：Cinematic launch films and motion design from code, directed by your coding agent.",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理"
-      ],
-      "language": "TypeScript",
-      "starsToday": 1319,
-      "starsTotal": 5703,
-      "forks": 370,
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "rank": 2,
-      "date": "2026-12-20",
-      "githubDate": "2026-12-20",
-      "lastUpdated": "2026-12-20T07:55:17.503Z"
-    },
-    {
-      "repo": "sickn33/agentic-awesome-skills",
-      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "descriptionZh": "待翻译：3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理",
-        "skills",
-        "开发者工具",
-        "编辑器插件"
-      ],
-      "language": "Python",
-      "starsToday": 91,
-      "starsTotal": 52322,
-      "forks": 7606,
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "rank": 3,
-      "date": "2026-12-20",
-      "githubDate": "2026-12-20",
-      "lastUpdated": "2026-12-20T07:55:17.503Z"
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
     },
     {
       "repo": "HiveForensics-AI/knolo-core",
@@ -82,91 +43,70 @@
         "向量数据库"
       ],
       "language": "JavaScript",
-      "starsToday": 21,
-      "starsTotal": 552,
-      "forks": 284,
+      "starsToday": 327,
+      "starsTotal": 1018,
+      "forks": 341,
       "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "rank": 2,
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "descriptionZh": "待翻译：Cinematic launch films and motion design from code, directed by your coding agent.",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理"
+      ],
+      "language": "TypeScript",
+      "starsToday": 1369,
+      "starsTotal": 7611,
+      "forks": 495,
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "rank": 3,
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
+    },
+    {
+      "repo": "ag-ui-protocol/ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "descriptionZh": "待翻译：AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理"
+      ],
+      "language": "TypeScript",
+      "starsToday": 57,
+      "starsTotal": 23565,
+      "forks": 2074,
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
       "rank": 4,
-      "date": "2026-12-20",
-      "githubDate": "2026-12-20",
-      "lastUpdated": "2026-12-20T07:55:17.503Z"
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
     },
     {
-      "repo": "mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "descriptionZh": "待翻译：Skills for Real Engineers. Straight from my .agents directory.",
+      "repo": "1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "descriptionZh": "待翻译：High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "readmeSummary": "",
       "tags": [
-        "开发框架",
         "AI代理",
-        "skills"
-      ],
-      "language": "Shell",
-      "starsToday": 1170,
-      "starsTotal": 353286,
-      "forks": 29942,
-      "url": "https://github.com/mattpocock/skills",
-      "rank": 5,
-      "date": "2026-12-20",
-      "githubDate": "2026-12-20",
-      "lastUpdated": "2026-12-20T07:55:17.503Z"
-    },
-    {
-      "repo": "commaai/openpilot",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "descriptionZh": "待翻译：openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "readmeSummary": "",
-      "tags": [
-        "自动化"
-      ],
-      "language": "Python",
-      "starsToday": 382,
-      "starsTotal": 66284,
-      "forks": 11643,
-      "url": "https://github.com/commaai/openpilot",
-      "rank": 6,
-      "date": "2026-12-20",
-      "githubDate": "2026-12-20",
-      "lastUpdated": "2026-12-20T07:55:17.503Z"
-    },
-    {
-      "repo": "fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
-      "descriptionZh": "待翻译：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
-      "readmeSummary": "",
-      "tags": [
-        "数据库",
+        "harness",
         "自动化"
       ],
       "language": "Rust",
-      "starsToday": 595,
-      "starsTotal": 11241,
-      "forks": 912,
-      "url": "https://github.com/fastrepl/anarlog",
-      "rank": 7,
-      "date": "2026-12-20",
-      "githubDate": "2026-12-20",
-      "lastUpdated": "2026-12-20T07:55:17.503Z"
-    },
-    {
-      "repo": "NVIDIA/physicsnemo",
-      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-      "descriptionZh": "待翻译：PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-      "readmeSummary": "",
-      "tags": [
-        "开发框架",
-        "模型/LLM",
-        "DevOps"
-      ],
-      "language": "Python",
-      "starsToday": 304,
-      "starsTotal": 4209,
-      "forks": 912,
-      "url": "https://github.com/NVIDIA/physicsnemo",
-      "rank": 8,
-      "date": "2026-12-20",
-      "githubDate": "2026-12-20",
-      "lastUpdated": "2026-12-20T07:55:17.503Z"
+      "starsToday": 180,
+      "starsTotal": 23232,
+      "forks": 2738,
+      "url": "https://github.com/1jehuang/jcode",
+      "rank": 5,
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
     },
     {
       "repo": "antirez/ds4",
@@ -178,53 +118,93 @@
         "模型/LLM"
       ],
       "language": "C",
-      "starsToday": 77,
-      "starsTotal": 24920,
-      "forks": 2450,
+      "starsToday": 202,
+      "starsTotal": 25151,
+      "forks": 2459,
       "url": "https://github.com/antirez/ds4",
-      "rank": 9,
-      "date": "2026-12-20",
-      "githubDate": "2026-12-20",
-      "lastUpdated": "2026-12-20T07:55:17.503Z"
+      "rank": 6,
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
     },
     {
-      "repo": "0x4m4/hexstrike-ai",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "descriptionZh": "待翻译：HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "repo": "sickn33/agentic-awesome-skills",
+      "description": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "descriptionZh": "待翻译：3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "readmeSummary": "",
       "tags": [
         "AI代理",
-        "模型/LLM",
-        "安全",
-        "自动化"
+        "skills",
+        "开发者工具",
+        "编辑器插件"
       ],
       "language": "Python",
-      "starsToday": 299,
-      "starsTotal": 15904,
-      "forks": 3282,
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "rank": 10,
-      "date": "2026-12-20",
-      "githubDate": "2026-12-20",
-      "lastUpdated": "2026-12-20T07:55:17.503Z"
+      "starsToday": 613,
+      "starsTotal": 53066,
+      "forks": 7661,
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "rank": 7,
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
     },
     {
-      "repo": "seemoo-lab/openhaystack",
-      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
-      "descriptionZh": "待翻译：Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "repo": "google-research/harness2",
+      "description": "",
+      "descriptionZh": "待翻译：google-research/harness2",
       "readmeSummary": "",
       "tags": [
-        "开发框架"
+        "harness"
       ],
-      "language": "Swift",
-      "starsToday": 128,
-      "starsTotal": 15076,
-      "forks": 759,
-      "url": "https://github.com/seemoo-lab/openhaystack",
-      "rank": 11,
-      "date": "2026-12-20",
-      "githubDate": "2026-12-20",
-      "lastUpdated": "2026-12-20T07:55:17.503Z"
+      "language": "Python",
+      "starsToday": 352,
+      "starsTotal": 31332,
+      "forks": 3109,
+      "url": "https://github.com/google-research/harness2",
+      "rank": 8,
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
+    },
+    {
+      "repo": "SnailSploit/Claude-Red",
+      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "descriptionZh": "待翻译：claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "skills",
+        "数据库",
+        "安全"
+      ],
+      "language": "Python",
+      "starsToday": 188,
+      "starsTotal": 13166,
+      "forks": 1857,
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "rank": 9,
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
+    },
+    {
+      "repo": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "descriptionZh": "待翻译：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "readmeSummary": "",
+      "tags": [
+        "数据库",
+        "自动化"
+      ],
+      "language": "Rust",
+      "starsToday": 533,
+      "starsTotal": 12045,
+      "forks": 946,
+      "url": "https://github.com/fastrepl/anarlog",
+      "rank": 10,
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
     },
     {
       "repo": "immich-app/immich",
@@ -235,52 +215,50 @@
         "其他"
       ],
       "language": "TypeScript",
-      "starsToday": 165,
-      "starsTotal": 122502,
-      "forks": 7963,
+      "starsToday": 682,
+      "starsTotal": 123255,
+      "forks": 8001,
       "url": "https://github.com/immich-app/immich",
+      "rank": 11,
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
+    },
+    {
+      "repo": "openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "descriptionZh": "待翻译：The #1 Open Source Pentest Harness",
+      "readmeSummary": "",
+      "tags": [
+        "harness"
+      ],
+      "language": "TypeScript",
+      "starsToday": 511,
+      "starsTotal": 3359,
+      "forks": 581,
+      "url": "https://github.com/openhackai/OpenHack",
       "rank": 12,
-      "date": "2026-12-20",
-      "githubDate": "2026-12-20",
-      "lastUpdated": "2026-12-20T07:55:17.503Z"
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
     },
     {
-      "repo": "google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "descriptionZh": "待翻译：Skills for the Gemini API, SDK and model/agent interactions",
+      "repo": "debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.",
+      "descriptionZh": "待翻译：VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.",
       "readmeSummary": "",
       "tags": [
-        "开发框架",
-        "AI代理",
-        "skills"
+        "其他"
       ],
       "language": "Python",
-      "starsToday": 464,
-      "starsTotal": 7249,
-      "forks": 726,
-      "url": "https://github.com/google-gemini/gemini-skills",
+      "starsToday": 659,
+      "starsTotal": 132102,
+      "forks": 14861,
+      "url": "https://github.com/debpalash/VoiceStudio",
       "rank": 13,
-      "date": "2026-12-20",
-      "githubDate": "2026-12-20",
-      "lastUpdated": "2026-12-20T07:55:17.503Z"
-    },
-    {
-      "repo": "HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "descriptionZh": "待翻译：\"Vibe-Trading: Your Personal Trading Agent\"",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理"
-      ],
-      "language": "Python",
-      "starsToday": 78,
-      "starsTotal": 40876,
-      "forks": 6591,
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "rank": 14,
-      "date": "2026-12-20",
-      "githubDate": "2026-12-20",
-      "lastUpdated": "2026-12-20T07:55:17.503Z"
+      "date": "2026-12-21",
+      "githubDate": "2026-12-21",
+      "lastUpdated": "2026-12-21T08:44:22.060Z"
     }
   ]
 }
