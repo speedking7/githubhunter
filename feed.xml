@@ -5,60 +5,52 @@
     <link>https://githubhunter.example</link>
     <description>每天一份 GitHub Trending 中文精选</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:21:24 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:40:21 GMT</lastBuildDate>
     <item>
-      <title>sickn33/agentic-awesome-skills</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills</link>
-      <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
-      <pubDate>Tue, 22 Dec 2026 08:43:45 GMT</pubDate>
-      <description>待翻译：3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
-      <category>AI代理, skills, 开发者工具, 编辑器插件</category>
-    </item>
-    <item>
-      <title>Leonxlnx/cinetic</title>
-      <link>https://github.com/Leonxlnx/cinetic</link>
-      <guid>https://github.com/Leonxlnx/cinetic</guid>
-      <pubDate>Tue, 22 Dec 2026 08:43:45 GMT</pubDate>
-      <description>待翻译：Cinematic launch films and motion design from code, directed by your coding agent.</description>
-      <category>AI代理</category>
+      <title>NVIDIA/NOCA</title>
+      <link>https://github.com/NVIDIA/NOCA</link>
+      <guid>https://github.com/NVIDIA/NOCA</guid>
+      <pubDate>Wed, 23 Dec 2026 08:40:19 GMT</pubDate>
+      <description>待翻译：NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</description>
+      <category>AI代理, 开发者工具, 自动化</category>
     </item>
     <item>
       <title>google/GNM</title>
       <link>https://github.com/google/GNM</link>
       <guid>https://github.com/google/GNM</guid>
-      <pubDate>Tue, 22 Dec 2026 08:43:45 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 08:40:19 GMT</pubDate>
       <description>待翻译：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</description>
       <category>其他</category>
     </item>
     <item>
-      <title>openhackai/OpenHack</title>
-      <link>https://github.com/openhackai/OpenHack</link>
-      <guid>https://github.com/openhackai/OpenHack</guid>
-      <pubDate>Tue, 22 Dec 2026 08:43:45 GMT</pubDate>
-      <description>待翻译：The #1 Open Source Pentest Harness</description>
-      <category>harness</category>
+      <title>deepseek-ai/3FS</title>
+      <link>https://github.com/deepseek-ai/3FS</link>
+      <guid>https://github.com/deepseek-ai/3FS</guid>
+      <pubDate>Wed, 23 Dec 2026 08:40:19 GMT</pubDate>
+      <description>待翻译：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</description>
+      <category>模型/LLM</category>
     </item>
     <item>
-      <title>debpalash/VoiceStudio</title>
-      <link>https://github.com/debpalash/VoiceStudio</link>
-      <guid>https://github.com/debpalash/VoiceStudio</guid>
-      <pubDate>Tue, 22 Dec 2026 08:43:45 GMT</pubDate>
-      <description>待翻译：VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp;amp; audiobook creation in 646 languages.</description>
-      <category>其他</category>
+      <title>google/skills</title>
+      <link>https://github.com/google/skills</link>
+      <guid>https://github.com/google/skills</guid>
+      <pubDate>Wed, 23 Dec 2026 08:40:19 GMT</pubDate>
+      <description>待翻译：Agent Skills for Google products and technologies</description>
+      <category>AI代理, skills</category>
     </item>
     <item>
-      <title>fastrepl/anarlog</title>
-      <link>https://github.com/fastrepl/anarlog</link>
-      <guid>https://github.com/fastrepl/anarlog</guid>
-      <pubDate>Tue, 22 Dec 2026 08:43:45 GMT</pubDate>
-      <description>待翻译：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp;amp; native Rust/GPUI alternative to Granola.</description>
-      <category>数据库, 自动化</category>
+      <title>sickn33/agentic-awesome-skills</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills</link>
+      <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
+      <pubDate>Wed, 23 Dec 2026 08:40:19 GMT</pubDate>
+      <description>待翻译：3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
+      <category>AI代理, skills, 开发者工具, 编辑器插件</category>
     </item>
     <item>
       <title>HKUDS/Vibe-Trading</title>
       <link>https://github.com/HKUDS/Vibe-Trading</link>
       <guid>https://github.com/HKUDS/Vibe-Trading</guid>
-      <pubDate>Tue, 22 Dec 2026 08:43:45 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 08:40:19 GMT</pubDate>
       <description>待翻译：&quot;Vibe-Trading: Your Personal Trading Agent&quot;</description>
       <category>AI代理</category>
     </item>
@@ -66,81 +58,120 @@
       <title>NVIDIA/garak</title>
       <link>https://github.com/NVIDIA/garak</link>
       <guid>https://github.com/NVIDIA/garak</guid>
-      <pubDate>Tue, 22 Dec 2026 08:43:45 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 08:40:19 GMT</pubDate>
       <description>待翻译：the LLM vulnerability scanner</description>
       <category>模型/LLM, 安全</category>
     </item>
     <item>
-      <title>scenario-labs/skills</title>
-      <link>https://github.com/scenario-labs/skills</link>
-      <guid>https://github.com/scenario-labs/skills</guid>
-      <pubDate>Tue, 22 Dec 2026 08:43:45 GMT</pubDate>
-      <description>待翻译：Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.</description>
-      <category>AI代理, skills</category>
+      <title>google-research/harness2</title>
+      <link>https://github.com/google-research/harness2</link>
+      <guid>https://github.com/google-research/harness2</guid>
+      <pubDate>Wed, 23 Dec 2026 08:40:19 GMT</pubDate>
+      <description>待翻译：google-research/harness2</description>
+      <category>harness</category>
     </item>
     <item>
-      <title>affaan-m/ECC</title>
-      <link>https://github.com/affaan-m/ECC</link>
-      <guid>https://github.com/affaan-m/ECC</guid>
-      <pubDate>Tue, 22 Dec 2026 08:43:45 GMT</pubDate>
-      <description>待翻译：The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.</description>
-      <category>AI代理, 记忆管理, skills, harness, 安全</category>
+      <title>alibaba/open-code-review</title>
+      <link>https://github.com/alibaba/open-code-review</link>
+      <guid>https://github.com/alibaba/open-code-review</guid>
+      <pubDate>Wed, 23 Dec 2026 08:40:19 GMT</pubDate>
+      <description>待翻译：Secure, fast, efficient, battle-tested at Alibaba&apos;s scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp;amp; Anthropic compatible.</description>
+      <category>AI代理, 模型/LLM, 数据库, 自动化</category>
     </item>
     <item>
-      <title>1jehuang/jcode</title>
-      <link>https://github.com/1jehuang/jcode</link>
-      <guid>https://github.com/1jehuang/jcode</guid>
-      <pubDate>Tue, 22 Dec 2026 08:43:45 GMT</pubDate>
-      <description>待翻译：High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</description>
-      <category>AI代理, harness, 自动化</category>
-    </item>
-    <item>
-      <title>HuskerMinion/techo5</title>
-      <link>https://github.com/HuskerMinion/techo5</link>
-      <guid>https://github.com/HuskerMinion/techo5</guid>
-      <pubDate>Tue, 22 Dec 2026 08:43:45 GMT</pubDate>
-      <description>待翻译：Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.</description>
-      <category>AI代理</category>
-    </item>
-    <item>
-      <title>HiveForensics-AI/knolo-core</title>
-      <link>https://github.com/HiveForensics-AI/knolo-core</link>
-      <guid>https://github.com/HiveForensics-AI/knolo-core</guid>
-      <pubDate>Tue, 22 Dec 2026 08:43:45 GMT</pubDate>
-      <description>待翻译：The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</description>
-      <category>开发框架, AI代理, 向量数据库</category>
-    </item>
-    <item>
-      <title>anomalyco/rune</title>
-      <link>https://github.com/anomalyco/rune</link>
-      <guid>https://github.com/anomalyco/rune</guid>
-      <pubDate>Tue, 22 Dec 2026 08:43:45 GMT</pubDate>
-      <description>待翻译：Rune: Native UI framework</description>
-      <category>开发框架</category>
-    </item>
-    <item>
-      <title>deepseek-ai/3FS</title>
-      <link>https://github.com/deepseek-ai/3FS</link>
-      <guid>https://github.com/deepseek-ai/3FS</guid>
-      <pubDate>Tue, 22 Dec 2026 08:43:45 GMT</pubDate>
-      <description>待翻译：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</description>
-      <category>模型/LLM</category>
-    </item>
-    <item>
-      <title>ZhuLinsen/daily_stock_analysis</title>
-      <link>https://github.com/ZhuLinsen/daily_stock_analysis</link>
-      <guid>https://github.com/ZhuLinsen/daily_stock_analysis</guid>
-      <pubDate>Tue, 22 Dec 2026 08:43:45 GMT</pubDate>
-      <description>待翻译：LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.</description>
-      <category>模型/LLM, 可视化</category>
+      <title>openhackai/OpenHack</title>
+      <link>https://github.com/openhackai/OpenHack</link>
+      <guid>https://github.com/openhackai/OpenHack</guid>
+      <pubDate>Wed, 23 Dec 2026 08:40:19 GMT</pubDate>
+      <description>待翻译：The #1 Open Source Pentest Harness</description>
+      <category>harness</category>
     </item>
     <item>
       <title>MengTo/Skills</title>
       <link>https://github.com/MengTo/Skills</link>
       <guid>https://github.com/MengTo/Skills</guid>
-      <pubDate>Tue, 22 Dec 2026 08:43:45 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 08:40:19 GMT</pubDate>
       <description>待翻译：Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.</description>
       <category>AI代理, skills, 学习资源</category>
+    </item>
+    <item>
+      <title>1jehuang/jcode</title>
+      <link>https://github.com/1jehuang/jcode</link>
+      <guid>https://github.com/1jehuang/jcode</guid>
+      <pubDate>Wed, 23 Dec 2026 08:40:19 GMT</pubDate>
+      <description>待翻译：High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</description>
+      <category>AI代理, harness, 自动化</category>
+    </item>
+    <item>
+      <title>twbs/bootstrap</title>
+      <link>https://github.com/twbs/bootstrap</link>
+      <guid>https://github.com/twbs/bootstrap</guid>
+      <pubDate>Wed, 23 Dec 2026 08:40:19 GMT</pubDate>
+      <description>待翻译：The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.</description>
+      <category>开发框架</category>
+    </item>
+    <item>
+      <title>nextlevelbuilder/ui-ux-pro-max-skill</title>
+      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
+      <guid>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
+      <pubDate>Wed, 23 Dec 2026 08:40:19 GMT</pubDate>
+      <description>待翻译：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
+      <category>skills</category>
+    </item>
+    <item>
+      <title>fastrepl/anarlog</title>
+      <link>https://github.com/fastrepl/anarlog</link>
+      <guid>https://github.com/fastrepl/anarlog</guid>
+      <pubDate>Wed, 23 Dec 2026 08:40:19 GMT</pubDate>
+      <description>待翻译：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp;amp; native Rust/GPUI alternative to Granola.</description>
+      <category>数据库, 自动化</category>
+    </item>
+    <item>
+      <title>earendil-works/pi</title>
+      <link>https://github.com/earendil-works/pi</link>
+      <guid>https://github.com/earendil-works/pi</guid>
+      <pubDate>Wed, 23 Dec 2026 08:40:19 GMT</pubDate>
+      <description>待翻译：AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</description>
+      <category>AI代理, 模型/LLM, 开发者工具</category>
+    </item>
+    <item>
+      <title>Jakubantalik/transitions.dev</title>
+      <link>https://github.com/Jakubantalik/transitions.dev</link>
+      <guid>https://github.com/Jakubantalik/transitions.dev</guid>
+      <pubDate>Wed, 23 Dec 2026 08:40:19 GMT</pubDate>
+      <description>待翻译：UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.</description>
+      <category>开发框架, AI代理, skills, 自动化</category>
+    </item>
+    <item>
+      <title>vitejs/vite</title>
+      <link>https://github.com/vitejs/vite</link>
+      <guid>https://github.com/vitejs/vite</guid>
+      <pubDate>Wed, 23 Dec 2026 08:40:19 GMT</pubDate>
+      <description>待翻译：Next generation frontend tooling. It&apos;s fast!</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Leonxlnx/cinetic</title>
+      <link>https://github.com/Leonxlnx/cinetic</link>
+      <guid>https://github.com/Leonxlnx/cinetic</guid>
+      <pubDate>Wed, 23 Dec 2026 08:40:19 GMT</pubDate>
+      <description>待翻译：Cinematic launch films and motion design from code, directed by your coding agent.</description>
+      <category>AI代理</category>
+    </item>
+    <item>
+      <title>hacksider/Deep-Live-Cam</title>
+      <link>https://github.com/hacksider/Deep-Live-Cam</link>
+      <guid>https://github.com/hacksider/Deep-Live-Cam</guid>
+      <pubDate>Wed, 23 Dec 2026 08:40:19 GMT</pubDate>
+      <description>待翻译：real time face swap and one-click video deepfake with only a single image</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>GitHub 热门日报 · 20 个项目</title>
+      <link>https://githubhunter.example/data/issues/2026-12-23.json</link>
+      <guid>https://githubhunter.example/data/issues/2026-12-23.json</guid>
+      <pubDate>Wed, 23 Dec 2026 08:40:19 GMT</pubDate>
+      <description>GitHub 热门日报 · 20 个项目</description>
     </item>
     <item>
       <title>GitHub 热门日报 · 17 个项目</title>

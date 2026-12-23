@@ -1,57 +1,38 @@
 {
   "meta": {
-    "date": "2026-12-22",
-    "githubDate": "2026-12-22",
-    "lastUpdated": "2026-12-22T08:43:45.593Z",
+    "date": "2026-12-23",
+    "githubDate": "2026-12-23",
+    "lastUpdated": "2026-12-23T08:40:19.701Z",
     "status": "live",
     "source": "github-trending-html",
     "timezone": "UTC",
     "issues": [
       {
-        "day": "22",
-        "title": "GitHub 热门日报 · 17 个项目"
+        "day": "23",
+        "title": "GitHub 热门日报 · 20 个项目"
       }
     ]
   },
   "products": [
     {
-      "repo": "sickn33/agentic-awesome-skills",
-      "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "descriptionZh": "待翻译：3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "repo": "NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "descriptionZh": "待翻译：NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "readmeSummary": "",
       "tags": [
         "AI代理",
-        "skills",
         "开发者工具",
-        "编辑器插件"
+        "自动化"
       ],
       "language": "Python",
-      "starsToday": 753,
-      "starsTotal": 53829,
-      "forks": 7737,
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "starsToday": 2518,
+      "starsTotal": 9736,
+      "forks": 825,
+      "url": "https://github.com/NVIDIA/NOCA",
       "rank": 1,
-      "date": "2026-12-22",
-      "githubDate": "2026-12-22",
-      "lastUpdated": "2026-12-22T08:43:45.593Z"
-    },
-    {
-      "repo": "Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "descriptionZh": "待翻译：Cinematic launch films and motion design from code, directed by your coding agent.",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理"
-      ],
-      "language": "TypeScript",
-      "starsToday": 1926,
-      "starsTotal": 9589,
-      "forks": 600,
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "rank": 2,
-      "date": "2026-12-22",
-      "githubDate": "2026-12-22",
-      "lastUpdated": "2026-12-22T08:43:45.593Z"
+      "date": "2026-12-23",
+      "githubDate": "2026-12-23",
+      "lastUpdated": "2026-12-23T08:40:19.701Z"
     },
     {
       "repo": "google/GNM",
@@ -62,69 +43,72 @@
         "其他"
       ],
       "language": "Python",
-      "starsToday": 1839,
-      "starsTotal": 7427,
-      "forks": 649,
+      "starsToday": 2312,
+      "starsTotal": 8572,
+      "forks": 776,
       "url": "https://github.com/google/GNM",
-      "rank": 3,
-      "date": "2026-12-22",
-      "githubDate": "2026-12-22",
-      "lastUpdated": "2026-12-22T08:43:45.593Z"
+      "rank": 2,
+      "date": "2026-12-23",
+      "githubDate": "2026-12-23",
+      "lastUpdated": "2026-12-23T08:40:19.701Z"
     },
     {
-      "repo": "openhackai/OpenHack",
-      "description": "The #1 Open Source Pentest Harness",
-      "descriptionZh": "待翻译：The #1 Open Source Pentest Harness",
+      "repo": "deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "descriptionZh": "待翻译：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "readmeSummary": "",
       "tags": [
-        "harness"
+        "模型/LLM"
       ],
-      "language": "TypeScript",
-      "starsToday": 1134,
-      "starsTotal": 4453,
-      "forks": 708,
-      "url": "https://github.com/openhackai/OpenHack",
-      "rank": 4,
-      "date": "2026-12-22",
-      "githubDate": "2026-12-22",
-      "lastUpdated": "2026-12-22T08:43:45.593Z"
+      "language": "C++",
+      "starsToday": 568,
+      "starsTotal": 12331,
+      "forks": 1302,
+      "url": "https://github.com/deepseek-ai/3FS",
+      "rank": 3,
+      "date": "2026-12-23",
+      "githubDate": "2026-12-23",
+      "lastUpdated": "2026-12-23T08:40:19.701Z"
     },
     {
-      "repo": "debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.",
-      "descriptionZh": "待翻译：VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.",
+      "repo": "google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "descriptionZh": "待翻译：Agent Skills for Google products and technologies",
       "readmeSummary": "",
       "tags": [
-        "其他"
+        "AI代理",
+        "skills"
       ],
       "language": "Python",
-      "starsToday": 1640,
-      "starsTotal": 133719,
-      "forks": 15009,
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "rank": 5,
-      "date": "2026-12-22",
-      "githubDate": "2026-12-22",
-      "lastUpdated": "2026-12-22T08:43:45.593Z"
+      "starsToday": 117,
+      "starsTotal": 26903,
+      "forks": 2242,
+      "url": "https://github.com/google/skills",
+      "rank": 4,
+      "date": "2026-12-23",
+      "githubDate": "2026-12-23",
+      "lastUpdated": "2026-12-23T08:40:19.701Z"
     },
     {
-      "repo": "fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
-      "descriptionZh": "待翻译：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "repo": "sickn33/agentic-awesome-skills",
+      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "descriptionZh": "待翻译：3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "readmeSummary": "",
       "tags": [
-        "数据库",
-        "自动化"
+        "AI代理",
+        "skills",
+        "开发者工具",
+        "编辑器插件"
       ],
-      "language": "Rust",
-      "starsToday": 793,
-      "starsTotal": 12833,
-      "forks": 985,
-      "url": "https://github.com/fastrepl/anarlog",
-      "rank": 6,
-      "date": "2026-12-22",
-      "githubDate": "2026-12-22",
-      "lastUpdated": "2026-12-22T08:43:45.593Z"
+      "language": "Python",
+      "starsToday": 828,
+      "starsTotal": 54408,
+      "forks": 7793,
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "rank": 5,
+      "date": "2026-12-23",
+      "githubDate": "2026-12-23",
+      "lastUpdated": "2026-12-23T08:40:19.701Z"
     },
     {
       "repo": "HKUDS/Vibe-Trading",
@@ -135,14 +119,14 @@
         "AI代理"
       ],
       "language": "Python",
-      "starsToday": 311,
-      "starsTotal": 41986,
-      "forks": 6723,
+      "starsToday": 838,
+      "starsTotal": 42726,
+      "forks": 6765,
       "url": "https://github.com/HKUDS/Vibe-Trading",
-      "rank": 7,
-      "date": "2026-12-22",
-      "githubDate": "2026-12-22",
-      "lastUpdated": "2026-12-22T08:43:45.593Z"
+      "rank": 6,
+      "date": "2026-12-23",
+      "githubDate": "2026-12-23",
+      "lastUpdated": "2026-12-23T08:40:19.701Z"
     },
     {
       "repo": "NVIDIA/garak",
@@ -154,168 +138,71 @@
         "安全"
       ],
       "language": "Python",
-      "starsToday": 678,
-      "starsTotal": 12161,
-      "forks": 1849,
+      "starsToday": 1025,
+      "starsTotal": 12679,
+      "forks": 1886,
       "url": "https://github.com/NVIDIA/garak",
-      "rank": 8,
-      "date": "2026-12-22",
-      "githubDate": "2026-12-22",
-      "lastUpdated": "2026-12-22T08:43:45.593Z"
+      "rank": 7,
+      "date": "2026-12-23",
+      "githubDate": "2026-12-23",
+      "lastUpdated": "2026-12-23T08:40:19.701Z"
     },
     {
-      "repo": "scenario-labs/skills",
-      "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
-      "descriptionZh": "待翻译：Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "repo": "google-research/harness2",
+      "description": "",
+      "descriptionZh": "待翻译：google-research/harness2",
       "readmeSummary": "",
       "tags": [
-        "AI代理",
-        "skills"
+        "harness"
       ],
       "language": "Python",
-      "starsToday": 115,
-      "starsTotal": 5894,
-      "forks": 547,
-      "url": "https://github.com/scenario-labs/skills",
-      "rank": 9,
-      "date": "2026-12-22",
-      "githubDate": "2026-12-22",
-      "lastUpdated": "2026-12-22T08:43:45.593Z"
+      "starsToday": 510,
+      "starsTotal": 32709,
+      "forks": 3218,
+      "url": "https://github.com/google-research/harness2",
+      "rank": 8,
+      "date": "2026-12-23",
+      "githubDate": "2026-12-23",
+      "lastUpdated": "2026-12-23T08:40:19.701Z"
     },
     {
-      "repo": "affaan-m/ECC",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "descriptionZh": "待翻译：The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "repo": "alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+      "descriptionZh": "待翻译：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
       "readmeSummary": "",
       "tags": [
         "AI代理",
-        "记忆管理",
-        "skills",
-        "harness",
-        "安全"
-      ],
-      "language": "JavaScript",
-      "starsToday": 616,
-      "starsTotal": 326495,
-      "forks": 47671,
-      "url": "https://github.com/affaan-m/ECC",
-      "rank": 10,
-      "date": "2026-12-22",
-      "githubDate": "2026-12-22",
-      "lastUpdated": "2026-12-22T08:43:45.593Z"
-    },
-    {
-      "repo": "1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "descriptionZh": "待翻译：High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理",
-        "harness",
+        "模型/LLM",
+        "数据库",
         "自动化"
       ],
-      "language": "Rust",
-      "starsToday": 442,
-      "starsTotal": 23567,
-      "forks": 2767,
-      "url": "https://github.com/1jehuang/jcode",
-      "rank": 11,
-      "date": "2026-12-22",
-      "githubDate": "2026-12-22",
-      "lastUpdated": "2026-12-22T08:43:45.593Z"
-    },
-    {
-      "repo": "HuskerMinion/techo5",
-      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
-      "descriptionZh": "待翻译：Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理"
-      ],
       "language": "Go",
-      "starsToday": 159,
-      "starsTotal": 1859,
-      "forks": 230,
-      "url": "https://github.com/HuskerMinion/techo5",
-      "rank": 12,
-      "date": "2026-12-22",
-      "githubDate": "2026-12-22",
-      "lastUpdated": "2026-12-22T08:43:45.593Z"
+      "starsToday": 63,
+      "starsTotal": 60152,
+      "forks": 4659,
+      "url": "https://github.com/alibaba/open-code-review",
+      "rank": 9,
+      "date": "2026-12-23",
+      "githubDate": "2026-12-23",
+      "lastUpdated": "2026-12-23T08:40:19.701Z"
     },
     {
-      "repo": "HiveForensics-AI/knolo-core",
-      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "descriptionZh": "待翻译：The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "repo": "openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "descriptionZh": "待翻译：The #1 Open Source Pentest Harness",
       "readmeSummary": "",
       "tags": [
-        "开发框架",
-        "AI代理",
-        "向量数据库"
+        "harness"
       ],
-      "language": "JavaScript",
-      "starsToday": 471,
-      "starsTotal": 1299,
-      "forks": 370,
-      "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "rank": 13,
-      "date": "2026-12-22",
-      "githubDate": "2026-12-22",
-      "lastUpdated": "2026-12-22T08:43:45.593Z"
-    },
-    {
-      "repo": "anomalyco/rune",
-      "description": "Rune: Native UI framework",
-      "descriptionZh": "待翻译：Rune: Native UI framework",
-      "readmeSummary": "",
-      "tags": [
-        "开发框架"
-      ],
-      "language": "Rust",
-      "starsToday": 221,
-      "starsTotal": 13771,
-      "forks": 615,
-      "url": "https://github.com/anomalyco/rune",
-      "rank": 14,
-      "date": "2026-12-22",
-      "githubDate": "2026-12-22",
-      "lastUpdated": "2026-12-22T08:43:45.593Z"
-    },
-    {
-      "repo": "deepseek-ai/3FS",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "descriptionZh": "待翻译：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "readmeSummary": "",
-      "tags": [
-        "模型/LLM"
-      ],
-      "language": "C++",
-      "starsToday": 396,
-      "starsTotal": 11844,
-      "forks": 1275,
-      "url": "https://github.com/deepseek-ai/3FS",
-      "rank": 15,
-      "date": "2026-12-22",
-      "githubDate": "2026-12-22",
-      "lastUpdated": "2026-12-22T08:43:45.593Z"
-    },
-    {
-      "repo": "ZhuLinsen/daily_stock_analysis",
-      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "descriptionZh": "待翻译：LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "readmeSummary": "",
-      "tags": [
-        "模型/LLM",
-        "可视化"
-      ],
-      "language": "Python",
-      "starsToday": 137,
-      "starsTotal": 78423,
-      "forks": 60310,
-      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "rank": 16,
-      "date": "2026-12-22",
-      "githubDate": "2026-12-22",
-      "lastUpdated": "2026-12-22T08:43:45.593Z"
+      "language": "TypeScript",
+      "starsToday": 1089,
+      "starsTotal": 5287,
+      "forks": 808,
+      "url": "https://github.com/openhackai/OpenHack",
+      "rank": 10,
+      "date": "2026-12-23",
+      "githubDate": "2026-12-23",
+      "lastUpdated": "2026-12-23T08:40:19.701Z"
     },
     {
       "repo": "MengTo/Skills",
@@ -328,14 +215,184 @@
         "学习资源"
       ],
       "language": "HTML",
-      "starsToday": 505,
-      "starsTotal": 12751,
-      "forks": 1371,
+      "starsToday": 920,
+      "starsTotal": 13346,
+      "forks": 1403,
       "url": "https://github.com/MengTo/Skills",
+      "rank": 11,
+      "date": "2026-12-23",
+      "githubDate": "2026-12-23",
+      "lastUpdated": "2026-12-23T08:40:19.701Z"
+    },
+    {
+      "repo": "1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "descriptionZh": "待翻译：High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理",
+        "harness",
+        "自动化"
+      ],
+      "language": "Rust",
+      "starsToday": 338,
+      "starsTotal": 23826,
+      "forks": 2782,
+      "url": "https://github.com/1jehuang/jcode",
+      "rank": 12,
+      "date": "2026-12-23",
+      "githubDate": "2026-12-23",
+      "lastUpdated": "2026-12-23T08:40:19.701Z"
+    },
+    {
+      "repo": "twbs/bootstrap",
+      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "descriptionZh": "待翻译：The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架"
+      ],
+      "language": "JavaScript",
+      "starsToday": 22,
+      "starsTotal": 175500,
+      "forks": 78588,
+      "url": "https://github.com/twbs/bootstrap",
+      "rank": 13,
+      "date": "2026-12-23",
+      "githubDate": "2026-12-23",
+      "lastUpdated": "2026-12-23T08:40:19.701Z"
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "descriptionZh": "待翻译：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "readmeSummary": "",
+      "tags": [
+        "skills"
+      ],
+      "language": "Python",
+      "starsToday": 432,
+      "starsTotal": 167755,
+      "forks": 17544,
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "rank": 14,
+      "date": "2026-12-23",
+      "githubDate": "2026-12-23",
+      "lastUpdated": "2026-12-23T08:40:19.701Z"
+    },
+    {
+      "repo": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "descriptionZh": "待翻译：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "readmeSummary": "",
+      "tags": [
+        "数据库",
+        "自动化"
+      ],
+      "language": "Rust",
+      "starsToday": 802,
+      "starsTotal": 13462,
+      "forks": 1015,
+      "url": "https://github.com/fastrepl/anarlog",
+      "rank": 15,
+      "date": "2026-12-23",
+      "githubDate": "2026-12-23",
+      "lastUpdated": "2026-12-23T08:40:19.701Z"
+    },
+    {
+      "repo": "earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "descriptionZh": "待翻译：AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理",
+        "模型/LLM",
+        "开发者工具"
+      ],
+      "language": "TypeScript",
+      "starsToday": 321,
+      "starsTotal": 128713,
+      "forks": 16736,
+      "url": "https://github.com/earendil-works/pi",
+      "rank": 16,
+      "date": "2026-12-23",
+      "githubDate": "2026-12-23",
+      "lastUpdated": "2026-12-23T08:40:19.701Z"
+    },
+    {
+      "repo": "Jakubantalik/transitions.dev",
+      "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+      "descriptionZh": "待翻译：UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "AI代理",
+        "skills",
+        "自动化"
+      ],
+      "language": "HTML",
+      "starsToday": 127,
+      "starsTotal": 7647,
+      "forks": 360,
+      "url": "https://github.com/Jakubantalik/transitions.dev",
       "rank": 17,
-      "date": "2026-12-22",
-      "githubDate": "2026-12-22",
-      "lastUpdated": "2026-12-22T08:43:45.593Z"
+      "date": "2026-12-23",
+      "githubDate": "2026-12-23",
+      "lastUpdated": "2026-12-23T08:40:19.701Z"
+    },
+    {
+      "repo": "vitejs/vite",
+      "description": "Next generation frontend tooling. It's fast!",
+      "descriptionZh": "待翻译：Next generation frontend tooling. It's fast!",
+      "readmeSummary": "",
+      "tags": [
+        "开发者工具"
+      ],
+      "language": "TypeScript",
+      "starsToday": 42,
+      "starsTotal": 84887,
+      "forks": 9340,
+      "url": "https://github.com/vitejs/vite",
+      "rank": 18,
+      "date": "2026-12-23",
+      "githubDate": "2026-12-23",
+      "lastUpdated": "2026-12-23T08:40:19.701Z"
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "descriptionZh": "待翻译：Cinematic launch films and motion design from code, directed by your coding agent.",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理"
+      ],
+      "language": "TypeScript",
+      "starsToday": 1949,
+      "starsTotal": 10910,
+      "forks": 674,
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "rank": 19,
+      "date": "2026-12-23",
+      "githubDate": "2026-12-23",
+      "lastUpdated": "2026-12-23T08:40:19.701Z"
+    },
+    {
+      "repo": "hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "descriptionZh": "待翻译：real time face swap and one-click video deepfake with only a single image",
+      "readmeSummary": "",
+      "tags": [
+        "开发者工具"
+      ],
+      "language": "Python",
+      "starsToday": 417,
+      "starsTotal": 101020,
+      "forks": 14770,
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "rank": 20,
+      "date": "2026-12-23",
+      "githubDate": "2026-12-23",
+      "lastUpdated": "2026-12-23T08:40:19.701Z"
     }
   ]
 }

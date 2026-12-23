@@ -28708,5 +28708,225 @@
     ],
     "date": "2026-12-22",
     "url": "https://github.com/MengTo/Skills"
+  },
+  {
+    "repo": "NVIDIA/NOCA",
+    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "descriptionZh": "待翻译：NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "tags": [
+      "AI代理",
+      "开发者工具",
+      "自动化"
+    ],
+    "date": "2026-12-23",
+    "url": "https://github.com/NVIDIA/NOCA"
+  },
+  {
+    "repo": "google/GNM",
+    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "descriptionZh": "待翻译：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-23",
+    "url": "https://github.com/google/GNM"
+  },
+  {
+    "repo": "deepseek-ai/3FS",
+    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "descriptionZh": "待翻译：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "tags": [
+      "模型/LLM"
+    ],
+    "date": "2026-12-23",
+    "url": "https://github.com/deepseek-ai/3FS"
+  },
+  {
+    "repo": "google/skills",
+    "description": "Agent Skills for Google products and technologies",
+    "descriptionZh": "待翻译：Agent Skills for Google products and technologies",
+    "tags": [
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-23",
+    "url": "https://github.com/google/skills"
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "descriptionZh": "待翻译：3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "tags": [
+      "AI代理",
+      "skills",
+      "开发者工具",
+      "编辑器插件"
+    ],
+    "date": "2026-12-23",
+    "url": "https://github.com/sickn33/agentic-awesome-skills"
+  },
+  {
+    "repo": "HKUDS/Vibe-Trading",
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "descriptionZh": "待翻译：\"Vibe-Trading: Your Personal Trading Agent\"",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-23",
+    "url": "https://github.com/HKUDS/Vibe-Trading"
+  },
+  {
+    "repo": "NVIDIA/garak",
+    "description": "the LLM vulnerability scanner",
+    "descriptionZh": "待翻译：the LLM vulnerability scanner",
+    "tags": [
+      "模型/LLM",
+      "安全"
+    ],
+    "date": "2026-12-23",
+    "url": "https://github.com/NVIDIA/garak"
+  },
+  {
+    "repo": "google-research/harness2",
+    "description": "",
+    "descriptionZh": "待翻译：google-research/harness2",
+    "tags": [
+      "harness"
+    ],
+    "date": "2026-12-23",
+    "url": "https://github.com/google-research/harness2"
+  },
+  {
+    "repo": "alibaba/open-code-review",
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+    "descriptionZh": "待翻译：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+    "tags": [
+      "AI代理",
+      "模型/LLM",
+      "数据库",
+      "自动化"
+    ],
+    "date": "2026-12-23",
+    "url": "https://github.com/alibaba/open-code-review"
+  },
+  {
+    "repo": "openhackai/OpenHack",
+    "description": "The #1 Open Source Pentest Harness",
+    "descriptionZh": "待翻译：The #1 Open Source Pentest Harness",
+    "tags": [
+      "harness"
+    ],
+    "date": "2026-12-23",
+    "url": "https://github.com/openhackai/OpenHack"
+  },
+  {
+    "repo": "MengTo/Skills",
+    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+    "descriptionZh": "待翻译：Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+    "tags": [
+      "AI代理",
+      "skills",
+      "学习资源"
+    ],
+    "date": "2026-12-23",
+    "url": "https://github.com/MengTo/Skills"
+  },
+  {
+    "repo": "1jehuang/jcode",
+    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "descriptionZh": "待翻译：High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "tags": [
+      "AI代理",
+      "harness",
+      "自动化"
+    ],
+    "date": "2026-12-23",
+    "url": "https://github.com/1jehuang/jcode"
+  },
+  {
+    "repo": "twbs/bootstrap",
+    "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+    "descriptionZh": "待翻译：The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+    "tags": [
+      "开发框架"
+    ],
+    "date": "2026-12-23",
+    "url": "https://github.com/twbs/bootstrap"
+  },
+  {
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "descriptionZh": "待翻译：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "tags": [
+      "skills"
+    ],
+    "date": "2026-12-23",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
+    "repo": "fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+    "descriptionZh": "待翻译：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+    "tags": [
+      "数据库",
+      "自动化"
+    ],
+    "date": "2026-12-23",
+    "url": "https://github.com/fastrepl/anarlog"
+  },
+  {
+    "repo": "earendil-works/pi",
+    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+    "descriptionZh": "待翻译：AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+    "tags": [
+      "AI代理",
+      "模型/LLM",
+      "开发者工具"
+    ],
+    "date": "2026-12-23",
+    "url": "https://github.com/earendil-works/pi"
+  },
+  {
+    "repo": "Jakubantalik/transitions.dev",
+    "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+    "descriptionZh": "待翻译：UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "skills",
+      "自动化"
+    ],
+    "date": "2026-12-23",
+    "url": "https://github.com/Jakubantalik/transitions.dev"
+  },
+  {
+    "repo": "vitejs/vite",
+    "description": "Next generation frontend tooling. It's fast!",
+    "descriptionZh": "待翻译：Next generation frontend tooling. It's fast!",
+    "tags": [
+      "开发者工具"
+    ],
+    "date": "2026-12-23",
+    "url": "https://github.com/vitejs/vite"
+  },
+  {
+    "repo": "Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "descriptionZh": "待翻译：Cinematic launch films and motion design from code, directed by your coding agent.",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-23",
+    "url": "https://github.com/Leonxlnx/cinetic"
+  },
+  {
+    "repo": "hacksider/Deep-Live-Cam",
+    "description": "real time face swap and one-click video deepfake with only a single image",
+    "descriptionZh": "待翻译：real time face swap and one-click video deepfake with only a single image",
+    "tags": [
+      "开发者工具"
+    ],
+    "date": "2026-12-23",
+    "url": "https://github.com/hacksider/Deep-Live-Cam"
   }
 ]
