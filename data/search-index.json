@@ -28928,5 +28928,252 @@
     ],
     "date": "2026-12-23",
     "url": "https://github.com/hacksider/Deep-Live-Cam"
+  },
+  {
+    "repo": "mlflow/mlflow",
+    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "descriptionZh": "待翻译：The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "模型/LLM",
+      "评估"
+    ],
+    "date": "2026-12-24",
+    "url": "https://github.com/mlflow/mlflow"
+  },
+  {
+    "repo": "pydantic/pydantic",
+    "description": "Data validation using Python type hints",
+    "descriptionZh": "待翻译：Data validation using Python type hints",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-24",
+    "url": "https://github.com/pydantic/pydantic"
+  },
+  {
+    "repo": "apache/kafka",
+    "description": "Apache Kafka - A distributed event streaming platform",
+    "descriptionZh": "待翻译：Apache Kafka - A distributed event streaming platform",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-24",
+    "url": "https://github.com/apache/kafka"
+  },
+  {
+    "repo": "solidjs/solid",
+    "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+    "descriptionZh": "待翻译：A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+    "tags": [
+      "开发框架"
+    ],
+    "date": "2026-12-24",
+    "url": "https://github.com/solidjs/solid"
+  },
+  {
+    "repo": "sveltejs/svelte",
+    "description": "web development for the rest of us",
+    "descriptionZh": "待翻译：web development for the rest of us",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-24",
+    "url": "https://github.com/sveltejs/svelte"
+  },
+  {
+    "repo": "golang/go",
+    "description": "The Go programming language",
+    "descriptionZh": "待翻译：The Go programming language",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-24",
+    "url": "https://github.com/golang/go"
+  },
+  {
+    "repo": "dmlc/xgboost",
+    "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+    "descriptionZh": "待翻译：Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+    "tags": [
+      "开发框架"
+    ],
+    "date": "2026-12-24",
+    "url": "https://github.com/dmlc/xgboost"
+  },
+  {
+    "repo": "vllm-project/vllm",
+    "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+    "descriptionZh": "待翻译：A high-throughput and memory-efficient inference and serving engine for LLMs",
+    "tags": [
+      "开发框架",
+      "记忆管理",
+      "模型/LLM"
+    ],
+    "date": "2026-12-24",
+    "url": "https://github.com/vllm-project/vllm"
+  },
+  {
+    "repo": "n8n-io/n8n",
+    "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+    "descriptionZh": "待翻译：Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+    "tags": [
+      "自动化"
+    ],
+    "date": "2026-12-24",
+    "url": "https://github.com/n8n-io/n8n"
+  },
+  {
+    "repo": "electron/electron",
+    "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+    "descriptionZh": "待翻译：Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-24",
+    "url": "https://github.com/electron/electron"
+  },
+  {
+    "repo": "eslint/eslint",
+    "description": "Find and fix problems in your JavaScript code.",
+    "descriptionZh": "待翻译：Find and fix problems in your JavaScript code.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-24",
+    "url": "https://github.com/eslint/eslint"
+  },
+  {
+    "repo": "ruvnet/RuView",
+    "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+    "descriptionZh": "待翻译：π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+    "tags": [
+      "可观测性"
+    ],
+    "date": "2026-12-24",
+    "url": "https://github.com/ruvnet/RuView"
+  },
+  {
+    "repo": "gohugoio/hugo",
+    "description": "The world’s fastest framework for building websites.",
+    "descriptionZh": "待翻译：The world’s fastest framework for building websites.",
+    "tags": [
+      "开发框架"
+    ],
+    "date": "2026-12-24",
+    "url": "https://github.com/gohugoio/hugo"
+  },
+  {
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "descriptionZh": "待翻译：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "tags": [
+      "skills"
+    ],
+    "date": "2026-12-24",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
+    "repo": "mongodb/mongo",
+    "description": "The MongoDB Database",
+    "descriptionZh": "待翻译：The MongoDB Database",
+    "tags": [
+      "数据库"
+    ],
+    "date": "2026-12-24",
+    "url": "https://github.com/mongodb/mongo"
+  },
+  {
+    "repo": "keycloak/keycloak",
+    "description": "Open Source Identity and Access Management For Modern Applications and Services",
+    "descriptionZh": "待翻译：Open Source Identity and Access Management For Modern Applications and Services",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-24",
+    "url": "https://github.com/keycloak/keycloak"
+  },
+  {
+    "repo": "kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "descriptionZh": "待翻译：Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "tags": [
+      "开发框架",
+      "SDK/库",
+      "开发者工具"
+    ],
+    "date": "2026-12-24",
+    "url": "https://github.com/kalil0321/reverse-api-engineer"
+  },
+  {
+    "repo": "NVIDIA/NOCA",
+    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "descriptionZh": "待翻译：NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "tags": [
+      "AI代理",
+      "开发者工具",
+      "自动化"
+    ],
+    "date": "2026-12-24",
+    "url": "https://github.com/NVIDIA/NOCA"
+  },
+  {
+    "repo": "earendil-works/pi",
+    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+    "descriptionZh": "待翻译：AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+    "tags": [
+      "AI代理",
+      "模型/LLM",
+      "开发者工具"
+    ],
+    "date": "2026-12-24",
+    "url": "https://github.com/earendil-works/pi"
+  },
+  {
+    "repo": "appwrite/appwrite",
+    "description": "The open-source cloud for agents &amp; devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+    "descriptionZh": "待翻译：The open-source cloud for agents &amp; devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+    "tags": [
+      "AI代理",
+      "RAG",
+      "数据库",
+      "安全"
+    ],
+    "date": "2026-12-24",
+    "url": "https://github.com/appwrite/appwrite"
+  },
+  {
+    "repo": "alibaba/open-code-review",
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+    "descriptionZh": "待翻译：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+    "tags": [
+      "AI代理",
+      "模型/LLM",
+      "数据库",
+      "自动化"
+    ],
+    "date": "2026-12-24",
+    "url": "https://github.com/alibaba/open-code-review"
+  },
+  {
+    "repo": "mrdoob/three.js",
+    "description": "JavaScript 3D Library.",
+    "descriptionZh": "待翻译：JavaScript 3D Library.",
+    "tags": [
+      "开发框架"
+    ],
+    "date": "2026-12-24",
+    "url": "https://github.com/mrdoob/three.js"
+  },
+  {
+    "repo": "evanw/esbuild",
+    "description": "An extremely fast bundler for the web",
+    "descriptionZh": "待翻译：An extremely fast bundler for the web",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-24",
+    "url": "https://github.com/evanw/esbuild"
   }
 ]
