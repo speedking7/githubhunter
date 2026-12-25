@@ -5,148 +5,36 @@
     <link>https://githubhunter.example</link>
     <description>每天一份 GitHub Trending 中文精选</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:20:56 GMT</lastBuildDate>
-    <item>
-      <title>mlflow/mlflow</title>
-      <link>https://github.com/mlflow/mlflow</link>
-      <guid>https://github.com/mlflow/mlflow</guid>
-      <pubDate>Thu, 24 Dec 2026 08:41:33 GMT</pubDate>
-      <description>待翻译：The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.</description>
-      <category>开发框架, AI代理, 模型/LLM, 评估</category>
-    </item>
-    <item>
-      <title>pydantic/pydantic</title>
-      <link>https://github.com/pydantic/pydantic</link>
-      <guid>https://github.com/pydantic/pydantic</guid>
-      <pubDate>Thu, 24 Dec 2026 08:41:33 GMT</pubDate>
-      <description>待翻译：Data validation using Python type hints</description>
-      <category>其他</category>
-    </item>
-    <item>
-      <title>apache/kafka</title>
-      <link>https://github.com/apache/kafka</link>
-      <guid>https://github.com/apache/kafka</guid>
-      <pubDate>Thu, 24 Dec 2026 08:41:33 GMT</pubDate>
-      <description>待翻译：Apache Kafka - A distributed event streaming platform</description>
-      <category>其他</category>
-    </item>
-    <item>
-      <title>solidjs/solid</title>
-      <link>https://github.com/solidjs/solid</link>
-      <guid>https://github.com/solidjs/solid</guid>
-      <pubDate>Thu, 24 Dec 2026 08:41:33 GMT</pubDate>
-      <description>待翻译：A declarative, efficient, and flexible JavaScript library for building user interfaces.</description>
-      <category>开发框架</category>
-    </item>
-    <item>
-      <title>sveltejs/svelte</title>
-      <link>https://github.com/sveltejs/svelte</link>
-      <guid>https://github.com/sveltejs/svelte</guid>
-      <pubDate>Thu, 24 Dec 2026 08:41:33 GMT</pubDate>
-      <description>待翻译：web development for the rest of us</description>
-      <category>其他</category>
-    </item>
-    <item>
-      <title>golang/go</title>
-      <link>https://github.com/golang/go</link>
-      <guid>https://github.com/golang/go</guid>
-      <pubDate>Thu, 24 Dec 2026 08:41:33 GMT</pubDate>
-      <description>待翻译：The Go programming language</description>
-      <category>其他</category>
-    </item>
-    <item>
-      <title>dmlc/xgboost</title>
-      <link>https://github.com/dmlc/xgboost</link>
-      <guid>https://github.com/dmlc/xgboost</guid>
-      <pubDate>Thu, 24 Dec 2026 08:41:33 GMT</pubDate>
-      <description>待翻译：Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow</description>
-      <category>开发框架</category>
-    </item>
-    <item>
-      <title>vllm-project/vllm</title>
-      <link>https://github.com/vllm-project/vllm</link>
-      <guid>https://github.com/vllm-project/vllm</guid>
-      <pubDate>Thu, 24 Dec 2026 08:41:33 GMT</pubDate>
-      <description>待翻译：A high-throughput and memory-efficient inference and serving engine for LLMs</description>
-      <category>开发框架, 记忆管理, 模型/LLM</category>
-    </item>
-    <item>
-      <title>n8n-io/n8n</title>
-      <link>https://github.com/n8n-io/n8n</link>
-      <guid>https://github.com/n8n-io/n8n</guid>
-      <pubDate>Thu, 24 Dec 2026 08:41:33 GMT</pubDate>
-      <description>待翻译：Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.</description>
-      <category>自动化</category>
-    </item>
-    <item>
-      <title>electron/electron</title>
-      <link>https://github.com/electron/electron</link>
-      <guid>https://github.com/electron/electron</guid>
-      <pubDate>Thu, 24 Dec 2026 08:41:33 GMT</pubDate>
-      <description>待翻译：Build cross-platform desktop apps with JavaScript, HTML, and CSS</description>
-      <category>其他</category>
-    </item>
-    <item>
-      <title>eslint/eslint</title>
-      <link>https://github.com/eslint/eslint</link>
-      <guid>https://github.com/eslint/eslint</guid>
-      <pubDate>Thu, 24 Dec 2026 08:41:33 GMT</pubDate>
-      <description>待翻译：Find and fix problems in your JavaScript code.</description>
-      <category>其他</category>
-    </item>
-    <item>
-      <title>ruvnet/RuView</title>
-      <link>https://github.com/ruvnet/RuView</link>
-      <guid>https://github.com/ruvnet/RuView</guid>
-      <pubDate>Thu, 24 Dec 2026 08:41:33 GMT</pubDate>
-      <description>待翻译：π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.</description>
-      <category>可观测性</category>
-    </item>
-    <item>
-      <title>gohugoio/hugo</title>
-      <link>https://github.com/gohugoio/hugo</link>
-      <guid>https://github.com/gohugoio/hugo</guid>
-      <pubDate>Thu, 24 Dec 2026 08:41:33 GMT</pubDate>
-      <description>待翻译：The world’s fastest framework for building websites.</description>
-      <category>开发框架</category>
-    </item>
+    <lastBuildDate>Fri, 25 Dec 2026 08:53:19 GMT</lastBuildDate>
     <item>
       <title>nextlevelbuilder/ui-ux-pro-max-skill</title>
       <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
       <guid>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
-      <pubDate>Thu, 24 Dec 2026 08:41:33 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 08:53:16 GMT</pubDate>
       <description>待翻译：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
       <category>skills</category>
     </item>
     <item>
-      <title>mongodb/mongo</title>
-      <link>https://github.com/mongodb/mongo</link>
-      <guid>https://github.com/mongodb/mongo</guid>
-      <pubDate>Thu, 24 Dec 2026 08:41:33 GMT</pubDate>
-      <description>待翻译：The MongoDB Database</description>
-      <category>数据库</category>
+      <title>google-gemini/demolab</title>
+      <link>https://github.com/google-gemini/demolab</link>
+      <guid>https://github.com/google-gemini/demolab</guid>
+      <pubDate>Fri, 25 Dec 2026 08:53:16 GMT</pubDate>
+      <description>待翻译：Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
+      <category>skills</category>
     </item>
     <item>
-      <title>keycloak/keycloak</title>
-      <link>https://github.com/keycloak/keycloak</link>
-      <guid>https://github.com/keycloak/keycloak</guid>
-      <pubDate>Thu, 24 Dec 2026 08:41:33 GMT</pubDate>
-      <description>待翻译：Open Source Identity and Access Management For Modern Applications and Services</description>
-      <category>其他</category>
-    </item>
-    <item>
-      <title>kalil0321/reverse-api-engineer</title>
-      <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <guid>https://github.com/kalil0321/reverse-api-engineer</guid>
-      <pubDate>Thu, 24 Dec 2026 08:41:33 GMT</pubDate>
-      <description>待翻译：Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
-      <category>开发框架, SDK/库, 开发者工具</category>
+      <title>google/skills</title>
+      <link>https://github.com/google/skills</link>
+      <guid>https://github.com/google/skills</guid>
+      <pubDate>Fri, 25 Dec 2026 08:53:16 GMT</pubDate>
+      <description>待翻译：Agent Skills for Google products and technologies</description>
+      <category>AI代理, skills</category>
     </item>
     <item>
       <title>NVIDIA/NOCA</title>
       <link>https://github.com/NVIDIA/NOCA</link>
       <guid>https://github.com/NVIDIA/NOCA</guid>
-      <pubDate>Thu, 24 Dec 2026 08:41:33 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 08:53:16 GMT</pubDate>
       <description>待翻译：NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</description>
       <category>AI代理, 开发者工具, 自动化</category>
     </item>
@@ -154,41 +42,120 @@
       <title>earendil-works/pi</title>
       <link>https://github.com/earendil-works/pi</link>
       <guid>https://github.com/earendil-works/pi</guid>
-      <pubDate>Thu, 24 Dec 2026 08:41:33 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 08:53:16 GMT</pubDate>
       <description>待翻译：AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</description>
       <category>AI代理, 模型/LLM, 开发者工具</category>
     </item>
     <item>
-      <title>appwrite/appwrite</title>
-      <link>https://github.com/appwrite/appwrite</link>
-      <guid>https://github.com/appwrite/appwrite</guid>
-      <pubDate>Thu, 24 Dec 2026 08:41:33 GMT</pubDate>
-      <description>待翻译：The open-source cloud for agents &amp;amp; devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more</description>
-      <category>AI代理, RAG, 数据库, 安全</category>
+      <title>stablyai/orca</title>
+      <link>https://github.com/stablyai/orca</link>
+      <guid>https://github.com/stablyai/orca</guid>
+      <pubDate>Fri, 25 Dec 2026 08:53:16 GMT</pubDate>
+      <description>待翻译：Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</description>
+      <category>harness, 自动化</category>
+    </item>
+    <item>
+      <title>kalil0321/reverse-api-engineer</title>
+      <link>https://github.com/kalil0321/reverse-api-engineer</link>
+      <guid>https://github.com/kalil0321/reverse-api-engineer</guid>
+      <pubDate>Fri, 25 Dec 2026 08:53:16 GMT</pubDate>
+      <description>待翻译：Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
+      <category>开发框架, SDK/库, 开发者工具</category>
+    </item>
+    <item>
+      <title>f/prompts.chat</title>
+      <link>https://github.com/f/prompts.chat</link>
+      <guid>https://github.com/f/prompts.chat</guid>
+      <pubDate>Fri, 25 Dec 2026 08:53:16 GMT</pubDate>
+      <description>待翻译：f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.</description>
+      <category>学习资源</category>
+    </item>
+    <item>
+      <title>hacksider/Deep-Live-Cam</title>
+      <link>https://github.com/hacksider/Deep-Live-Cam</link>
+      <guid>https://github.com/hacksider/Deep-Live-Cam</guid>
+      <pubDate>Fri, 25 Dec 2026 08:53:16 GMT</pubDate>
+      <description>待翻译：real time face swap and one-click video deepfake with only a single image</description>
+      <category>开发者工具</category>
     </item>
     <item>
       <title>alibaba/open-code-review</title>
       <link>https://github.com/alibaba/open-code-review</link>
       <guid>https://github.com/alibaba/open-code-review</guid>
-      <pubDate>Thu, 24 Dec 2026 08:41:33 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 08:53:16 GMT</pubDate>
       <description>待翻译：Secure, fast, efficient, battle-tested at Alibaba&apos;s scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp;amp; Anthropic compatible.</description>
       <category>AI代理, 模型/LLM, 数据库, 自动化</category>
     </item>
     <item>
-      <title>mrdoob/three.js</title>
-      <link>https://github.com/mrdoob/three.js</link>
-      <guid>https://github.com/mrdoob/three.js</guid>
-      <pubDate>Thu, 24 Dec 2026 08:41:33 GMT</pubDate>
-      <description>待翻译：JavaScript 3D Library.</description>
-      <category>开发框架</category>
+      <title>BerriAI/litellm</title>
+      <link>https://github.com/BerriAI/litellm</link>
+      <guid>https://github.com/BerriAI/litellm</guid>
+      <pubDate>Fri, 25 Dec 2026 08:53:16 GMT</pubDate>
+      <description>待翻译：The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]</description>
+      <category>开发框架, 模型/LLM, 可观测性</category>
     </item>
     <item>
-      <title>evanw/esbuild</title>
-      <link>https://github.com/evanw/esbuild</link>
-      <guid>https://github.com/evanw/esbuild</guid>
-      <pubDate>Thu, 24 Dec 2026 08:41:33 GMT</pubDate>
-      <description>待翻译：An extremely fast bundler for the web</description>
+      <title>fastrepl/anarlog</title>
+      <link>https://github.com/fastrepl/anarlog</link>
+      <guid>https://github.com/fastrepl/anarlog</guid>
+      <pubDate>Fri, 25 Dec 2026 08:53:16 GMT</pubDate>
+      <description>待翻译：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp;amp; native Rust/GPUI alternative to Granola.</description>
+      <category>数据库, 自动化</category>
+    </item>
+    <item>
+      <title>anthropics/skills</title>
+      <link>https://github.com/anthropics/skills</link>
+      <guid>https://github.com/anthropics/skills</guid>
+      <pubDate>Fri, 25 Dec 2026 08:53:16 GMT</pubDate>
+      <description>待翻译：Public repository for Agent Skills</description>
+      <category>AI代理, skills</category>
+    </item>
+    <item>
+      <title>pingdotgg/t3code</title>
+      <link>https://github.com/pingdotgg/t3code</link>
+      <guid>https://github.com/pingdotgg/t3code</guid>
+      <pubDate>Fri, 25 Dec 2026 08:53:16 GMT</pubDate>
+      <description>待翻译：The best way to control Claude Code, Codex and more from any computer or phone</description>
       <category>其他</category>
+    </item>
+    <item>
+      <title>anthropics/sandbox-runtime</title>
+      <link>https://github.com/anthropics/sandbox-runtime</link>
+      <guid>https://github.com/anthropics/sandbox-runtime</guid>
+      <pubDate>Fri, 25 Dec 2026 08:53:16 GMT</pubDate>
+      <description>待翻译：A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.</description>
+      <category>harness</category>
+    </item>
+    <item>
+      <title>pydantic/monty</title>
+      <link>https://github.com/pydantic/monty</link>
+      <guid>https://github.com/pydantic/monty</guid>
+      <pubDate>Fri, 25 Dec 2026 08:53:16 GMT</pubDate>
+      <description>待翻译：A secure Python sandbox, written in Rust, for code written by AI.</description>
+      <category>harness</category>
+    </item>
+    <item>
+      <title>Thysrael/Horizon</title>
+      <link>https://github.com/Thysrael/Horizon</link>
+      <guid>https://github.com/Thysrael/Horizon</guid>
+      <pubDate>Fri, 25 Dec 2026 08:53:16 GMT</pubDate>
+      <description>待翻译：📡 Your own AI-powered news radar. Generates daily briefings in English &amp;amp; Chinese. | 用 AI 构建你专属的新闻雷达</description>
+      <category>其他</category>
+    </item>
+    <item>
+      <title>x119/OpenIHU</title>
+      <link>https://github.com/x119/OpenIHU</link>
+      <guid>https://github.com/x119/OpenIHU</guid>
+      <pubDate>Fri, 25 Dec 2026 08:53:16 GMT</pubDate>
+      <description>待翻译：Take control of your Volvo.</description>
+      <category>其他</category>
+    </item>
+    <item>
+      <title>GitHub 热门日报 · 18 个项目</title>
+      <link>https://githubhunter.example/data/issues/2026-12-25.json</link>
+      <guid>https://githubhunter.example/data/issues/2026-12-25.json</guid>
+      <pubDate>Fri, 25 Dec 2026 08:53:16 GMT</pubDate>
+      <description>GitHub 热门日报 · 18 个项目</description>
     </item>
     <item>
       <title>GitHub 热门日报 · 23 个项目</title>
