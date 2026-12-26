@@ -1,0 +1,284 @@
+{
+  "meta": {
+    "date": "2026-12-26",
+    "githubDate": "2026-12-26",
+    "lastUpdated": "2026-12-26T08:30:16.358Z",
+    "status": "live",
+    "source": "github-trending-html",
+    "timezone": "UTC",
+    "issues": [
+      {
+        "day": "26",
+        "title": "GitHub 热门日报 · 14 个项目"
+      }
+    ]
+  },
+  "products": [
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "descriptionZh": "待翻译：dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理",
+        "harness"
+      ],
+      "language": "Dart",
+      "starsToday": 2375,
+      "starsTotal": 78599,
+      "forks": 3273,
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "rank": 1,
+      "date": "2026-12-26",
+      "githubDate": "2026-12-26",
+      "lastUpdated": "2026-12-26T08:30:16.358Z"
+    },
+    {
+      "repo": "google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "descriptionZh": "待翻译：Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "readmeSummary": "",
+      "tags": [
+        "skills"
+      ],
+      "language": "JavaScript",
+      "starsToday": 870,
+      "starsTotal": 10384,
+      "forks": 643,
+      "url": "https://github.com/google-gemini/demolab",
+      "rank": 2,
+      "date": "2026-12-26",
+      "githubDate": "2026-12-26",
+      "lastUpdated": "2026-12-26T08:30:16.358Z"
+    },
+    {
+      "repo": "alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+      "descriptionZh": "待翻译：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理",
+        "模型/LLM",
+        "数据库",
+        "自动化"
+      ],
+      "language": "Go",
+      "starsToday": 469,
+      "starsTotal": 61407,
+      "forks": 4753,
+      "url": "https://github.com/alibaba/open-code-review",
+      "rank": 3,
+      "date": "2026-12-26",
+      "githubDate": "2026-12-26",
+      "lastUpdated": "2026-12-26T08:30:16.358Z"
+    },
+    {
+      "repo": "mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "descriptionZh": "待翻译：The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "AI代理",
+        "模型/LLM",
+        "评估"
+      ],
+      "language": "Python",
+      "starsToday": 69,
+      "starsTotal": 30424,
+      "forks": 6853,
+      "url": "https://github.com/mlflow/mlflow",
+      "rank": 4,
+      "date": "2026-12-26",
+      "githubDate": "2026-12-26",
+      "lastUpdated": "2026-12-26T08:30:16.358Z"
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "descriptionZh": "待翻译：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "readmeSummary": "",
+      "tags": [
+        "skills"
+      ],
+      "language": "Python",
+      "starsToday": 1962,
+      "starsTotal": 172131,
+      "forks": 17905,
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "rank": 5,
+      "date": "2026-12-26",
+      "githubDate": "2026-12-26",
+      "lastUpdated": "2026-12-26T08:30:16.358Z"
+    },
+    {
+      "repo": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "descriptionZh": "待翻译：Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "SDK/库",
+        "开发者工具"
+      ],
+      "language": "Python",
+      "starsToday": 1504,
+      "starsTotal": 11952,
+      "forks": 1103,
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "rank": 6,
+      "date": "2026-12-26",
+      "githubDate": "2026-12-26",
+      "lastUpdated": "2026-12-26T08:30:16.358Z"
+    },
+    {
+      "repo": "Gamer92000/echo-dot-assist",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "descriptionZh": "待翻译：Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "AI代理"
+      ],
+      "language": "C",
+      "starsToday": 281,
+      "starsTotal": 3870,
+      "forks": 350,
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "rank": 7,
+      "date": "2026-12-26",
+      "githubDate": "2026-12-26",
+      "lastUpdated": "2026-12-26T08:30:16.358Z"
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-TUI",
+      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+      "descriptionZh": "待翻译：DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+      "readmeSummary": "",
+      "tags": [
+        "编辑器插件"
+      ],
+      "language": "TypeScript",
+      "starsToday": 83,
+      "starsTotal": 9757,
+      "forks": 479,
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "rank": 8,
+      "date": "2026-12-26",
+      "githubDate": "2026-12-26",
+      "lastUpdated": "2026-12-26T08:30:16.358Z"
+    },
+    {
+      "repo": "pydantic/monty",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "descriptionZh": "待翻译：A secure Python sandbox, written in Rust, for code written by AI.",
+      "readmeSummary": "",
+      "tags": [
+        "harness"
+      ],
+      "language": "Rust",
+      "starsToday": 294,
+      "starsTotal": 10331,
+      "forks": 616,
+      "url": "https://github.com/pydantic/monty",
+      "rank": 9,
+      "date": "2026-12-26",
+      "githubDate": "2026-12-26",
+      "lastUpdated": "2026-12-26T08:30:16.358Z"
+    },
+    {
+      "repo": "armanlife/arman-vpn-client",
+      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "descriptionZh": "待翻译：Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "readmeSummary": "",
+      "tags": [
+        "SDK/库",
+        "开发者工具"
+      ],
+      "language": "Go",
+      "starsToday": 340,
+      "starsTotal": 2641,
+      "forks": 166,
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "rank": 10,
+      "date": "2026-12-26",
+      "githubDate": "2026-12-26",
+      "lastUpdated": "2026-12-26T08:30:16.358Z"
+    },
+    {
+      "repo": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "descriptionZh": "待翻译：The Open Standard for Generative UI",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "TypeScript",
+      "starsToday": 354,
+      "starsTotal": 26283,
+      "forks": 1726,
+      "url": "https://github.com/thesysdev/openui",
+      "rank": 11,
+      "date": "2026-12-26",
+      "githubDate": "2026-12-26",
+      "lastUpdated": "2026-12-26T08:30:16.358Z"
+    },
+    {
+      "repo": "BerriAI/litellm",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "descriptionZh": "待翻译：The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "模型/LLM",
+        "可观测性"
+      ],
+      "language": "Python",
+      "starsToday": 271,
+      "starsTotal": 66123,
+      "forks": 14433,
+      "url": "https://github.com/BerriAI/litellm",
+      "rank": 12,
+      "date": "2026-12-26",
+      "githubDate": "2026-12-26",
+      "lastUpdated": "2026-12-26T08:30:16.358Z"
+    },
+    {
+      "repo": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "descriptionZh": "待翻译：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理",
+        "skills"
+      ],
+      "language": "Python",
+      "starsToday": 142,
+      "starsTotal": 7596,
+      "forks": 745,
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "rank": 13,
+      "date": "2026-12-26",
+      "githubDate": "2026-12-26",
+      "lastUpdated": "2026-12-26T08:30:16.358Z"
+    },
+    {
+      "repo": "pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "descriptionZh": "待翻译：The best way to control Claude Code, Codex and more from any computer or phone",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "TypeScript",
+      "starsToday": 1281,
+      "starsTotal": 112644,
+      "forks": 18543,
+      "url": "https://github.com/pingdotgg/t3code",
+      "rank": 14,
+      "date": "2026-12-26",
+      "githubDate": "2026-12-26",
+      "lastUpdated": "2026-12-26T08:30:16.358Z"
+    }
+  ]
+}

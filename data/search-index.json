@@ -29370,5 +29370,159 @@
     ],
     "date": "2026-12-25",
     "url": "https://github.com/x119/OpenIHU"
+  },
+  {
+    "repo": "ccch1mneyyy/dsh-Go",
+    "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "descriptionZh": "待翻译：dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "tags": [
+      "AI代理",
+      "harness"
+    ],
+    "date": "2026-12-26",
+    "url": "https://github.com/ccch1mneyyy/dsh-Go"
+  },
+  {
+    "repo": "google-gemini/demolab",
+    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "descriptionZh": "待翻译：Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "tags": [
+      "skills"
+    ],
+    "date": "2026-12-26",
+    "url": "https://github.com/google-gemini/demolab"
+  },
+  {
+    "repo": "alibaba/open-code-review",
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+    "descriptionZh": "待翻译：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+    "tags": [
+      "AI代理",
+      "模型/LLM",
+      "数据库",
+      "自动化"
+    ],
+    "date": "2026-12-26",
+    "url": "https://github.com/alibaba/open-code-review"
+  },
+  {
+    "repo": "mlflow/mlflow",
+    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "descriptionZh": "待翻译：The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "模型/LLM",
+      "评估"
+    ],
+    "date": "2026-12-26",
+    "url": "https://github.com/mlflow/mlflow"
+  },
+  {
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "descriptionZh": "待翻译：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "tags": [
+      "skills"
+    ],
+    "date": "2026-12-26",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
+    "repo": "kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "descriptionZh": "待翻译：Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "tags": [
+      "开发框架",
+      "SDK/库",
+      "开发者工具"
+    ],
+    "date": "2026-12-26",
+    "url": "https://github.com/kalil0321/reverse-api-engineer"
+  },
+  {
+    "repo": "Gamer92000/echo-dot-assist",
+    "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "descriptionZh": "待翻译：Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "tags": [
+      "开发框架",
+      "AI代理"
+    ],
+    "date": "2026-12-26",
+    "url": "https://github.com/Gamer92000/echo-dot-assist"
+  },
+  {
+    "repo": "ccch1mneyyy/dsh-TUI",
+    "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+    "descriptionZh": "待翻译：DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+    "tags": [
+      "编辑器插件"
+    ],
+    "date": "2026-12-26",
+    "url": "https://github.com/ccch1mneyyy/dsh-TUI"
+  },
+  {
+    "repo": "pydantic/monty",
+    "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+    "descriptionZh": "待翻译：A secure Python sandbox, written in Rust, for code written by AI.",
+    "tags": [
+      "harness"
+    ],
+    "date": "2026-12-26",
+    "url": "https://github.com/pydantic/monty"
+  },
+  {
+    "repo": "armanlife/arman-vpn-client",
+    "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+    "descriptionZh": "待翻译：Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+    "tags": [
+      "SDK/库",
+      "开发者工具"
+    ],
+    "date": "2026-12-26",
+    "url": "https://github.com/armanlife/arman-vpn-client"
+  },
+  {
+    "repo": "thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "descriptionZh": "待翻译：The Open Standard for Generative UI",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-26",
+    "url": "https://github.com/thesysdev/openui"
+  },
+  {
+    "repo": "BerriAI/litellm",
+    "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+    "descriptionZh": "待翻译：The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+    "tags": [
+      "开发框架",
+      "模型/LLM",
+      "可观测性"
+    ],
+    "date": "2026-12-26",
+    "url": "https://github.com/BerriAI/litellm"
+  },
+  {
+    "repo": "0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "descriptionZh": "待翻译：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "tags": [
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-26",
+    "url": "https://github.com/0x0funky/agent-sprite-forge"
+  },
+  {
+    "repo": "pingdotgg/t3code",
+    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "descriptionZh": "待翻译：The best way to control Claude Code, Codex and more from any computer or phone",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-26",
+    "url": "https://github.com/pingdotgg/t3code"
   }
 ]
