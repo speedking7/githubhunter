@@ -29524,5 +29524,168 @@
     ],
     "date": "2026-12-26",
     "url": "https://github.com/pingdotgg/t3code"
+  },
+  {
+    "repo": "Thysrael/Horizon",
+    "description": "📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达",
+    "descriptionZh": "待翻译：📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-27",
+    "url": "https://github.com/Thysrael/Horizon"
+  },
+  {
+    "repo": "0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "descriptionZh": "待翻译：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "tags": [
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-27",
+    "url": "https://github.com/0x0funky/agent-sprite-forge"
+  },
+  {
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "descriptionZh": "待翻译：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "tags": [
+      "skills"
+    ],
+    "date": "2026-12-27",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
+    "repo": "google/or-tools",
+    "description": "Google's Operations Research tools:",
+    "descriptionZh": "待翻译：Google's Operations Research tools:",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-27",
+    "url": "https://github.com/google/or-tools"
+  },
+  {
+    "repo": "kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "descriptionZh": "待翻译：Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "tags": [
+      "开发框架",
+      "SDK/库",
+      "开发者工具"
+    ],
+    "date": "2026-12-27",
+    "url": "https://github.com/kalil0321/reverse-api-engineer"
+  },
+  {
+    "repo": "anthropics/claude-code-action",
+    "description": "",
+    "descriptionZh": "待翻译：anthropics/claude-code-action",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-27",
+    "url": "https://github.com/anthropics/claude-code-action"
+  },
+  {
+    "repo": "thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "descriptionZh": "待翻译：The Open Standard for Generative UI",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-27",
+    "url": "https://github.com/thesysdev/openui"
+  },
+  {
+    "repo": "alibaba/open-code-review",
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+    "descriptionZh": "待翻译：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+    "tags": [
+      "AI代理",
+      "模型/LLM",
+      "数据库",
+      "自动化"
+    ],
+    "date": "2026-12-27",
+    "url": "https://github.com/alibaba/open-code-review"
+  },
+  {
+    "repo": "google-gemini/demolab",
+    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "descriptionZh": "待翻译：Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "tags": [
+      "skills"
+    ],
+    "date": "2026-12-27",
+    "url": "https://github.com/google-gemini/demolab"
+  },
+  {
+    "repo": "future-agi/future-agi",
+    "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+    "descriptionZh": "待翻译：Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+    "tags": [
+      "AI代理",
+      "模型/LLM",
+      "评估",
+      "可观测性"
+    ],
+    "date": "2026-12-27",
+    "url": "https://github.com/future-agi/future-agi"
+  },
+  {
+    "repo": "sergebulaev/linkedin-skills",
+    "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "descriptionZh": "待翻译：Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "tags": [
+      "开发框架",
+      "skills"
+    ],
+    "date": "2026-12-27",
+    "url": "https://github.com/sergebulaev/linkedin-skills"
+  },
+  {
+    "repo": "meta/astryx",
+    "description": "An open source design system that's fully customizable and agent ready",
+    "descriptionZh": "待翻译：An open source design system that's fully customizable and agent ready",
+    "tags": [
+      "AI代理",
+      "UI组件"
+    ],
+    "date": "2026-12-27",
+    "url": "https://github.com/meta/astryx"
+  },
+  {
+    "repo": "RxinnotRstar/Rxinns-video-museum",
+    "description": "收录某些奇怪的视频。",
+    "descriptionZh": "待翻译：收录某些奇怪的视频。",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-27",
+    "url": "https://github.com/RxinnotRstar/Rxinns-video-museum"
+  },
+  {
+    "repo": "opendatalab/MinerU",
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "descriptionZh": "待翻译：Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "tags": [
+      "AI代理",
+      "模型/LLM",
+      "自动化"
+    ],
+    "date": "2026-12-27",
+    "url": "https://github.com/opendatalab/MinerU"
+  },
+  {
+    "repo": "agegr/pi-web",
+    "description": "Web UI for the pi coding agent",
+    "descriptionZh": "待翻译：Web UI for the pi coding agent",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-27",
+    "url": "https://github.com/agegr/pi-web"
   }
 ]
