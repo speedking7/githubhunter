@@ -29687,5 +29687,133 @@
     ],
     "date": "2026-12-27",
     "url": "https://github.com/agegr/pi-web"
+  },
+  {
+    "repo": "Thysrael/Horizon",
+    "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "descriptionZh": "待翻译：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-28",
+    "url": "https://github.com/Thysrael/Horizon"
+  },
+  {
+    "repo": "0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "descriptionZh": "待翻译：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "tags": [
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-28",
+    "url": "https://github.com/0x0funky/agent-sprite-forge"
+  },
+  {
+    "repo": "Panniantong/Agent-Reach",
+    "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "descriptionZh": "待翻译：Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "tags": [
+      "AI代理",
+      "开发者工具"
+    ],
+    "date": "2026-12-28",
+    "url": "https://github.com/Panniantong/Agent-Reach"
+  },
+  {
+    "repo": "sergebulaev/linkedin-skills",
+    "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "descriptionZh": "待翻译：Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "tags": [
+      "开发框架",
+      "skills"
+    ],
+    "date": "2026-12-28",
+    "url": "https://github.com/sergebulaev/linkedin-skills"
+  },
+  {
+    "repo": "google/or-tools",
+    "description": "Google's Operations Research tools:",
+    "descriptionZh": "待翻译：Google's Operations Research tools:",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-28",
+    "url": "https://github.com/google/or-tools"
+  },
+  {
+    "repo": "opendatalab/MinerU",
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "descriptionZh": "待翻译：Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "tags": [
+      "AI代理",
+      "模型/LLM",
+      "自动化"
+    ],
+    "date": "2026-12-28",
+    "url": "https://github.com/opendatalab/MinerU"
+  },
+  {
+    "repo": "google-gemini/demolab",
+    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "descriptionZh": "待翻译：Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "tags": [
+      "skills"
+    ],
+    "date": "2026-12-28",
+    "url": "https://github.com/google-gemini/demolab"
+  },
+  {
+    "repo": "openai/whisper",
+    "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+    "descriptionZh": "待翻译：Robust Speech Recognition via Large-Scale Weak Supervision",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-28",
+    "url": "https://github.com/openai/whisper"
+  },
+  {
+    "repo": "HeyPuter/everything",
+    "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+    "descriptionZh": "待翻译：We're rebuilding and open-sourcing the world’s software from scratch.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-28",
+    "url": "https://github.com/HeyPuter/everything"
+  },
+  {
+    "repo": "agegr/pi-web",
+    "description": "Web UI for the pi coding agent",
+    "descriptionZh": "待翻译：Web UI for the pi coding agent",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-28",
+    "url": "https://github.com/agegr/pi-web"
+  },
+  {
+    "repo": "lusor-ai/lusor",
+    "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+    "descriptionZh": "待翻译：Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+    "tags": [
+      "AI代理",
+      "DevOps"
+    ],
+    "date": "2026-12-28",
+    "url": "https://github.com/lusor-ai/lusor"
+  },
+  {
+    "repo": "NVIDIA/warp",
+    "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+    "descriptionZh": "待翻译：A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+    "tags": [
+      "开发框架",
+      "自动化",
+      "学习资源"
+    ],
+    "date": "2026-12-28",
+    "url": "https://github.com/NVIDIA/warp"
   }
 ]

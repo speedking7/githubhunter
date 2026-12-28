@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "date": "2026-12-28",
+    "githubDate": "2026-12-28",
+    "lastUpdated": "2026-12-28T09:39:36.403Z",
+    "status": "live",
+    "source": "github-trending-html",
+    "timezone": "UTC",
+    "issues": [
+      {
+        "day": "28",
+        "title": "GitHub 热门日报 · 12 个项目"
+      }
+    ]
+  },
+  "products": [
+    {
+      "repo": "Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "descriptionZh": "待翻译：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "Python",
+      "starsToday": 1579,
+      "starsTotal": 21931,
+      "forks": 2904,
+      "url": "https://github.com/Thysrael/Horizon",
+      "rank": 1,
+      "date": "2026-12-28",
+      "githubDate": "2026-12-28",
+      "lastUpdated": "2026-12-28T09:39:36.403Z"
+    },
+    {
+      "repo": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "descriptionZh": "待翻译：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理",
+        "skills"
+      ],
+      "language": "Python",
+      "starsToday": 770,
+      "starsTotal": 9797,
+      "forks": 871,
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "rank": 2,
+      "date": "2026-12-28",
+      "githubDate": "2026-12-28",
+      "lastUpdated": "2026-12-28T09:39:36.403Z"
+    },
+    {
+      "repo": "Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "descriptionZh": "待翻译：Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理",
+        "开发者工具"
+      ],
+      "language": "Python",
+      "starsToday": 1913,
+      "starsTotal": 127742,
+      "forks": 11560,
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "rank": 3,
+      "date": "2026-12-28",
+      "githubDate": "2026-12-28",
+      "lastUpdated": "2026-12-28T09:39:36.403Z"
+    },
+    {
+      "repo": "sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "descriptionZh": "待翻译：Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "skills"
+      ],
+      "language": "Python",
+      "starsToday": 675,
+      "starsTotal": 8415,
+      "forks": 1173,
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "rank": 4,
+      "date": "2026-12-28",
+      "githubDate": "2026-12-28",
+      "lastUpdated": "2026-12-28T09:39:36.403Z"
+    },
+    {
+      "repo": "google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "descriptionZh": "待翻译：Google's Operations Research tools:",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "C++",
+      "starsToday": 649,
+      "starsTotal": 16208,
+      "forks": 2772,
+      "url": "https://github.com/google/or-tools",
+      "rank": 5,
+      "date": "2026-12-28",
+      "githubDate": "2026-12-28",
+      "lastUpdated": "2026-12-28T09:39:36.403Z"
+    },
+    {
+      "repo": "opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "descriptionZh": "待翻译：Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理",
+        "模型/LLM",
+        "自动化"
+      ],
+      "language": "Python",
+      "starsToday": 963,
+      "starsTotal": 87683,
+      "forks": 7133,
+      "url": "https://github.com/opendatalab/MinerU",
+      "rank": 6,
+      "date": "2026-12-28",
+      "githubDate": "2026-12-28",
+      "lastUpdated": "2026-12-28T09:39:36.403Z"
+    },
+    {
+      "repo": "google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "descriptionZh": "待翻译：Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "readmeSummary": "",
+      "tags": [
+        "skills"
+      ],
+      "language": "JavaScript",
+      "starsToday": 504,
+      "starsTotal": 11538,
+      "forks": 711,
+      "url": "https://github.com/google-gemini/demolab",
+      "rank": 7,
+      "date": "2026-12-28",
+      "githubDate": "2026-12-28",
+      "lastUpdated": "2026-12-28T09:39:36.403Z"
+    },
+    {
+      "repo": "openai/whisper",
+      "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "descriptionZh": "待翻译：Robust Speech Recognition via Large-Scale Weak Supervision",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "Python",
+      "starsToday": 204,
+      "starsTotal": 116573,
+      "forks": 14139,
+      "url": "https://github.com/openai/whisper",
+      "rank": 8,
+      "date": "2026-12-28",
+      "githubDate": "2026-12-28",
+      "lastUpdated": "2026-12-28T09:39:36.403Z"
+    },
+    {
+      "repo": "HeyPuter/everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "descriptionZh": "待翻译：We're rebuilding and open-sourcing the world’s software from scratch.",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "JavaScript",
+      "starsToday": 1529,
+      "starsTotal": 15600,
+      "forks": 1553,
+      "url": "https://github.com/HeyPuter/everything",
+      "rank": 9,
+      "date": "2026-12-28",
+      "githubDate": "2026-12-28",
+      "lastUpdated": "2026-12-28T09:39:36.403Z"
+    },
+    {
+      "repo": "agegr/pi-web",
+      "description": "Web UI for the pi coding agent",
+      "descriptionZh": "待翻译：Web UI for the pi coding agent",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理"
+      ],
+      "language": "TypeScript",
+      "starsToday": 200,
+      "starsTotal": 9686,
+      "forks": 1457,
+      "url": "https://github.com/agegr/pi-web",
+      "rank": 10,
+      "date": "2026-12-28",
+      "githubDate": "2026-12-28",
+      "lastUpdated": "2026-12-28T09:39:36.403Z"
+    },
+    {
+      "repo": "lusor-ai/lusor",
+      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "descriptionZh": "待翻译：Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理",
+        "DevOps"
+      ],
+      "language": "TypeScript",
+      "starsToday": 58,
+      "starsTotal": 2114,
+      "forks": 362,
+      "url": "https://github.com/lusor-ai/lusor",
+      "rank": 11,
+      "date": "2026-12-28",
+      "githubDate": "2026-12-28",
+      "lastUpdated": "2026-12-28T09:39:36.403Z"
+    },
+    {
+      "repo": "NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "descriptionZh": "待翻译：A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "自动化",
+        "学习资源"
+      ],
+      "language": "Python",
+      "starsToday": 230,
+      "starsTotal": 8379,
+      "forks": 848,
+      "url": "https://github.com/NVIDIA/warp",
+      "rank": 12,
+      "date": "2026-12-28",
+      "githubDate": "2026-12-28",
+      "lastUpdated": "2026-12-28T09:39:36.403Z"
+    }
+  ]
+}

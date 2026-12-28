@@ -5,126 +5,109 @@
     <link>https://githubhunter.example</link>
     <description>每天一份 GitHub Trending 中文精选</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:03:46 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:39:37 GMT</lastBuildDate>
     <item>
       <title>Thysrael/Horizon</title>
       <link>https://github.com/Thysrael/Horizon</link>
       <guid>https://github.com/Thysrael/Horizon</guid>
-      <pubDate>Sun, 27 Dec 2026 08:39:44 GMT</pubDate>
-      <description>待翻译：📡 Your own AI-powered news radar. Generates daily briefings in English &amp;amp; Chinese. | 用 AI 构建你专属的新闻雷达</description>
+      <pubDate>Mon, 28 Dec 2026 09:39:36 GMT</pubDate>
+      <description>待翻译：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</description>
       <category>其他</category>
     </item>
     <item>
       <title>0x0funky/agent-sprite-forge</title>
       <link>https://github.com/0x0funky/agent-sprite-forge</link>
       <guid>https://github.com/0x0funky/agent-sprite-forge</guid>
-      <pubDate>Sun, 27 Dec 2026 08:39:44 GMT</pubDate>
+      <pubDate>Mon, 28 Dec 2026 09:39:36 GMT</pubDate>
       <description>待翻译：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
       <category>AI代理, skills</category>
     </item>
     <item>
-      <title>nextlevelbuilder/ui-ux-pro-max-skill</title>
-      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
-      <guid>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
-      <pubDate>Sun, 27 Dec 2026 08:39:44 GMT</pubDate>
-      <description>待翻译：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
-      <category>skills</category>
-    </item>
-    <item>
-      <title>google/or-tools</title>
-      <link>https://github.com/google/or-tools</link>
-      <guid>https://github.com/google/or-tools</guid>
-      <pubDate>Sun, 27 Dec 2026 08:39:44 GMT</pubDate>
-      <description>待翻译：Google&apos;s Operations Research tools:</description>
-      <category>其他</category>
-    </item>
-    <item>
-      <title>kalil0321/reverse-api-engineer</title>
-      <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <guid>https://github.com/kalil0321/reverse-api-engineer</guid>
-      <pubDate>Sun, 27 Dec 2026 08:39:44 GMT</pubDate>
-      <description>待翻译：Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
-      <category>开发框架, SDK/库, 开发者工具</category>
-    </item>
-    <item>
-      <title>anthropics/claude-code-action</title>
-      <link>https://github.com/anthropics/claude-code-action</link>
-      <guid>https://github.com/anthropics/claude-code-action</guid>
-      <pubDate>Sun, 27 Dec 2026 08:39:44 GMT</pubDate>
-      <description>待翻译：anthropics/claude-code-action</description>
-      <category>其他</category>
-    </item>
-    <item>
-      <title>thesysdev/openui</title>
-      <link>https://github.com/thesysdev/openui</link>
-      <guid>https://github.com/thesysdev/openui</guid>
-      <pubDate>Sun, 27 Dec 2026 08:39:44 GMT</pubDate>
-      <description>待翻译：The Open Standard for Generative UI</description>
-      <category>其他</category>
-    </item>
-    <item>
-      <title>alibaba/open-code-review</title>
-      <link>https://github.com/alibaba/open-code-review</link>
-      <guid>https://github.com/alibaba/open-code-review</guid>
-      <pubDate>Sun, 27 Dec 2026 08:39:44 GMT</pubDate>
-      <description>待翻译：Secure, fast, efficient, battle-tested at Alibaba&apos;s scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp;amp; Anthropic compatible.</description>
-      <category>AI代理, 模型/LLM, 数据库, 自动化</category>
-    </item>
-    <item>
-      <title>google-gemini/demolab</title>
-      <link>https://github.com/google-gemini/demolab</link>
-      <guid>https://github.com/google-gemini/demolab</guid>
-      <pubDate>Sun, 27 Dec 2026 08:39:44 GMT</pubDate>
-      <description>待翻译：Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
-      <category>skills</category>
-    </item>
-    <item>
-      <title>future-agi/future-agi</title>
-      <link>https://github.com/future-agi/future-agi</link>
-      <guid>https://github.com/future-agi/future-agi</guid>
-      <pubDate>Sun, 27 Dec 2026 08:39:44 GMT</pubDate>
-      <description>待翻译：Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.</description>
-      <category>AI代理, 模型/LLM, 评估, 可观测性</category>
+      <title>Panniantong/Agent-Reach</title>
+      <link>https://github.com/Panniantong/Agent-Reach</link>
+      <guid>https://github.com/Panniantong/Agent-Reach</guid>
+      <pubDate>Mon, 28 Dec 2026 09:39:36 GMT</pubDate>
+      <description>待翻译：Give your AI agent eyes to see the entire internet. Read &amp;amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</description>
+      <category>AI代理, 开发者工具</category>
     </item>
     <item>
       <title>sergebulaev/linkedin-skills</title>
       <link>https://github.com/sergebulaev/linkedin-skills</link>
       <guid>https://github.com/sergebulaev/linkedin-skills</guid>
-      <pubDate>Sun, 27 Dec 2026 08:39:44 GMT</pubDate>
+      <pubDate>Mon, 28 Dec 2026 09:39:36 GMT</pubDate>
       <description>待翻译：Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.</description>
       <category>开发框架, skills</category>
     </item>
     <item>
-      <title>meta/astryx</title>
-      <link>https://github.com/meta/astryx</link>
-      <guid>https://github.com/meta/astryx</guid>
-      <pubDate>Sun, 27 Dec 2026 08:39:44 GMT</pubDate>
-      <description>待翻译：An open source design system that&apos;s fully customizable and agent ready</description>
-      <category>AI代理, UI组件</category>
-    </item>
-    <item>
-      <title>RxinnotRstar/Rxinns-video-museum</title>
-      <link>https://github.com/RxinnotRstar/Rxinns-video-museum</link>
-      <guid>https://github.com/RxinnotRstar/Rxinns-video-museum</guid>
-      <pubDate>Sun, 27 Dec 2026 08:39:44 GMT</pubDate>
-      <description>待翻译：收录某些奇怪的视频。</description>
+      <title>google/or-tools</title>
+      <link>https://github.com/google/or-tools</link>
+      <guid>https://github.com/google/or-tools</guid>
+      <pubDate>Mon, 28 Dec 2026 09:39:36 GMT</pubDate>
+      <description>待翻译：Google&apos;s Operations Research tools:</description>
       <category>其他</category>
     </item>
     <item>
       <title>opendatalab/MinerU</title>
       <link>https://github.com/opendatalab/MinerU</link>
       <guid>https://github.com/opendatalab/MinerU</guid>
-      <pubDate>Sun, 27 Dec 2026 08:39:44 GMT</pubDate>
+      <pubDate>Mon, 28 Dec 2026 09:39:36 GMT</pubDate>
       <description>待翻译：Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</description>
       <category>AI代理, 模型/LLM, 自动化</category>
+    </item>
+    <item>
+      <title>google-gemini/demolab</title>
+      <link>https://github.com/google-gemini/demolab</link>
+      <guid>https://github.com/google-gemini/demolab</guid>
+      <pubDate>Mon, 28 Dec 2026 09:39:36 GMT</pubDate>
+      <description>待翻译：Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
+      <category>skills</category>
+    </item>
+    <item>
+      <title>openai/whisper</title>
+      <link>https://github.com/openai/whisper</link>
+      <guid>https://github.com/openai/whisper</guid>
+      <pubDate>Mon, 28 Dec 2026 09:39:36 GMT</pubDate>
+      <description>待翻译：Robust Speech Recognition via Large-Scale Weak Supervision</description>
+      <category>其他</category>
+    </item>
+    <item>
+      <title>HeyPuter/everything</title>
+      <link>https://github.com/HeyPuter/everything</link>
+      <guid>https://github.com/HeyPuter/everything</guid>
+      <pubDate>Mon, 28 Dec 2026 09:39:36 GMT</pubDate>
+      <description>待翻译：We&apos;re rebuilding and open-sourcing the world’s software from scratch.</description>
+      <category>其他</category>
     </item>
     <item>
       <title>agegr/pi-web</title>
       <link>https://github.com/agegr/pi-web</link>
       <guid>https://github.com/agegr/pi-web</guid>
-      <pubDate>Sun, 27 Dec 2026 08:39:44 GMT</pubDate>
+      <pubDate>Mon, 28 Dec 2026 09:39:36 GMT</pubDate>
       <description>待翻译：Web UI for the pi coding agent</description>
       <category>AI代理</category>
+    </item>
+    <item>
+      <title>lusor-ai/lusor</title>
+      <link>https://github.com/lusor-ai/lusor</link>
+      <guid>https://github.com/lusor-ai/lusor</guid>
+      <pubDate>Mon, 28 Dec 2026 09:39:36 GMT</pubDate>
+      <description>待翻译：Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.</description>
+      <category>AI代理, DevOps</category>
+    </item>
+    <item>
+      <title>NVIDIA/warp</title>
+      <link>https://github.com/NVIDIA/warp</link>
+      <guid>https://github.com/NVIDIA/warp</guid>
+      <pubDate>Mon, 28 Dec 2026 09:39:36 GMT</pubDate>
+      <description>待翻译：A Python framework for GPU-accelerated simulation, robotics, and machine learning.</description>
+      <category>开发框架, 自动化, 学习资源</category>
+    </item>
+    <item>
+      <title>GitHub 热门日报 · 12 个项目</title>
+      <link>https://githubhunter.example/data/issues/2026-12-28.json</link>
+      <guid>https://githubhunter.example/data/issues/2026-12-28.json</guid>
+      <pubDate>Mon, 28 Dec 2026 09:39:36 GMT</pubDate>
+      <description>GitHub 热门日报 · 12 个项目</description>
     </item>
     <item>
       <title>GitHub 热门日报 · 15 个项目</title>
