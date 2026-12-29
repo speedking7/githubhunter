@@ -1,6 +1,15 @@
 {
-  "latest": "2026-12-28",
+  "latest": "2026-12-29",
   "issues": [
+    {
+      "date": "2026-12-29",
+      "day": "29",
+      "title": "GitHub 热门日报 · 11 个项目",
+      "url": "./data/issues/2026-12-29.json",
+      "productsCount": 11,
+      "lastUpdated": "2026-12-29T09:23:35.346Z",
+      "status": "live"
+    },
     {
       "date": "2026-12-28",
       "day": "28",
