@@ -29936,5 +29936,127 @@
     ],
     "date": "2026-12-29",
     "url": "https://github.com/sergebulaev/linkedin-skills"
+  },
+  {
+    "repo": "0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "descriptionZh": "待翻译：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "tags": [
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-30",
+    "url": "https://github.com/0x0funky/agent-sprite-forge"
+  },
+  {
+    "repo": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "descriptionZh": "待翻译：Autonomous Hacking Agent for Red Team",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-30",
+    "url": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+    "repo": "Thysrael/Horizon",
+    "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "descriptionZh": "待翻译：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-30",
+    "url": "https://github.com/Thysrael/Horizon"
+  },
+  {
+    "repo": "thisnick/agent-wechat",
+    "description": "Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端",
+    "descriptionZh": "待翻译：Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端",
+    "tags": [
+      "SDK/库",
+      "AI代理",
+      "开发者工具"
+    ],
+    "date": "2026-12-30",
+    "url": "https://github.com/thisnick/agent-wechat"
+  },
+  {
+    "repo": "shinyobjectz/raea",
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+    "descriptionZh": "待翻译：Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+    "tags": [
+      "开发框架",
+      "可视化"
+    ],
+    "date": "2026-12-30",
+    "url": "https://github.com/shinyobjectz/raea"
+  },
+  {
+    "repo": "infiniflow/ragflow",
+    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "descriptionZh": "待翻译：RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "RAG",
+      "评估",
+      "DevOps",
+      "数据库"
+    ],
+    "date": "2026-12-30",
+    "url": "https://github.com/infiniflow/ragflow"
+  },
+  {
+    "repo": "Panniantong/Agent-Reach",
+    "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "descriptionZh": "待翻译：Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "tags": [
+      "AI代理",
+      "开发者工具"
+    ],
+    "date": "2026-12-30",
+    "url": "https://github.com/Panniantong/Agent-Reach"
+  },
+  {
+    "repo": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "descriptionZh": "待翻译：Skills for Real Engineers. Straight from my .agents directory.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-30",
+    "url": "https://github.com/mattpocock/skills"
+  },
+  {
+    "repo": "pbakaus/impeccable",
+    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "descriptionZh": "待翻译：The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-30",
+    "url": "https://github.com/pbakaus/impeccable"
+  },
+  {
+    "repo": "HeyPuter/everything",
+    "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+    "descriptionZh": "待翻译：We're rebuilding and open-sourcing the world’s software from scratch.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-30",
+    "url": "https://github.com/HeyPuter/everything"
+  },
+  {
+    "repo": "NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "descriptionZh": "待翻译：The agent that grows with you",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-30",
+    "url": "https://github.com/NousResearch/hermes-agent"
   }
 ]

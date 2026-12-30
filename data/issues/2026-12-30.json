@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "date": "2026-12-30",
+    "githubDate": "2026-12-30",
+    "lastUpdated": "2026-12-30T09:13:02.253Z",
+    "status": "live",
+    "source": "github-trending-html",
+    "timezone": "UTC",
+    "issues": [
+      {
+        "day": "30",
+        "title": "GitHub 热门日报 · 11 个项目"
+      }
+    ]
+  },
+  "products": [
+    {
+      "repo": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "descriptionZh": "待翻译：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理",
+        "skills"
+      ],
+      "language": "Python",
+      "starsToday": 2086,
+      "starsTotal": 14018,
+      "forks": 1132,
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "rank": 1,
+      "date": "2026-12-30",
+      "githubDate": "2026-12-30",
+      "lastUpdated": "2026-12-30T09:13:02.253Z"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "descriptionZh": "待翻译：Autonomous Hacking Agent for Red Team",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理"
+      ],
+      "language": "Python",
+      "starsToday": 2508,
+      "starsTotal": 31061,
+      "forks": 5456,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "rank": 2,
+      "date": "2026-12-30",
+      "githubDate": "2026-12-30",
+      "lastUpdated": "2026-12-30T09:13:02.253Z"
+    },
+    {
+      "repo": "Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "descriptionZh": "待翻译：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "Python",
+      "starsToday": 1197,
+      "starsTotal": 24260,
+      "forks": 3126,
+      "url": "https://github.com/Thysrael/Horizon",
+      "rank": 3,
+      "date": "2026-12-30",
+      "githubDate": "2026-12-30",
+      "lastUpdated": "2026-12-30T09:13:02.253Z"
+    },
+    {
+      "repo": "thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端",
+      "descriptionZh": "待翻译：Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端",
+      "readmeSummary": "",
+      "tags": [
+        "SDK/库",
+        "AI代理",
+        "开发者工具"
+      ],
+      "language": "Rust",
+      "starsToday": 1877,
+      "starsTotal": 5624,
+      "forks": 2253,
+      "url": "https://github.com/thisnick/agent-wechat",
+      "rank": 4,
+      "date": "2026-12-30",
+      "githubDate": "2026-12-30",
+      "lastUpdated": "2026-12-30T09:13:02.253Z"
+    },
+    {
+      "repo": "shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "descriptionZh": "待翻译：Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "可视化"
+      ],
+      "language": "TypeScript",
+      "starsToday": 295,
+      "starsTotal": 8491,
+      "forks": 625,
+      "url": "https://github.com/shinyobjectz/raea",
+      "rank": 5,
+      "date": "2026-12-30",
+      "githubDate": "2026-12-30",
+      "lastUpdated": "2026-12-30T09:13:02.253Z"
+    },
+    {
+      "repo": "infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "descriptionZh": "待翻译：RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "AI代理",
+        "RAG",
+        "评估",
+        "DevOps",
+        "数据库"
+      ],
+      "language": "Go",
+      "starsToday": 280,
+      "starsTotal": 96924,
+      "forks": 11882,
+      "url": "https://github.com/infiniflow/ragflow",
+      "rank": 6,
+      "date": "2026-12-30",
+      "githubDate": "2026-12-30",
+      "lastUpdated": "2026-12-30T09:13:02.253Z"
+    },
+    {
+      "repo": "Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "descriptionZh": "待翻译：Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理",
+        "开发者工具"
+      ],
+      "language": "Python",
+      "starsToday": 1676,
+      "starsTotal": 130850,
+      "forks": 11726,
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "rank": 7,
+      "date": "2026-12-30",
+      "githubDate": "2026-12-30",
+      "lastUpdated": "2026-12-30T09:13:02.253Z"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "descriptionZh": "待翻译：Skills for Real Engineers. Straight from my .agents directory.",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "AI代理",
+        "skills"
+      ],
+      "language": "Shell",
+      "starsToday": 1134,
+      "starsTotal": 361479,
+      "forks": 30586,
+      "url": "https://github.com/mattpocock/skills",
+      "rank": 8,
+      "date": "2026-12-30",
+      "githubDate": "2026-12-30",
+      "lastUpdated": "2026-12-30T09:13:02.253Z"
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "descriptionZh": "待翻译：The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理"
+      ],
+      "language": "Rust",
+      "starsToday": 561,
+      "starsTotal": 133382,
+      "forks": 8170,
+      "url": "https://github.com/pbakaus/impeccable",
+      "rank": 9,
+      "date": "2026-12-30",
+      "githubDate": "2026-12-30",
+      "lastUpdated": "2026-12-30T09:13:02.253Z"
+    },
+    {
+      "repo": "HeyPuter/everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "descriptionZh": "待翻译：We're rebuilding and open-sourcing the world’s software from scratch.",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "JavaScript",
+      "starsToday": 692,
+      "starsTotal": 18320,
+      "forks": 1738,
+      "url": "https://github.com/HeyPuter/everything",
+      "rank": 10,
+      "date": "2026-12-30",
+      "githubDate": "2026-12-30",
+      "lastUpdated": "2026-12-30T09:13:02.253Z"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "descriptionZh": "待翻译：The agent that grows with you",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理"
+      ],
+      "language": "Python",
+      "starsToday": 390,
+      "starsTotal": 277788,
+      "forks": 63877,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "rank": 11,
+      "date": "2026-12-30",
+      "githubDate": "2026-12-30",
+      "lastUpdated": "2026-12-30T09:13:02.253Z"
+    }
+  ]
+}

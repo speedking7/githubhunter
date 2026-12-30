@@ -5,20 +5,28 @@
     <link>https://githubhunter.example</link>
     <description>每天一份 GitHub Trending 中文精选</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:18:33 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:13:04 GMT</lastBuildDate>
     <item>
       <title>0x0funky/agent-sprite-forge</title>
       <link>https://github.com/0x0funky/agent-sprite-forge</link>
       <guid>https://github.com/0x0funky/agent-sprite-forge</guid>
-      <pubDate>Tue, 29 Dec 2026 09:23:35 GMT</pubDate>
+      <pubDate>Wed, 30 Dec 2026 09:13:02 GMT</pubDate>
       <description>待翻译：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
       <category>AI代理, skills</category>
+    </item>
+    <item>
+      <title>BitterSecurity/Decepticon</title>
+      <link>https://github.com/BitterSecurity/Decepticon</link>
+      <guid>https://github.com/BitterSecurity/Decepticon</guid>
+      <pubDate>Wed, 30 Dec 2026 09:13:02 GMT</pubDate>
+      <description>待翻译：Autonomous Hacking Agent for Red Team</description>
+      <category>AI代理</category>
     </item>
     <item>
       <title>Thysrael/Horizon</title>
       <link>https://github.com/Thysrael/Horizon</link>
       <guid>https://github.com/Thysrael/Horizon</guid>
-      <pubDate>Tue, 29 Dec 2026 09:23:35 GMT</pubDate>
+      <pubDate>Wed, 30 Dec 2026 09:13:02 GMT</pubDate>
       <description>待翻译：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</description>
       <category>其他</category>
     </item>
@@ -26,73 +34,72 @@
       <title>thisnick/agent-wechat</title>
       <link>https://github.com/thisnick/agent-wechat</link>
       <guid>https://github.com/thisnick/agent-wechat</guid>
-      <pubDate>Tue, 29 Dec 2026 09:23:35 GMT</pubDate>
+      <pubDate>Wed, 30 Dec 2026 09:13:02 GMT</pubDate>
       <description>待翻译：Open source WeChat client alternative for desktop, CLI, API &amp;amp; AI agents (OpenClaw) · 开源微信客户端</description>
       <category>SDK/库, AI代理, 开发者工具</category>
     </item>
     <item>
-      <title>BitterSecurity/Decepticon</title>
-      <link>https://github.com/BitterSecurity/Decepticon</link>
-      <guid>https://github.com/BitterSecurity/Decepticon</guid>
-      <pubDate>Tue, 29 Dec 2026 09:23:35 GMT</pubDate>
-      <description>待翻译：Autonomous Hacking Agent for Red Team</description>
-      <category>AI代理</category>
+      <title>shinyobjectz/raea</title>
+      <link>https://github.com/shinyobjectz/raea</link>
+      <guid>https://github.com/shinyobjectz/raea</guid>
+      <pubDate>Wed, 30 Dec 2026 09:13:02 GMT</pubDate>
+      <description>待翻译：Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.</description>
+      <category>开发框架, 可视化</category>
     </item>
     <item>
-      <title>NVIDIA/warp</title>
-      <link>https://github.com/NVIDIA/warp</link>
-      <guid>https://github.com/NVIDIA/warp</guid>
-      <pubDate>Tue, 29 Dec 2026 09:23:35 GMT</pubDate>
-      <description>待翻译：A Python framework for GPU-accelerated simulation, robotics, and machine learning.</description>
-      <category>开发框架, 自动化, 学习资源</category>
-    </item>
-    <item>
-      <title>lusor-ai/lusor</title>
-      <link>https://github.com/lusor-ai/lusor</link>
-      <guid>https://github.com/lusor-ai/lusor</guid>
-      <pubDate>Tue, 29 Dec 2026 09:23:35 GMT</pubDate>
-      <description>待翻译：Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.</description>
-      <category>AI代理, DevOps</category>
-    </item>
-    <item>
-      <title>google/or-tools</title>
-      <link>https://github.com/google/or-tools</link>
-      <guid>https://github.com/google/or-tools</guid>
-      <pubDate>Tue, 29 Dec 2026 09:23:35 GMT</pubDate>
-      <description>待翻译：Google&apos;s Operations Research tools:</description>
-      <category>其他</category>
-    </item>
-    <item>
-      <title>yushui2022/Moltskin-Browser</title>
-      <link>https://github.com/yushui2022/Moltskin-Browser</link>
-      <guid>https://github.com/yushui2022/Moltskin-Browser</guid>
-      <pubDate>Tue, 29 Dec 2026 09:23:35 GMT</pubDate>
-      <description>待翻译：Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp;amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp;amp; MCP).</description>
-      <category>AI代理, harness</category>
+      <title>infiniflow/ragflow</title>
+      <link>https://github.com/infiniflow/ragflow</link>
+      <guid>https://github.com/infiniflow/ragflow</guid>
+      <pubDate>Wed, 30 Dec 2026 09:13:02 GMT</pubDate>
+      <description>待翻译：RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.</description>
+      <category>开发框架, AI代理, RAG, 评估, DevOps, 数据库</category>
     </item>
     <item>
       <title>Panniantong/Agent-Reach</title>
       <link>https://github.com/Panniantong/Agent-Reach</link>
       <guid>https://github.com/Panniantong/Agent-Reach</guid>
-      <pubDate>Tue, 29 Dec 2026 09:23:35 GMT</pubDate>
+      <pubDate>Wed, 30 Dec 2026 09:13:02 GMT</pubDate>
       <description>待翻译：Give your AI agent eyes to see the entire internet. Read &amp;amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</description>
       <category>AI代理, 开发者工具</category>
     </item>
     <item>
-      <title>opendatalab/MinerU</title>
-      <link>https://github.com/opendatalab/MinerU</link>
-      <guid>https://github.com/opendatalab/MinerU</guid>
-      <pubDate>Tue, 29 Dec 2026 09:23:35 GMT</pubDate>
-      <description>待翻译：Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</description>
-      <category>AI代理, 模型/LLM, 自动化</category>
+      <title>mattpocock/skills</title>
+      <link>https://github.com/mattpocock/skills</link>
+      <guid>https://github.com/mattpocock/skills</guid>
+      <pubDate>Wed, 30 Dec 2026 09:13:02 GMT</pubDate>
+      <description>待翻译：Skills for Real Engineers. Straight from my .agents directory.</description>
+      <category>开发框架, AI代理, skills</category>
     </item>
     <item>
-      <title>sergebulaev/linkedin-skills</title>
-      <link>https://github.com/sergebulaev/linkedin-skills</link>
-      <guid>https://github.com/sergebulaev/linkedin-skills</guid>
-      <pubDate>Tue, 29 Dec 2026 09:23:35 GMT</pubDate>
-      <description>待翻译：Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.</description>
-      <category>开发框架, skills</category>
+      <title>pbakaus/impeccable</title>
+      <link>https://github.com/pbakaus/impeccable</link>
+      <guid>https://github.com/pbakaus/impeccable</guid>
+      <pubDate>Wed, 30 Dec 2026 09:13:02 GMT</pubDate>
+      <description>待翻译：The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</description>
+      <category>AI代理</category>
+    </item>
+    <item>
+      <title>HeyPuter/everything</title>
+      <link>https://github.com/HeyPuter/everything</link>
+      <guid>https://github.com/HeyPuter/everything</guid>
+      <pubDate>Wed, 30 Dec 2026 09:13:02 GMT</pubDate>
+      <description>待翻译：We&apos;re rebuilding and open-sourcing the world’s software from scratch.</description>
+      <category>其他</category>
+    </item>
+    <item>
+      <title>NousResearch/hermes-agent</title>
+      <link>https://github.com/NousResearch/hermes-agent</link>
+      <guid>https://github.com/NousResearch/hermes-agent</guid>
+      <pubDate>Wed, 30 Dec 2026 09:13:02 GMT</pubDate>
+      <description>待翻译：The agent that grows with you</description>
+      <category>AI代理</category>
+    </item>
+    <item>
+      <title>GitHub 热门日报 · 11 个项目</title>
+      <link>https://githubhunter.example/data/issues/2026-12-30.json</link>
+      <guid>https://githubhunter.example/data/issues/2026-12-30.json</guid>
+      <pubDate>Wed, 30 Dec 2026 09:13:02 GMT</pubDate>
+      <description>GitHub 热门日报 · 11 个项目</description>
     </item>
     <item>
       <title>GitHub 热门日报 · 11 个项目</title>

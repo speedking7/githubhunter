@@ -1,14 +1,14 @@
 {
   "meta": {
-    "date": "2026-12-29",
-    "githubDate": "2026-12-29",
-    "lastUpdated": "2026-12-29T09:23:35.346Z",
+    "date": "2026-12-30",
+    "githubDate": "2026-12-30",
+    "lastUpdated": "2026-12-30T09:13:02.253Z",
     "status": "live",
     "source": "github-trending-html",
     "timezone": "UTC",
     "issues": [
       {
-        "day": "29",
+        "day": "30",
         "title": "GitHub 热门日报 · 11 个项目"
       }
     ]
@@ -24,14 +24,32 @@
         "skills"
       ],
       "language": "Python",
-      "starsToday": 1492,
-      "starsTotal": 11769,
-      "forks": 979,
+      "starsToday": 2086,
+      "starsTotal": 14018,
+      "forks": 1132,
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "rank": 1,
-      "date": "2026-12-29",
-      "githubDate": "2026-12-29",
-      "lastUpdated": "2026-12-29T09:23:35.346Z"
+      "date": "2026-12-30",
+      "githubDate": "2026-12-30",
+      "lastUpdated": "2026-12-30T09:13:02.253Z"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "descriptionZh": "待翻译：Autonomous Hacking Agent for Red Team",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理"
+      ],
+      "language": "Python",
+      "starsToday": 2508,
+      "starsTotal": 31061,
+      "forks": 5456,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "rank": 2,
+      "date": "2026-12-30",
+      "githubDate": "2026-12-30",
+      "lastUpdated": "2026-12-30T09:13:02.253Z"
     },
     {
       "repo": "Thysrael/Horizon",
@@ -42,14 +60,14 @@
         "其他"
       ],
       "language": "Python",
-      "starsToday": 1853,
-      "starsTotal": 23142,
-      "forks": 3008,
+      "starsToday": 1197,
+      "starsTotal": 24260,
+      "forks": 3126,
       "url": "https://github.com/Thysrael/Horizon",
-      "rank": 2,
-      "date": "2026-12-29",
-      "githubDate": "2026-12-29",
-      "lastUpdated": "2026-12-29T09:23:35.346Z"
+      "rank": 3,
+      "date": "2026-12-30",
+      "githubDate": "2026-12-30",
+      "lastUpdated": "2026-12-30T09:13:02.253Z"
     },
     {
       "repo": "thisnick/agent-wechat",
@@ -62,108 +80,56 @@
         "开发者工具"
       ],
       "language": "Rust",
-      "starsToday": 841,
-      "starsTotal": 4541,
-      "forks": 1939,
+      "starsToday": 1877,
+      "starsTotal": 5624,
+      "forks": 2253,
       "url": "https://github.com/thisnick/agent-wechat",
-      "rank": 3,
-      "date": "2026-12-29",
-      "githubDate": "2026-12-29",
-      "lastUpdated": "2026-12-29T09:23:35.346Z"
-    },
-    {
-      "repo": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "descriptionZh": "待翻译：Autonomous Hacking Agent for Red Team",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理"
-      ],
-      "language": "Python",
-      "starsToday": 1546,
-      "starsTotal": 29018,
-      "forks": 5113,
-      "url": "https://github.com/BitterSecurity/Decepticon",
       "rank": 4,
-      "date": "2026-12-29",
-      "githubDate": "2026-12-29",
-      "lastUpdated": "2026-12-29T09:23:35.346Z"
+      "date": "2026-12-30",
+      "githubDate": "2026-12-30",
+      "lastUpdated": "2026-12-30T09:13:02.253Z"
     },
     {
-      "repo": "NVIDIA/warp",
-      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "descriptionZh": "待翻译：A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "repo": "shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "descriptionZh": "待翻译：Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "readmeSummary": "",
       "tags": [
         "开发框架",
-        "自动化",
-        "学习资源"
-      ],
-      "language": "Python",
-      "starsToday": 680,
-      "starsTotal": 8888,
-      "forks": 876,
-      "url": "https://github.com/NVIDIA/warp",
-      "rank": 5,
-      "date": "2026-12-29",
-      "githubDate": "2026-12-29",
-      "lastUpdated": "2026-12-29T09:23:35.346Z"
-    },
-    {
-      "repo": "lusor-ai/lusor",
-      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-      "descriptionZh": "待翻译：Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理",
-        "DevOps"
+        "可视化"
       ],
       "language": "TypeScript",
-      "starsToday": 920,
-      "starsTotal": 2945,
-      "forks": 421,
-      "url": "https://github.com/lusor-ai/lusor",
-      "rank": 6,
-      "date": "2026-12-29",
-      "githubDate": "2026-12-29",
-      "lastUpdated": "2026-12-29T09:23:35.346Z"
+      "starsToday": 295,
+      "starsTotal": 8491,
+      "forks": 625,
+      "url": "https://github.com/shinyobjectz/raea",
+      "rank": 5,
+      "date": "2026-12-30",
+      "githubDate": "2026-12-30",
+      "lastUpdated": "2026-12-30T09:13:02.253Z"
     },
     {
-      "repo": "google/or-tools",
-      "description": "Google's Operations Research tools:",
-      "descriptionZh": "待翻译：Google's Operations Research tools:",
+      "repo": "infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "descriptionZh": "待翻译：RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "readmeSummary": "",
       "tags": [
-        "其他"
-      ],
-      "language": "C++",
-      "starsToday": 605,
-      "starsTotal": 16779,
-      "forks": 2805,
-      "url": "https://github.com/google/or-tools",
-      "rank": 7,
-      "date": "2026-12-29",
-      "githubDate": "2026-12-29",
-      "lastUpdated": "2026-12-29T09:23:35.346Z"
-    },
-    {
-      "repo": "yushui2022/Moltskin-Browser",
-      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).",
-      "descriptionZh": "待翻译：Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).",
-      "readmeSummary": "",
-      "tags": [
+        "开发框架",
         "AI代理",
-        "harness"
+        "RAG",
+        "评估",
+        "DevOps",
+        "数据库"
       ],
-      "language": "Python",
-      "starsToday": 532,
-      "starsTotal": 1947,
-      "forks": 298,
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "rank": 8,
-      "date": "2026-12-29",
-      "githubDate": "2026-12-29",
-      "lastUpdated": "2026-12-29T09:23:35.346Z"
+      "language": "Go",
+      "starsToday": 280,
+      "starsTotal": 96924,
+      "forks": 11882,
+      "url": "https://github.com/infiniflow/ragflow",
+      "rank": 6,
+      "date": "2026-12-30",
+      "githubDate": "2026-12-30",
+      "lastUpdated": "2026-12-30T09:13:02.253Z"
     },
     {
       "repo": "Panniantong/Agent-Reach",
@@ -175,53 +141,88 @@
         "开发者工具"
       ],
       "language": "Python",
-      "starsToday": 2232,
-      "starsTotal": 129375,
-      "forks": 11635,
+      "starsToday": 1676,
+      "starsTotal": 130850,
+      "forks": 11726,
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "rank": 9,
-      "date": "2026-12-29",
-      "githubDate": "2026-12-29",
-      "lastUpdated": "2026-12-29T09:23:35.346Z"
+      "rank": 7,
+      "date": "2026-12-30",
+      "githubDate": "2026-12-30",
+      "lastUpdated": "2026-12-30T09:13:02.253Z"
     },
     {
-      "repo": "opendatalab/MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "descriptionZh": "待翻译：Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理",
-        "模型/LLM",
-        "自动化"
-      ],
-      "language": "Python",
-      "starsToday": 1071,
-      "starsTotal": 88791,
-      "forks": 7184,
-      "url": "https://github.com/opendatalab/MinerU",
-      "rank": 10,
-      "date": "2026-12-29",
-      "githubDate": "2026-12-29",
-      "lastUpdated": "2026-12-29T09:23:35.346Z"
-    },
-    {
-      "repo": "sergebulaev/linkedin-skills",
-      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "descriptionZh": "待翻译：Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "repo": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "descriptionZh": "待翻译：Skills for Real Engineers. Straight from my .agents directory.",
       "readmeSummary": "",
       "tags": [
         "开发框架",
+        "AI代理",
         "skills"
       ],
+      "language": "Shell",
+      "starsToday": 1134,
+      "starsTotal": 361479,
+      "forks": 30586,
+      "url": "https://github.com/mattpocock/skills",
+      "rank": 8,
+      "date": "2026-12-30",
+      "githubDate": "2026-12-30",
+      "lastUpdated": "2026-12-30T09:13:02.253Z"
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "descriptionZh": "待翻译：The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理"
+      ],
+      "language": "Rust",
+      "starsToday": 561,
+      "starsTotal": 133382,
+      "forks": 8170,
+      "url": "https://github.com/pbakaus/impeccable",
+      "rank": 9,
+      "date": "2026-12-30",
+      "githubDate": "2026-12-30",
+      "lastUpdated": "2026-12-30T09:13:02.253Z"
+    },
+    {
+      "repo": "HeyPuter/everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "descriptionZh": "待翻译：We're rebuilding and open-sourcing the world’s software from scratch.",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "JavaScript",
+      "starsToday": 692,
+      "starsTotal": 18320,
+      "forks": 1738,
+      "url": "https://github.com/HeyPuter/everything",
+      "rank": 10,
+      "date": "2026-12-30",
+      "githubDate": "2026-12-30",
+      "lastUpdated": "2026-12-30T09:13:02.253Z"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "descriptionZh": "待翻译：The agent that grows with you",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理"
+      ],
       "language": "Python",
-      "starsToday": 910,
-      "starsTotal": 9240,
-      "forks": 1208,
-      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "starsToday": 390,
+      "starsTotal": 277788,
+      "forks": 63877,
+      "url": "https://github.com/NousResearch/hermes-agent",
       "rank": 11,
-      "date": "2026-12-29",
-      "githubDate": "2026-12-29",
-      "lastUpdated": "2026-12-29T09:23:35.346Z"
+      "date": "2026-12-30",
+      "githubDate": "2026-12-30",
+      "lastUpdated": "2026-12-30T09:13:02.253Z"
     }
   ]
 }
