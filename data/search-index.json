@@ -30058,5 +30058,182 @@
     ],
     "date": "2026-12-30",
     "url": "https://github.com/NousResearch/hermes-agent"
+  },
+  {
+    "repo": "cursor/plugins",
+    "description": "Cursor plugin specification and official plugins",
+    "descriptionZh": "待翻译：Cursor plugin specification and official plugins",
+    "tags": [
+      "编辑器插件"
+    ],
+    "date": "2026-12-31",
+    "url": "https://github.com/cursor/plugins"
+  },
+  {
+    "repo": "0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "descriptionZh": "待翻译：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "tags": [
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-31",
+    "url": "https://github.com/0x0funky/agent-sprite-forge"
+  },
+  {
+    "repo": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "descriptionZh": "待翻译：Skills for Real Engineers. Straight from my .agents directory.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-31",
+    "url": "https://github.com/mattpocock/skills"
+  },
+  {
+    "repo": "OpenBMB/VoxCPM",
+    "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+    "descriptionZh": "待翻译：VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-31",
+    "url": "https://github.com/OpenBMB/VoxCPM"
+  },
+  {
+    "repo": "pbakaus/impeccable",
+    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "descriptionZh": "待翻译：The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-31",
+    "url": "https://github.com/pbakaus/impeccable"
+  },
+  {
+    "repo": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "descriptionZh": "待翻译：Autonomous Hacking Agent for Red Team",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-31",
+    "url": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+    "repo": "infiniflow/ragflow",
+    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "descriptionZh": "待翻译：RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "RAG",
+      "评估",
+      "DevOps",
+      "数据库"
+    ],
+    "date": "2026-12-31",
+    "url": "https://github.com/infiniflow/ragflow"
+  },
+  {
+    "repo": "thisnick/agent-wechat",
+    "description": "Paused. Updates: thisnick.me/updates",
+    "descriptionZh": "待翻译：Paused. Updates: thisnick.me/updates",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-31",
+    "url": "https://github.com/thisnick/agent-wechat"
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+    "descriptionZh": "待翻译：Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-31",
+    "url": "https://github.com/coreyhaines31/marketingskills"
+  },
+  {
+    "repo": "opendatalab/MinerU",
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "descriptionZh": "待翻译：Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "tags": [
+      "AI代理",
+      "模型/LLM",
+      "自动化"
+    ],
+    "date": "2026-12-31",
+    "url": "https://github.com/opendatalab/MinerU"
+  },
+  {
+    "repo": "firecrawl/firecrawl",
+    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "descriptionZh": "待翻译：Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "DevOps"
+    ],
+    "date": "2026-12-31",
+    "url": "https://github.com/firecrawl/firecrawl"
+  },
+  {
+    "repo": "obra/superpowers",
+    "description": "An agentic skills framework &amp; software development methodology that works.",
+    "descriptionZh": "待翻译：An agentic skills framework &amp; software development methodology that works.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "skills"
+    ],
+    "date": "2026-12-31",
+    "url": "https://github.com/obra/superpowers"
+  },
+  {
+    "repo": "physicsdolphin/nv-uefi-unlocker",
+    "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.",
+    "descriptionZh": "待翻译：UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-31",
+    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+  },
+  {
+    "repo": "yushui2022/Moltskin-Browser",
+    "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).",
+    "descriptionZh": "待翻译：Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).",
+    "tags": [
+      "AI代理",
+      "harness"
+    ],
+    "date": "2026-12-31",
+    "url": "https://github.com/yushui2022/Moltskin-Browser"
+  },
+  {
+    "repo": "NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "descriptionZh": "待翻译：The agent that grows with you",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2026-12-31",
+    "url": "https://github.com/NousResearch/hermes-agent"
+  },
+  {
+    "repo": "togg53192-cmd/jailbreaks",
+    "description": "LIST OF ALL MY JAILBREAKS",
+    "descriptionZh": "待翻译：LIST OF ALL MY JAILBREAKS",
+    "tags": [
+      "其他"
+    ],
+    "date": "2026-12-31",
+    "url": "https://github.com/togg53192-cmd/jailbreaks"
   }
 ]

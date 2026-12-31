@@ -1,0 +1,323 @@
+{
+  "meta": {
+    "date": "2026-12-31",
+    "githubDate": "2026-12-31",
+    "lastUpdated": "2026-12-31T09:15:20.241Z",
+    "status": "live",
+    "source": "github-trending-html",
+    "timezone": "UTC",
+    "issues": [
+      {
+        "day": "31",
+        "title": "GitHub 热门日报 · 16 个项目"
+      }
+    ]
+  },
+  "products": [
+    {
+      "repo": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "descriptionZh": "待翻译：Cursor plugin specification and official plugins",
+      "readmeSummary": "",
+      "tags": [
+        "编辑器插件"
+      ],
+      "language": "TypeScript",
+      "starsToday": 2574,
+      "starsTotal": 33495,
+      "forks": 3558,
+      "url": "https://github.com/cursor/plugins",
+      "rank": 1,
+      "date": "2026-12-31",
+      "githubDate": "2026-12-31",
+      "lastUpdated": "2026-12-31T09:15:20.241Z"
+    },
+    {
+      "repo": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "descriptionZh": "待翻译：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理",
+        "skills"
+      ],
+      "language": "Python",
+      "starsToday": 2326,
+      "starsTotal": 15331,
+      "forks": 1234,
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "rank": 2,
+      "date": "2026-12-31",
+      "githubDate": "2026-12-31",
+      "lastUpdated": "2026-12-31T09:15:20.241Z"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "descriptionZh": "待翻译：Skills for Real Engineers. Straight from my .agents directory.",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "AI代理",
+        "skills"
+      ],
+      "language": "Shell",
+      "starsToday": 1689,
+      "starsTotal": 362917,
+      "forks": 30686,
+      "url": "https://github.com/mattpocock/skills",
+      "rank": 3,
+      "date": "2026-12-31",
+      "githubDate": "2026-12-31",
+      "lastUpdated": "2026-12-31T09:15:20.241Z"
+    },
+    {
+      "repo": "OpenBMB/VoxCPM",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "descriptionZh": "待翻译：VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "Python",
+      "starsToday": 495,
+      "starsTotal": 47014,
+      "forks": 5308,
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "rank": 4,
+      "date": "2026-12-31",
+      "githubDate": "2026-12-31",
+      "lastUpdated": "2026-12-31T09:15:20.241Z"
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "descriptionZh": "待翻译：The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理"
+      ],
+      "language": "Rust",
+      "starsToday": 1065,
+      "starsTotal": 134377,
+      "forks": 8221,
+      "url": "https://github.com/pbakaus/impeccable",
+      "rank": 5,
+      "date": "2026-12-31",
+      "githubDate": "2026-12-31",
+      "lastUpdated": "2026-12-31T09:15:20.241Z"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "descriptionZh": "待翻译：Autonomous Hacking Agent for Red Team",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理"
+      ],
+      "language": "Python",
+      "starsToday": 2052,
+      "starsTotal": 32595,
+      "forks": 5730,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "rank": 6,
+      "date": "2026-12-31",
+      "githubDate": "2026-12-31",
+      "lastUpdated": "2026-12-31T09:15:20.241Z"
+    },
+    {
+      "repo": "infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "descriptionZh": "待翻译：RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "AI代理",
+        "RAG",
+        "评估",
+        "DevOps",
+        "数据库"
+      ],
+      "language": "Go",
+      "starsToday": 635,
+      "starsTotal": 97402,
+      "forks": 11937,
+      "url": "https://github.com/infiniflow/ragflow",
+      "rank": 7,
+      "date": "2026-12-31",
+      "githubDate": "2026-12-31",
+      "lastUpdated": "2026-12-31T09:15:20.241Z"
+    },
+    {
+      "repo": "thisnick/agent-wechat",
+      "description": "Paused. Updates: thisnick.me/updates",
+      "descriptionZh": "待翻译：Paused. Updates: thisnick.me/updates",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "HTML",
+      "starsToday": 1024,
+      "starsTotal": 5824,
+      "forks": 2355,
+      "url": "https://github.com/thisnick/agent-wechat",
+      "rank": 8,
+      "date": "2026-12-31",
+      "githubDate": "2026-12-31",
+      "lastUpdated": "2026-12-31T09:15:20.241Z"
+    },
+    {
+      "repo": "coreyhaines31/marketingskills",
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "descriptionZh": "待翻译：Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "AI代理",
+        "skills"
+      ],
+      "language": "JavaScript",
+      "starsToday": 313,
+      "starsTotal": 70223,
+      "forks": 10512,
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "rank": 9,
+      "date": "2026-12-31",
+      "githubDate": "2026-12-31",
+      "lastUpdated": "2026-12-31T09:15:20.241Z"
+    },
+    {
+      "repo": "opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "descriptionZh": "待翻译：Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理",
+        "模型/LLM",
+        "自动化"
+      ],
+      "language": "Python",
+      "starsToday": 403,
+      "starsTotal": 90114,
+      "forks": 7249,
+      "url": "https://github.com/opendatalab/MinerU",
+      "rank": 10,
+      "date": "2026-12-31",
+      "githubDate": "2026-12-31",
+      "lastUpdated": "2026-12-31T09:15:20.241Z"
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "descriptionZh": "待翻译：Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "AI代理",
+        "DevOps"
+      ],
+      "language": "TypeScript",
+      "starsToday": 515,
+      "starsTotal": 226785,
+      "forks": 11825,
+      "url": "https://github.com/firecrawl/firecrawl",
+      "rank": 11,
+      "date": "2026-12-31",
+      "githubDate": "2026-12-31",
+      "lastUpdated": "2026-12-31T09:15:20.241Z"
+    },
+    {
+      "repo": "obra/superpowers",
+      "description": "An agentic skills framework &amp; software development methodology that works.",
+      "descriptionZh": "待翻译：An agentic skills framework &amp; software development methodology that works.",
+      "readmeSummary": "",
+      "tags": [
+        "开发框架",
+        "AI代理",
+        "skills"
+      ],
+      "language": "Shell",
+      "starsToday": 541,
+      "starsTotal": 346362,
+      "forks": 30680,
+      "url": "https://github.com/obra/superpowers",
+      "rank": 12,
+      "date": "2026-12-31",
+      "githubDate": "2026-12-31",
+      "lastUpdated": "2026-12-31T09:15:20.241Z"
+    },
+    {
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.",
+      "descriptionZh": "待翻译：UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "Rust",
+      "starsToday": 1170,
+      "starsTotal": 6624,
+      "forks": 490,
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "rank": 13,
+      "date": "2026-12-31",
+      "githubDate": "2026-12-31",
+      "lastUpdated": "2026-12-31T09:15:20.241Z"
+    },
+    {
+      "repo": "yushui2022/Moltskin-Browser",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).",
+      "descriptionZh": "待翻译：Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理",
+        "harness"
+      ],
+      "language": "Python",
+      "starsToday": 520,
+      "starsTotal": 3030,
+      "forks": 445,
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "rank": 14,
+      "date": "2026-12-31",
+      "githubDate": "2026-12-31",
+      "lastUpdated": "2026-12-31T09:15:20.241Z"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "descriptionZh": "待翻译：The agent that grows with you",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理"
+      ],
+      "language": "Python",
+      "starsToday": 776,
+      "starsTotal": 278435,
+      "forks": 63984,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "rank": 15,
+      "date": "2026-12-31",
+      "githubDate": "2026-12-31",
+      "lastUpdated": "2026-12-31T09:15:20.241Z"
+    },
+    {
+      "repo": "togg53192-cmd/jailbreaks",
+      "description": "LIST OF ALL MY JAILBREAKS",
+      "descriptionZh": "待翻译：LIST OF ALL MY JAILBREAKS",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "",
+      "starsToday": 1164,
+      "starsTotal": 33457,
+      "forks": 6880,
+      "url": "https://github.com/togg53192-cmd/jailbreaks",
+      "rank": 16,
+      "date": "2026-12-31",
+      "githubDate": "2026-12-31",
+      "lastUpdated": "2026-12-31T09:15:20.241Z"
+    }
+  ]
+}
