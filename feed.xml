@@ -5,20 +5,12 @@
     <link>https://githubhunter.example</link>
     <description>每天一份 GitHub Trending 中文精选</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:07:50 GMT</lastBuildDate>
-    <item>
-      <title>cursor/plugins</title>
-      <link>https://github.com/cursor/plugins</link>
-      <guid>https://github.com/cursor/plugins</guid>
-      <pubDate>Thu, 31 Dec 2026 09:15:20 GMT</pubDate>
-      <description>待翻译：Cursor plugin specification and official plugins</description>
-      <category>编辑器插件</category>
-    </item>
+    <lastBuildDate>Fri, 01 Jan 2027 09:37:56 GMT</lastBuildDate>
     <item>
       <title>0x0funky/agent-sprite-forge</title>
       <link>https://github.com/0x0funky/agent-sprite-forge</link>
       <guid>https://github.com/0x0funky/agent-sprite-forge</guid>
-      <pubDate>Thu, 31 Dec 2026 09:15:20 GMT</pubDate>
+      <pubDate>Fri, 01 Jan 2027 09:37:55 GMT</pubDate>
       <description>待翻译：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
       <category>AI代理, skills</category>
     </item>
@@ -26,113 +18,88 @@
       <title>mattpocock/skills</title>
       <link>https://github.com/mattpocock/skills</link>
       <guid>https://github.com/mattpocock/skills</guid>
-      <pubDate>Thu, 31 Dec 2026 09:15:20 GMT</pubDate>
+      <pubDate>Fri, 01 Jan 2027 09:37:55 GMT</pubDate>
       <description>待翻译：Skills for Real Engineers. Straight from my .agents directory.</description>
       <category>开发框架, AI代理, skills</category>
     </item>
     <item>
-      <title>OpenBMB/VoxCPM</title>
-      <link>https://github.com/OpenBMB/VoxCPM</link>
-      <guid>https://github.com/OpenBMB/VoxCPM</guid>
-      <pubDate>Thu, 31 Dec 2026 09:15:20 GMT</pubDate>
-      <description>待翻译：VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning</description>
+      <title>KeygraphHQ/shannon</title>
+      <link>https://github.com/KeygraphHQ/shannon</link>
+      <guid>https://github.com/KeygraphHQ/shannon</guid>
+      <pubDate>Fri, 01 Jan 2027 09:37:55 GMT</pubDate>
+      <description>待翻译：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</description>
       <category>其他</category>
-    </item>
-    <item>
-      <title>pbakaus/impeccable</title>
-      <link>https://github.com/pbakaus/impeccable</link>
-      <guid>https://github.com/pbakaus/impeccable</guid>
-      <pubDate>Thu, 31 Dec 2026 09:15:20 GMT</pubDate>
-      <description>待翻译：The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</description>
-      <category>AI代理</category>
-    </item>
-    <item>
-      <title>BitterSecurity/Decepticon</title>
-      <link>https://github.com/BitterSecurity/Decepticon</link>
-      <guid>https://github.com/BitterSecurity/Decepticon</guid>
-      <pubDate>Thu, 31 Dec 2026 09:15:20 GMT</pubDate>
-      <description>待翻译：Autonomous Hacking Agent for Red Team</description>
-      <category>AI代理</category>
-    </item>
-    <item>
-      <title>infiniflow/ragflow</title>
-      <link>https://github.com/infiniflow/ragflow</link>
-      <guid>https://github.com/infiniflow/ragflow</guid>
-      <pubDate>Thu, 31 Dec 2026 09:15:20 GMT</pubDate>
-      <description>待翻译：RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.</description>
-      <category>开发框架, AI代理, RAG, 评估, DevOps, 数据库</category>
-    </item>
-    <item>
-      <title>thisnick/agent-wechat</title>
-      <link>https://github.com/thisnick/agent-wechat</link>
-      <guid>https://github.com/thisnick/agent-wechat</guid>
-      <pubDate>Thu, 31 Dec 2026 09:15:20 GMT</pubDate>
-      <description>待翻译：Paused. Updates: thisnick.me/updates</description>
-      <category>其他</category>
-    </item>
-    <item>
-      <title>coreyhaines31/marketingskills</title>
-      <link>https://github.com/coreyhaines31/marketingskills</link>
-      <guid>https://github.com/coreyhaines31/marketingskills</guid>
-      <pubDate>Thu, 31 Dec 2026 09:15:20 GMT</pubDate>
-      <description>待翻译：Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.</description>
-      <category>开发框架, AI代理, skills</category>
     </item>
     <item>
       <title>opendatalab/MinerU</title>
       <link>https://github.com/opendatalab/MinerU</link>
       <guid>https://github.com/opendatalab/MinerU</guid>
-      <pubDate>Thu, 31 Dec 2026 09:15:20 GMT</pubDate>
+      <pubDate>Fri, 01 Jan 2027 09:37:55 GMT</pubDate>
       <description>待翻译：Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</description>
       <category>AI代理, 模型/LLM, 自动化</category>
+    </item>
+    <item>
+      <title>soxoj/maigret</title>
+      <link>https://github.com/soxoj/maigret</link>
+      <guid>https://github.com/soxoj/maigret</guid>
+      <pubDate>Fri, 01 Jan 2027 09:37:55 GMT</pubDate>
+      <description>待翻译：🕵️‍♂️ Collect a dossier on a person by username from 30K websites</description>
+      <category>其他</category>
     </item>
     <item>
       <title>firecrawl/firecrawl</title>
       <link>https://github.com/firecrawl/firecrawl</link>
       <guid>https://github.com/firecrawl/firecrawl</guid>
-      <pubDate>Thu, 31 Dec 2026 09:15:20 GMT</pubDate>
+      <pubDate>Fri, 01 Jan 2027 09:37:55 GMT</pubDate>
       <description>待翻译：Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</description>
       <category>开发框架, AI代理, DevOps</category>
     </item>
     <item>
-      <title>obra/superpowers</title>
-      <link>https://github.com/obra/superpowers</link>
-      <guid>https://github.com/obra/superpowers</guid>
-      <pubDate>Thu, 31 Dec 2026 09:15:20 GMT</pubDate>
-      <description>待翻译：An agentic skills framework &amp;amp; software development methodology that works.</description>
-      <category>开发框架, AI代理, skills</category>
+      <title>shinyobjectz/raea</title>
+      <link>https://github.com/shinyobjectz/raea</link>
+      <guid>https://github.com/shinyobjectz/raea</guid>
+      <pubDate>Fri, 01 Jan 2027 09:37:55 GMT</pubDate>
+      <description>待翻译：Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.</description>
+      <category>开发框架, 可视化</category>
+    </item>
+    <item>
+      <title>hatchet-dev/hatchet</title>
+      <link>https://github.com/hatchet-dev/hatchet</link>
+      <guid>https://github.com/hatchet-dev/hatchet</guid>
+      <pubDate>Fri, 01 Jan 2027 09:37:55 GMT</pubDate>
+      <description>待翻译：🪓 An orchestration engine for background tasks, AI agents, and durable workflows</description>
+      <category>开发框架, AI代理, 自动化</category>
+    </item>
+    <item>
+      <title>bytedance/deer-flow</title>
+      <link>https://github.com/bytedance/deer-flow</link>
+      <guid>https://github.com/bytedance/deer-flow</guid>
+      <pubDate>Fri, 01 Jan 2027 09:37:55 GMT</pubDate>
+      <description>待翻译：An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.</description>
+      <category>AI代理, RAG, skills, harness</category>
     </item>
     <item>
       <title>physicsdolphin/nv-uefi-unlocker</title>
       <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
       <guid>https://github.com/physicsdolphin/nv-uefi-unlocker</guid>
-      <pubDate>Thu, 31 Dec 2026 09:15:20 GMT</pubDate>
+      <pubDate>Fri, 01 Jan 2027 09:37:55 GMT</pubDate>
       <description>待翻译：UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&amp;gt; FWSEC/WPR2 -&amp;gt; signed Booter -&amp;gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp;amp; GTX 16 Series.</description>
       <category>其他</category>
     </item>
     <item>
-      <title>yushui2022/Moltskin-Browser</title>
-      <link>https://github.com/yushui2022/Moltskin-Browser</link>
-      <guid>https://github.com/yushui2022/Moltskin-Browser</guid>
-      <pubDate>Thu, 31 Dec 2026 09:15:20 GMT</pubDate>
-      <description>待翻译：Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp;amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp;amp; MCP).</description>
-      <category>AI代理, harness</category>
-    </item>
-    <item>
-      <title>NousResearch/hermes-agent</title>
-      <link>https://github.com/NousResearch/hermes-agent</link>
-      <guid>https://github.com/NousResearch/hermes-agent</guid>
-      <pubDate>Thu, 31 Dec 2026 09:15:20 GMT</pubDate>
-      <description>待翻译：The agent that grows with you</description>
-      <category>AI代理</category>
-    </item>
-    <item>
-      <title>togg53192-cmd/jailbreaks</title>
-      <link>https://github.com/togg53192-cmd/jailbreaks</link>
-      <guid>https://github.com/togg53192-cmd/jailbreaks</guid>
-      <pubDate>Thu, 31 Dec 2026 09:15:20 GMT</pubDate>
-      <description>待翻译：LIST OF ALL MY JAILBREAKS</description>
+      <title>OpenBMB/MiniCPM-o</title>
+      <link>https://github.com/OpenBMB/MiniCPM-o</link>
+      <guid>https://github.com/OpenBMB/MiniCPM-o</guid>
+      <pubDate>Fri, 01 Jan 2027 09:37:55 GMT</pubDate>
+      <description>待翻译：See, listen, and speak while thinking and acting.</description>
       <category>其他</category>
+    </item>
+    <item>
+      <title>GitHub 热门日报 · 11 个项目</title>
+      <link>https://githubhunter.example/data/issues/2027-01-01.json</link>
+      <guid>https://githubhunter.example/data/issues/2027-01-01.json</guid>
+      <pubDate>Fri, 01 Jan 2027 09:37:55 GMT</pubDate>
+      <description>GitHub 热门日报 · 11 个项目</description>
     </item>
     <item>
       <title>GitHub 热门日报 · 16 个项目</title>
