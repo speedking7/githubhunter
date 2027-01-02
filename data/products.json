@@ -1,37 +1,36 @@
 {
   "meta": {
-    "date": "2027-01-01",
-    "githubDate": "2027-01-01",
-    "lastUpdated": "2027-01-01T09:37:55.486Z",
+    "date": "2027-01-02",
+    "githubDate": "2027-01-02",
+    "lastUpdated": "2027-01-02T08:59:34.678Z",
     "status": "live",
     "source": "github-trending-html",
     "timezone": "UTC",
     "issues": [
       {
-        "day": "01",
-        "title": "GitHub 热门日报 · 11 个项目"
+        "day": "02",
+        "title": "GitHub 热门日报 · 15 个项目"
       }
     ]
   },
   "products": [
     {
-      "repo": "0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "descriptionZh": "待翻译：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.",
+      "descriptionZh": "待翻译：UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.",
       "readmeSummary": "",
       "tags": [
-        "AI代理",
-        "skills"
+        "其他"
       ],
-      "language": "Python",
-      "starsToday": 1260,
-      "starsTotal": 16289,
-      "forks": 1322,
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "language": "Rust",
+      "starsToday": 1564,
+      "starsTotal": 10147,
+      "forks": 673,
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
       "rank": 1,
-      "date": "2027-01-01",
-      "githubDate": "2027-01-01",
-      "lastUpdated": "2027-01-01T09:37:55.486Z"
+      "date": "2027-01-02",
+      "githubDate": "2027-01-02",
+      "lastUpdated": "2027-01-02T08:59:34.678Z"
     },
     {
       "repo": "mattpocock/skills",
@@ -44,70 +43,14 @@
         "skills"
       ],
       "language": "Shell",
-      "starsToday": 1489,
-      "starsTotal": 363952,
-      "forks": 30787,
+      "starsToday": 1051,
+      "starsTotal": 365338,
+      "forks": 30881,
       "url": "https://github.com/mattpocock/skills",
       "rank": 2,
-      "date": "2027-01-01",
-      "githubDate": "2027-01-01",
-      "lastUpdated": "2027-01-01T09:37:55.486Z"
-    },
-    {
-      "repo": "KeygraphHQ/shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "descriptionZh": "待翻译：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "readmeSummary": "",
-      "tags": [
-        "其他"
-      ],
-      "language": "TypeScript",
-      "starsToday": 207,
-      "starsTotal": 56155,
-      "forks": 6625,
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "rank": 3,
-      "date": "2027-01-01",
-      "githubDate": "2027-01-01",
-      "lastUpdated": "2027-01-01T09:37:55.486Z"
-    },
-    {
-      "repo": "opendatalab/MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "descriptionZh": "待翻译：Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "readmeSummary": "",
-      "tags": [
-        "AI代理",
-        "模型/LLM",
-        "自动化"
-      ],
-      "language": "Python",
-      "starsToday": 968,
-      "starsTotal": 90827,
-      "forks": 7293,
-      "url": "https://github.com/opendatalab/MinerU",
-      "rank": 4,
-      "date": "2027-01-01",
-      "githubDate": "2027-01-01",
-      "lastUpdated": "2027-01-01T09:37:55.486Z"
-    },
-    {
-      "repo": "soxoj/maigret",
-      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
-      "descriptionZh": "待翻译：🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
-      "readmeSummary": "",
-      "tags": [
-        "其他"
-      ],
-      "language": "Python",
-      "starsToday": 152,
-      "starsTotal": 43198,
-      "forks": 3597,
-      "url": "https://github.com/soxoj/maigret",
-      "rank": 5,
-      "date": "2027-01-01",
-      "githubDate": "2027-01-01",
-      "lastUpdated": "2027-01-01T09:37:55.486Z"
+      "date": "2027-01-02",
+      "githubDate": "2027-01-02",
+      "lastUpdated": "2027-01-02T08:59:34.678Z"
     },
     {
       "repo": "firecrawl/firecrawl",
@@ -120,33 +63,177 @@
         "DevOps"
       ],
       "language": "TypeScript",
-      "starsToday": 1189,
-      "starsTotal": 227670,
-      "forks": 11882,
+      "starsToday": 909,
+      "starsTotal": 228700,
+      "forks": 11943,
       "url": "https://github.com/firecrawl/firecrawl",
-      "rank": 6,
-      "date": "2027-01-01",
-      "githubDate": "2027-01-01",
-      "lastUpdated": "2027-01-01T09:37:55.486Z"
+      "rank": 3,
+      "date": "2027-01-02",
+      "githubDate": "2027-01-02",
+      "lastUpdated": "2027-01-02T08:59:34.678Z"
     },
     {
-      "repo": "shinyobjectz/raea",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "descriptionZh": "待翻译：Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "repo": "t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "descriptionZh": "待翻译：SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "readmeSummary": "",
       "tags": [
-        "开发框架",
-        "可视化"
+        "AI代理",
+        "DevOps"
+      ],
+      "language": "Go",
+      "starsToday": 124,
+      "starsTotal": 7148,
+      "forks": 646,
+      "url": "https://github.com/t8y2/motty",
+      "rank": 4,
+      "date": "2027-01-02",
+      "githubDate": "2027-01-02",
+      "lastUpdated": "2027-01-02T08:59:34.678Z"
+    },
+    {
+      "repo": "AlexsJones/llmfit",
+      "description": "Hundreds of models &amp; providers. One command to find what runs on your hardware.",
+      "descriptionZh": "待翻译：Hundreds of models &amp; providers. One command to find what runs on your hardware.",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "Rust",
+      "starsToday": 45,
+      "starsTotal": 42607,
+      "forks": 2816,
+      "url": "https://github.com/AlexsJones/llmfit",
+      "rank": 5,
+      "date": "2027-01-02",
+      "githubDate": "2027-01-02",
+      "lastUpdated": "2027-01-02T08:59:34.678Z"
+    },
+    {
+      "repo": "OpenBMB/MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "descriptionZh": "待翻译：See, listen, and speak while thinking and acting.",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "Python",
+      "starsToday": 362,
+      "starsTotal": 28457,
+      "forks": 2237,
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "rank": 6,
+      "date": "2027-01-02",
+      "githubDate": "2027-01-02",
+      "lastUpdated": "2027-01-02T08:59:34.678Z"
+    },
+    {
+      "repo": "KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "descriptionZh": "待翻译：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
       ],
       "language": "TypeScript",
-      "starsToday": 318,
-      "starsTotal": 9966,
-      "forks": 710,
-      "url": "https://github.com/shinyobjectz/raea",
+      "starsToday": 444,
+      "starsTotal": 56599,
+      "forks": 6664,
+      "url": "https://github.com/KeygraphHQ/shannon",
       "rank": 7,
-      "date": "2027-01-01",
-      "githubDate": "2027-01-01",
-      "lastUpdated": "2027-01-01T09:37:55.486Z"
+      "date": "2027-01-02",
+      "githubDate": "2027-01-02",
+      "lastUpdated": "2027-01-02T08:59:34.678Z"
+    },
+    {
+      "repo": "soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "descriptionZh": "待翻译：🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "Python",
+      "starsToday": 684,
+      "starsTotal": 43998,
+      "forks": 3643,
+      "url": "https://github.com/soxoj/maigret",
+      "rank": 8,
+      "date": "2027-01-02",
+      "githubDate": "2027-01-02",
+      "lastUpdated": "2027-01-02T08:59:34.678Z"
+    },
+    {
+      "repo": "google/osv-scanner",
+      "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "descriptionZh": "待翻译：Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "readmeSummary": "",
+      "tags": [
+        "安全"
+      ],
+      "language": "Go",
+      "starsToday": 144,
+      "starsTotal": 12763,
+      "forks": 986,
+      "url": "https://github.com/google/osv-scanner",
+      "rank": 9,
+      "date": "2027-01-02",
+      "githubDate": "2027-01-02",
+      "lastUpdated": "2027-01-02T08:59:34.678Z"
+    },
+    {
+      "repo": "LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "descriptionZh": "待翻译：Truly independent web browser",
+      "readmeSummary": "",
+      "tags": [
+        "其他"
+      ],
+      "language": "Rust",
+      "starsToday": 161,
+      "starsTotal": 73737,
+      "forks": 3566,
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "rank": 10,
+      "date": "2027-01-02",
+      "githubDate": "2027-01-02",
+      "lastUpdated": "2027-01-02T08:59:34.678Z"
+    },
+    {
+      "repo": "unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "descriptionZh": "待翻译：Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "readmeSummary": "",
+      "tags": [
+        "模型/LLM"
+      ],
+      "language": "Python",
+      "starsToday": 200,
+      "starsTotal": 86734,
+      "forks": 8141,
+      "url": "https://github.com/unslothai/unsloth",
+      "rank": 11,
+      "date": "2027-01-02",
+      "githubDate": "2027-01-02",
+      "lastUpdated": "2027-01-02T08:59:34.678Z"
+    },
+    {
+      "repo": "huggingface/speech-to-speech",
+      "description": "Build voice agents with open-source models",
+      "descriptionZh": "待翻译：Build voice agents with open-source models",
+      "readmeSummary": "",
+      "tags": [
+        "AI代理"
+      ],
+      "language": "Python",
+      "starsToday": 195,
+      "starsTotal": 14925,
+      "forks": 1822,
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "rank": 12,
+      "date": "2027-01-02",
+      "githubDate": "2027-01-02",
+      "lastUpdated": "2027-01-02T08:59:34.678Z"
     },
     {
       "repo": "hatchet-dev/hatchet",
@@ -159,71 +246,58 @@
         "自动化"
       ],
       "language": "Go",
-      "starsToday": 35,
-      "starsTotal": 8870,
-      "forks": 605,
+      "starsToday": 309,
+      "starsTotal": 9244,
+      "forks": 628,
       "url": "https://github.com/hatchet-dev/hatchet",
-      "rank": 8,
-      "date": "2027-01-01",
-      "githubDate": "2027-01-01",
-      "lastUpdated": "2027-01-01T09:37:55.486Z"
+      "rank": 13,
+      "date": "2027-01-02",
+      "githubDate": "2027-01-02",
+      "lastUpdated": "2027-01-02T08:59:34.678Z"
     },
     {
-      "repo": "bytedance/deer-flow",
-      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "descriptionZh": "待翻译：An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "repo": "NVIDIA/SkillEvaluator",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "descriptionZh": "待翻译：Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
       "readmeSummary": "",
       "tags": [
+        "开发框架",
         "AI代理",
-        "RAG",
         "skills",
-        "harness"
+        "harness",
+        "评估",
+        "安全",
+        "编辑器插件"
       ],
       "language": "Python",
-      "starsToday": 376,
-      "starsTotal": 88462,
-      "forks": 12676,
-      "url": "https://github.com/bytedance/deer-flow",
-      "rank": 9,
-      "date": "2027-01-01",
-      "githubDate": "2027-01-01",
-      "lastUpdated": "2027-01-01T09:37:55.486Z"
+      "starsToday": 177,
+      "starsTotal": 6103,
+      "forks": 533,
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "rank": 14,
+      "date": "2027-01-02",
+      "githubDate": "2027-01-02",
+      "lastUpdated": "2027-01-02T08:59:34.678Z"
     },
     {
-      "repo": "physicsdolphin/nv-uefi-unlocker",
-      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.",
-      "descriptionZh": "待翻译：UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.",
+      "repo": "DavidHDev/react-bits",
+      "description": "The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "descriptionZh": "待翻译：The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building standout web products and experiences. Built for humans and AI agents.",
       "readmeSummary": "",
       "tags": [
-        "其他"
+        "开发框架",
+        "AI代理",
+        "UI组件"
       ],
-      "language": "Rust",
-      "starsToday": 1774,
-      "starsTotal": 8242,
-      "forks": 576,
-      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "rank": 10,
-      "date": "2027-01-01",
-      "githubDate": "2027-01-01",
-      "lastUpdated": "2027-01-01T09:37:55.486Z"
-    },
-    {
-      "repo": "OpenBMB/MiniCPM-o",
-      "description": "See, listen, and speak while thinking and acting.",
-      "descriptionZh": "待翻译：See, listen, and speak while thinking and acting.",
-      "readmeSummary": "",
-      "tags": [
-        "其他"
-      ],
-      "language": "Python",
-      "starsToday": 213,
-      "starsTotal": 28172,
-      "forks": 2217,
-      "url": "https://github.com/OpenBMB/MiniCPM-o",
-      "rank": 11,
-      "date": "2027-01-01",
-      "githubDate": "2027-01-01",
-      "lastUpdated": "2027-01-01T09:37:55.486Z"
+      "language": "JavaScript",
+      "starsToday": 397,
+      "starsTotal": 57006,
+      "forks": 2971,
+      "url": "https://github.com/DavidHDev/react-bits",
+      "rank": 15,
+      "date": "2027-01-02",
+      "githubDate": "2027-01-02",
+      "lastUpdated": "2027-01-02T08:59:34.678Z"
     }
   ]
 }

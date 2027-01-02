@@ -5,94 +5,133 @@
     <link>https://githubhunter.example</link>
     <description>每天一份 GitHub Trending 中文精选</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 12:35:28 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:59:37 GMT</lastBuildDate>
     <item>
-      <title>0x0funky/agent-sprite-forge</title>
-      <link>https://github.com/0x0funky/agent-sprite-forge</link>
-      <guid>https://github.com/0x0funky/agent-sprite-forge</guid>
-      <pubDate>Fri, 01 Jan 2027 09:37:55 GMT</pubDate>
-      <description>待翻译：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
-      <category>AI代理, skills</category>
+      <title>physicsdolphin/nv-uefi-unlocker</title>
+      <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
+      <guid>https://github.com/physicsdolphin/nv-uefi-unlocker</guid>
+      <pubDate>Sat, 02 Jan 2027 08:59:34 GMT</pubDate>
+      <description>待翻译：UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&amp;gt; FWSEC/WPR2 -&amp;gt; signed Booter -&amp;gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp;amp; GTX 16 Series.</description>
+      <category>其他</category>
     </item>
     <item>
       <title>mattpocock/skills</title>
       <link>https://github.com/mattpocock/skills</link>
       <guid>https://github.com/mattpocock/skills</guid>
-      <pubDate>Fri, 01 Jan 2027 09:37:55 GMT</pubDate>
+      <pubDate>Sat, 02 Jan 2027 08:59:34 GMT</pubDate>
       <description>待翻译：Skills for Real Engineers. Straight from my .agents directory.</description>
       <category>开发框架, AI代理, skills</category>
-    </item>
-    <item>
-      <title>KeygraphHQ/shannon</title>
-      <link>https://github.com/KeygraphHQ/shannon</link>
-      <guid>https://github.com/KeygraphHQ/shannon</guid>
-      <pubDate>Fri, 01 Jan 2027 09:37:55 GMT</pubDate>
-      <description>待翻译：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</description>
-      <category>其他</category>
-    </item>
-    <item>
-      <title>opendatalab/MinerU</title>
-      <link>https://github.com/opendatalab/MinerU</link>
-      <guid>https://github.com/opendatalab/MinerU</guid>
-      <pubDate>Fri, 01 Jan 2027 09:37:55 GMT</pubDate>
-      <description>待翻译：Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</description>
-      <category>AI代理, 模型/LLM, 自动化</category>
-    </item>
-    <item>
-      <title>soxoj/maigret</title>
-      <link>https://github.com/soxoj/maigret</link>
-      <guid>https://github.com/soxoj/maigret</guid>
-      <pubDate>Fri, 01 Jan 2027 09:37:55 GMT</pubDate>
-      <description>待翻译：🕵️‍♂️ Collect a dossier on a person by username from 30K websites</description>
-      <category>其他</category>
     </item>
     <item>
       <title>firecrawl/firecrawl</title>
       <link>https://github.com/firecrawl/firecrawl</link>
       <guid>https://github.com/firecrawl/firecrawl</guid>
-      <pubDate>Fri, 01 Jan 2027 09:37:55 GMT</pubDate>
+      <pubDate>Sat, 02 Jan 2027 08:59:34 GMT</pubDate>
       <description>待翻译：Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</description>
       <category>开发框架, AI代理, DevOps</category>
     </item>
     <item>
-      <title>shinyobjectz/raea</title>
-      <link>https://github.com/shinyobjectz/raea</link>
-      <guid>https://github.com/shinyobjectz/raea</guid>
-      <pubDate>Fri, 01 Jan 2027 09:37:55 GMT</pubDate>
-      <description>待翻译：Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.</description>
-      <category>开发框架, 可视化</category>
+      <title>t8y2/motty</title>
+      <link>https://github.com/t8y2/motty</link>
+      <guid>https://github.com/t8y2/motty</guid>
+      <pubDate>Sat, 02 Jan 2027 08:59:34 GMT</pubDate>
+      <description>待翻译：SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.</description>
+      <category>AI代理, DevOps</category>
     </item>
     <item>
-      <title>hatchet-dev/hatchet</title>
-      <link>https://github.com/hatchet-dev/hatchet</link>
-      <guid>https://github.com/hatchet-dev/hatchet</guid>
-      <pubDate>Fri, 01 Jan 2027 09:37:55 GMT</pubDate>
-      <description>待翻译：🪓 An orchestration engine for background tasks, AI agents, and durable workflows</description>
-      <category>开发框架, AI代理, 自动化</category>
-    </item>
-    <item>
-      <title>bytedance/deer-flow</title>
-      <link>https://github.com/bytedance/deer-flow</link>
-      <guid>https://github.com/bytedance/deer-flow</guid>
-      <pubDate>Fri, 01 Jan 2027 09:37:55 GMT</pubDate>
-      <description>待翻译：An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.</description>
-      <category>AI代理, RAG, skills, harness</category>
-    </item>
-    <item>
-      <title>physicsdolphin/nv-uefi-unlocker</title>
-      <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
-      <guid>https://github.com/physicsdolphin/nv-uefi-unlocker</guid>
-      <pubDate>Fri, 01 Jan 2027 09:37:55 GMT</pubDate>
-      <description>待翻译：UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&amp;gt; FWSEC/WPR2 -&amp;gt; signed Booter -&amp;gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp;amp; GTX 16 Series.</description>
+      <title>AlexsJones/llmfit</title>
+      <link>https://github.com/AlexsJones/llmfit</link>
+      <guid>https://github.com/AlexsJones/llmfit</guid>
+      <pubDate>Sat, 02 Jan 2027 08:59:34 GMT</pubDate>
+      <description>待翻译：Hundreds of models &amp;amp; providers. One command to find what runs on your hardware.</description>
       <category>其他</category>
     </item>
     <item>
       <title>OpenBMB/MiniCPM-o</title>
       <link>https://github.com/OpenBMB/MiniCPM-o</link>
       <guid>https://github.com/OpenBMB/MiniCPM-o</guid>
-      <pubDate>Fri, 01 Jan 2027 09:37:55 GMT</pubDate>
+      <pubDate>Sat, 02 Jan 2027 08:59:34 GMT</pubDate>
       <description>待翻译：See, listen, and speak while thinking and acting.</description>
       <category>其他</category>
+    </item>
+    <item>
+      <title>KeygraphHQ/shannon</title>
+      <link>https://github.com/KeygraphHQ/shannon</link>
+      <guid>https://github.com/KeygraphHQ/shannon</guid>
+      <pubDate>Sat, 02 Jan 2027 08:59:34 GMT</pubDate>
+      <description>待翻译：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</description>
+      <category>其他</category>
+    </item>
+    <item>
+      <title>soxoj/maigret</title>
+      <link>https://github.com/soxoj/maigret</link>
+      <guid>https://github.com/soxoj/maigret</guid>
+      <pubDate>Sat, 02 Jan 2027 08:59:34 GMT</pubDate>
+      <description>待翻译：🕵️‍♂️ Collect a dossier on a person by username from 30K websites</description>
+      <category>其他</category>
+    </item>
+    <item>
+      <title>google/osv-scanner</title>
+      <link>https://github.com/google/osv-scanner</link>
+      <guid>https://github.com/google/osv-scanner</guid>
+      <pubDate>Sat, 02 Jan 2027 08:59:34 GMT</pubDate>
+      <description>待翻译：Vulnerability scanner written in Go which uses the data provided by https://osv.dev</description>
+      <category>安全</category>
+    </item>
+    <item>
+      <title>LadybirdBrowser/ladybird</title>
+      <link>https://github.com/LadybirdBrowser/ladybird</link>
+      <guid>https://github.com/LadybirdBrowser/ladybird</guid>
+      <pubDate>Sat, 02 Jan 2027 08:59:34 GMT</pubDate>
+      <description>待翻译：Truly independent web browser</description>
+      <category>其他</category>
+    </item>
+    <item>
+      <title>unslothai/unsloth</title>
+      <link>https://github.com/unslothai/unsloth</link>
+      <guid>https://github.com/unslothai/unsloth</guid>
+      <pubDate>Sat, 02 Jan 2027 08:59:34 GMT</pubDate>
+      <description>待翻译：Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.</description>
+      <category>模型/LLM</category>
+    </item>
+    <item>
+      <title>huggingface/speech-to-speech</title>
+      <link>https://github.com/huggingface/speech-to-speech</link>
+      <guid>https://github.com/huggingface/speech-to-speech</guid>
+      <pubDate>Sat, 02 Jan 2027 08:59:34 GMT</pubDate>
+      <description>待翻译：Build voice agents with open-source models</description>
+      <category>AI代理</category>
+    </item>
+    <item>
+      <title>hatchet-dev/hatchet</title>
+      <link>https://github.com/hatchet-dev/hatchet</link>
+      <guid>https://github.com/hatchet-dev/hatchet</guid>
+      <pubDate>Sat, 02 Jan 2027 08:59:34 GMT</pubDate>
+      <description>待翻译：🪓 An orchestration engine for background tasks, AI agents, and durable workflows</description>
+      <category>开发框架, AI代理, 自动化</category>
+    </item>
+    <item>
+      <title>NVIDIA/SkillEvaluator</title>
+      <link>https://github.com/NVIDIA/SkillEvaluator</link>
+      <guid>https://github.com/NVIDIA/SkillEvaluator</guid>
+      <pubDate>Sat, 02 Jan 2027 08:59:34 GMT</pubDate>
+      <description>待翻译：Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.</description>
+      <category>开发框架, AI代理, skills, harness, 评估, 安全, 编辑器插件</category>
+    </item>
+    <item>
+      <title>DavidHDev/react-bits</title>
+      <link>https://github.com/DavidHDev/react-bits</link>
+      <guid>https://github.com/DavidHDev/react-bits</guid>
+      <pubDate>Sat, 02 Jan 2027 08:59:34 GMT</pubDate>
+      <description>待翻译：The largest open-source library of animated, interactive, and customizable React &amp;amp; Next.js components for building standout web products and experiences. Built for humans and AI agents.</description>
+      <category>开发框架, AI代理, UI组件</category>
+    </item>
+    <item>
+      <title>GitHub 热门日报 · 15 个项目</title>
+      <link>https://githubhunter.example/data/issues/2027-01-02.json</link>
+      <guid>https://githubhunter.example/data/issues/2027-01-02.json</guid>
+      <pubDate>Sat, 02 Jan 2027 08:59:34 GMT</pubDate>
+      <description>GitHub 热门日报 · 15 个项目</description>
     </item>
     <item>
       <title>GitHub 热门日报 · 11 个项目</title>

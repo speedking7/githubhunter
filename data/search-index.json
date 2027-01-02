@@ -30358,5 +30358,170 @@
     ],
     "date": "2027-01-01",
     "url": "https://github.com/OpenBMB/MiniCPM-o"
+  },
+  {
+    "repo": "physicsdolphin/nv-uefi-unlocker",
+    "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.",
+    "descriptionZh": "待翻译：UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2027-01-02",
+    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+  },
+  {
+    "repo": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "descriptionZh": "待翻译：Skills for Real Engineers. Straight from my .agents directory.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "skills"
+    ],
+    "date": "2027-01-02",
+    "url": "https://github.com/mattpocock/skills"
+  },
+  {
+    "repo": "firecrawl/firecrawl",
+    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "descriptionZh": "待翻译：Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "DevOps"
+    ],
+    "date": "2027-01-02",
+    "url": "https://github.com/firecrawl/firecrawl"
+  },
+  {
+    "repo": "t8y2/motty",
+    "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+    "descriptionZh": "待翻译：SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+    "tags": [
+      "AI代理",
+      "DevOps"
+    ],
+    "date": "2027-01-02",
+    "url": "https://github.com/t8y2/motty"
+  },
+  {
+    "repo": "AlexsJones/llmfit",
+    "description": "Hundreds of models &amp; providers. One command to find what runs on your hardware.",
+    "descriptionZh": "待翻译：Hundreds of models &amp; providers. One command to find what runs on your hardware.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2027-01-02",
+    "url": "https://github.com/AlexsJones/llmfit"
+  },
+  {
+    "repo": "OpenBMB/MiniCPM-o",
+    "description": "See, listen, and speak while thinking and acting.",
+    "descriptionZh": "待翻译：See, listen, and speak while thinking and acting.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2027-01-02",
+    "url": "https://github.com/OpenBMB/MiniCPM-o"
+  },
+  {
+    "repo": "KeygraphHQ/shannon",
+    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "descriptionZh": "待翻译：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "tags": [
+      "其他"
+    ],
+    "date": "2027-01-02",
+    "url": "https://github.com/KeygraphHQ/shannon"
+  },
+  {
+    "repo": "soxoj/maigret",
+    "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+    "descriptionZh": "待翻译：🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+    "tags": [
+      "其他"
+    ],
+    "date": "2027-01-02",
+    "url": "https://github.com/soxoj/maigret"
+  },
+  {
+    "repo": "google/osv-scanner",
+    "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+    "descriptionZh": "待翻译：Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+    "tags": [
+      "安全"
+    ],
+    "date": "2027-01-02",
+    "url": "https://github.com/google/osv-scanner"
+  },
+  {
+    "repo": "LadybirdBrowser/ladybird",
+    "description": "Truly independent web browser",
+    "descriptionZh": "待翻译：Truly independent web browser",
+    "tags": [
+      "其他"
+    ],
+    "date": "2027-01-02",
+    "url": "https://github.com/LadybirdBrowser/ladybird"
+  },
+  {
+    "repo": "unslothai/unsloth",
+    "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+    "descriptionZh": "待翻译：Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+    "tags": [
+      "模型/LLM"
+    ],
+    "date": "2027-01-02",
+    "url": "https://github.com/unslothai/unsloth"
+  },
+  {
+    "repo": "huggingface/speech-to-speech",
+    "description": "Build voice agents with open-source models",
+    "descriptionZh": "待翻译：Build voice agents with open-source models",
+    "tags": [
+      "AI代理"
+    ],
+    "date": "2027-01-02",
+    "url": "https://github.com/huggingface/speech-to-speech"
+  },
+  {
+    "repo": "hatchet-dev/hatchet",
+    "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+    "descriptionZh": "待翻译：🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "自动化"
+    ],
+    "date": "2027-01-02",
+    "url": "https://github.com/hatchet-dev/hatchet"
+  },
+  {
+    "repo": "NVIDIA/SkillEvaluator",
+    "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+    "descriptionZh": "待翻译：Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "skills",
+      "harness",
+      "评估",
+      "安全",
+      "编辑器插件"
+    ],
+    "date": "2027-01-02",
+    "url": "https://github.com/NVIDIA/SkillEvaluator"
+  },
+  {
+    "repo": "DavidHDev/react-bits",
+    "description": "The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+    "descriptionZh": "待翻译：The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+    "tags": [
+      "开发框架",
+      "AI代理",
+      "UI组件"
+    ],
+    "date": "2027-01-02",
+    "url": "https://github.com/DavidHDev/react-bits"
   }
 ]
